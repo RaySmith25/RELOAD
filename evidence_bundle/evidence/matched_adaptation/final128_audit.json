@@ -1,0 +1,74 @@
+{
+  "pairing_and_means_valid": true,
+  "occupancy_observations": 3420,
+  "external_observations": 0,
+  "monitor_errors": 0,
+  "max_monitor_gap_seconds": 2.0893449783325195,
+  "gpu_local_timing_valid": true,
+  "bootstrap_seed": 20260906,
+  "bootstrap_replicates": 10000,
+  "comparisons": {
+    "frozen_vs_lora": {
+      "AL_difference_lora_minus_base": 0.2535295444135196,
+      "AL_difference_ci95": [
+        0.20769937173279257,
+        0.29986647471147193
+      ],
+      "lora_speedup": 1.0350238210478835,
+      "speedup_ci95": [
+        1.0281989211420755,
+        1.0418475047092353
+      ],
+      "AL_relative_gain_pct": 5.554999189115106
+    },
+    "full_vs_lora": {
+      "AL_difference_lora_minus_base": 0.06265666533320369,
+      "AL_difference_ci95": [
+        0.0233217786021781,
+        0.10213824674315232
+      ],
+      "lora_speedup": 1.0091674289175676,
+      "speedup_ci95": [
+        1.0036348995672635,
+        1.0148535314403027
+      ],
+      "AL_relative_gain_pct": 1.3177389525148353
+    },
+    "conditioning_vs_lora": {
+      "AL_difference_lora_minus_base": 0.0369320987325088,
+      "AL_difference_ci95": [
+        -0.00640910808630666,
+        0.07996106137495049
+      ],
+      "lora_speedup": 1.0057020174371512,
+      "speedup_ci95": [
+        0.9998125428696178,
+        1.011663238876699
+      ],
+      "AL_relative_gain_pct": 0.7725432893860962
+    }
+  },
+  "summary": {
+    "frozen": {
+      "wall_seconds": 13.849264792414033,
+      "target_forwards": 323.8359375,
+      "strict_al": 4.563988864486325
+    },
+    "lora": {
+      "wall_seconds": 13.380624204757623,
+      "target_forwards": 313.1328125,
+      "strict_al": 4.817518408899845
+    },
+    "full": {
+      "wall_seconds": 13.503290126027423,
+      "target_forwards": 315.9609375,
+      "strict_al": 4.754861743566641
+    },
+    "conditioning": {
+      "wall_seconds": 13.456920757293119,
+      "target_forwards": 314.828125,
+      "strict_al": 4.780586310167336
+    }
+  },
+  "scope": "1GPU H8, 128 paired cases; single training seed and LR; GPU-local occupancy only; no formal shared-training cost claim"
+}

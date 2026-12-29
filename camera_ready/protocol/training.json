@@ -1,0 +1,26 @@
+{
+  "base_gpu_assumption": 4,
+  "stage_I_parameters": {
+    "trainable": 30832256,
+    "total": 36304272
+  },
+  "stage_II_training_object_parameters": {
+    "trainable": 267264,
+    "total": 72875808
+  },
+  "full_adapter_training_seconds": 3603.791137,
+  "full_adapter_training_updates": 8000,
+  "selected_adapter_update": 7000,
+  "reload": {
+    "observed_hours": 74.64671944444444,
+    "executed_updates_approx": 134079,
+    "missing_updates": 49533
+  },
+  "free": {
+    "observed_hours": 20.904621944444447,
+    "executed_updates_approx": 90642,
+    "missing_updates": 90060
+  },
+  "separately_recorded_reload_selection_gpu_hours": 6.6715,
+  "free_selection_gpu_hours": null
+}

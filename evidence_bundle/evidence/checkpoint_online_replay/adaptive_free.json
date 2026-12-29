@@ -1,0 +1,322 @@
+[
+  {
+    "case": {
+      "seed": 20260914100,
+      "class_label": 19
+    },
+    "adaptive": false,
+    "AL": 4.188235294117647,
+    "target_forwards": 340,
+    "diagnostic_seconds": 15.274178664200008
+  },
+  {
+    "case": {
+      "seed": 20260914100,
+      "class_label": 19
+    },
+    "adaptive": true,
+    "AL": 4.959731543624161,
+    "target_forwards": 298,
+    "diagnostic_seconds": 15.203939678147435
+  },
+  {
+    "case": {
+      "seed": 20260914101,
+      "class_label": 86
+    },
+    "adaptive": true,
+    "AL": 5.102739726027397,
+    "target_forwards": 292,
+    "diagnostic_seconds": 14.778090342879295
+  },
+  {
+    "case": {
+      "seed": 20260914101,
+      "class_label": 86
+    },
+    "adaptive": false,
+    "AL": 4.851612903225806,
+    "target_forwards": 310,
+    "diagnostic_seconds": 13.889084880240262
+  },
+  {
+    "case": {
+      "seed": 20260914102,
+      "class_label": 153
+    },
+    "adaptive": false,
+    "AL": 4.877419354838709,
+    "target_forwards": 310,
+    "diagnostic_seconds": 13.859412684105337
+  },
+  {
+    "case": {
+      "seed": 20260914102,
+      "class_label": 153
+    },
+    "adaptive": true,
+    "AL": 5.194444444444445,
+    "target_forwards": 289,
+    "diagnostic_seconds": 15.04039732273668
+  },
+  {
+    "case": {
+      "seed": 20260914103,
+      "class_label": 220
+    },
+    "adaptive": true,
+    "AL": 5.442028985507246,
+    "target_forwards": 276,
+    "diagnostic_seconds": 15.209432972595096
+  },
+  {
+    "case": {
+      "seed": 20260914103,
+      "class_label": 220
+    },
+    "adaptive": false,
+    "AL": 4.345454545454546,
+    "target_forwards": 331,
+    "diagnostic_seconds": 14.667761616408825
+  },
+  {
+    "case": {
+      "seed": 20260914104,
+      "class_label": 287
+    },
+    "adaptive": false,
+    "AL": 4.596273291925466,
+    "target_forwards": 322,
+    "diagnostic_seconds": 14.35996234510094
+  },
+  {
+    "case": {
+      "seed": 20260914104,
+      "class_label": 287
+    },
+    "adaptive": true,
+    "AL": 4.353658536585366,
+    "target_forwards": 328,
+    "diagnostic_seconds": 16.081342566758394
+  },
+  {
+    "case": {
+      "seed": 20260914105,
+      "class_label": 354
+    },
+    "adaptive": true,
+    "AL": 5.082191780821918,
+    "target_forwards": 293,
+    "diagnostic_seconds": 15.28460951987654
+  },
+  {
+    "case": {
+      "seed": 20260914105,
+      "class_label": 354
+    },
+    "adaptive": false,
+    "AL": 4.727848101265823,
+    "target_forwards": 317,
+    "diagnostic_seconds": 14.16783950664103
+  },
+  {
+    "case": {
+      "seed": 20260914106,
+      "class_label": 421
+    },
+    "adaptive": false,
+    "AL": 4.796178343949045,
+    "target_forwards": 315,
+    "diagnostic_seconds": 14.06114908400923
+  },
+  {
+    "case": {
+      "seed": 20260914106,
+      "class_label": 421
+    },
+    "adaptive": true,
+    "AL": 5.686567164179104,
+    "target_forwards": 269,
+    "diagnostic_seconds": 14.439911448396742
+  },
+  {
+    "case": {
+      "seed": 20260914107,
+      "class_label": 488
+    },
+    "adaptive": true,
+    "AL": 4.777777777777778,
+    "target_forwards": 307,
+    "diagnostic_seconds": 15.22990789450705
+  },
+  {
+    "case": {
+      "seed": 20260914107,
+      "class_label": 488
+    },
+    "adaptive": false,
+    "AL": 4.5246913580246915,
+    "target_forwards": 324,
+    "diagnostic_seconds": 14.425733522512019
+  },
+  {
+    "case": {
+      "seed": 20260914108,
+      "class_label": 555
+    },
+    "adaptive": false,
+    "AL": 4.145348837209302,
+    "target_forwards": 344,
+    "diagnostic_seconds": 15.260398004204035
+  },
+  {
+    "case": {
+      "seed": 20260914108,
+      "class_label": 555
+    },
+    "adaptive": true,
+    "AL": 4.615384615384615,
+    "target_forwards": 312,
+    "diagnostic_seconds": 16.087763840332627
+  },
+  {
+    "case": {
+      "seed": 20260914109,
+      "class_label": 622
+    },
+    "adaptive": true,
+    "AL": 4.166666666666667,
+    "target_forwards": 336,
+    "diagnostic_seconds": 15.805974060669541
+  },
+  {
+    "case": {
+      "seed": 20260914109,
+      "class_label": 622
+    },
+    "adaptive": false,
+    "AL": 3.8820224719101124,
+    "target_forwards": 357,
+    "diagnostic_seconds": 15.816485537216067
+  },
+  {
+    "case": {
+      "seed": 20260914110,
+      "class_label": 689
+    },
+    "adaptive": false,
+    "AL": 4.561728395061729,
+    "target_forwards": 325,
+    "diagnostic_seconds": 14.492948275990784
+  },
+  {
+    "case": {
+      "seed": 20260914110,
+      "class_label": 689
+    },
+    "adaptive": true,
+    "AL": 5.274647887323944,
+    "target_forwards": 284,
+    "diagnostic_seconds": 15.43915764335543
+  },
+  {
+    "case": {
+      "seed": 20260914111,
+      "class_label": 756
+    },
+    "adaptive": true,
+    "AL": 5.26056338028169,
+    "target_forwards": 284,
+    "diagnostic_seconds": 14.799387681297958
+  },
+  {
+    "case": {
+      "seed": 20260914111,
+      "class_label": 756
+    },
+    "adaptive": false,
+    "AL": 4.75796178343949,
+    "target_forwards": 314,
+    "diagnostic_seconds": 14.03538501355797
+  },
+  {
+    "case": {
+      "seed": 20260914112,
+      "class_label": 823
+    },
+    "adaptive": false,
+    "AL": 4.530864197530864,
+    "target_forwards": 325,
+    "diagnostic_seconds": 14.496621969155967
+  },
+  {
+    "case": {
+      "seed": 20260914112,
+      "class_label": 823
+    },
+    "adaptive": true,
+    "AL": 4.699346405228758,
+    "target_forwards": 307,
+    "diagnostic_seconds": 15.115050583146513
+  },
+  {
+    "case": {
+      "seed": 20260914113,
+      "class_label": 890
+    },
+    "adaptive": true,
+    "AL": 4.602564102564102,
+    "target_forwards": 313,
+    "diagnostic_seconds": 15.15310862287879
+  },
+  {
+    "case": {
+      "seed": 20260914113,
+      "class_label": 890
+    },
+    "adaptive": false,
+    "AL": 3.8444444444444446,
+    "target_forwards": 361,
+    "diagnostic_seconds": 16.065176493488252
+  },
+  {
+    "case": {
+      "seed": 20260914114,
+      "class_label": 957
+    },
+    "adaptive": false,
+    "AL": 5.006578947368421,
+    "target_forwards": 304,
+    "diagnostic_seconds": 13.599627079442143
+  },
+  {
+    "case": {
+      "seed": 20260914114,
+      "class_label": 957
+    },
+    "adaptive": true,
+    "AL": 5.297872340425532,
+    "target_forwards": 283,
+    "diagnostic_seconds": 15.359090654179454
+  },
+  {
+    "case": {
+      "seed": 20260914115,
+      "class_label": 24
+    },
+    "adaptive": true,
+    "AL": 5.547445255474453,
+    "target_forwards": 275,
+    "diagnostic_seconds": 15.38807047624141
+  },
+  {
+    "case": {
+      "seed": 20260914115,
+      "class_label": 24
+    },
+    "adaptive": false,
+    "AL": 4.439024390243903,
+    "target_forwards": 328,
+    "diagnostic_seconds": 14.638187392614782
+  }
+]

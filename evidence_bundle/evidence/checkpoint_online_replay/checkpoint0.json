@@ -1,0 +1,362 @@
+[
+  {
+    "step": 250,
+    "case": {
+      "seed": 20260914000,
+      "class_label": 7
+    },
+    "AL": 4.515527950310559,
+    "target_forwards": 323
+  },
+  {
+    "step": 250,
+    "case": {
+      "seed": 20260914002,
+      "class_label": 129
+    },
+    "AL": 4.789808917197452,
+    "target_forwards": 315
+  },
+  {
+    "step": 250,
+    "case": {
+      "seed": 20260914004,
+      "class_label": 251
+    },
+    "AL": 5.263513513513513,
+    "target_forwards": 296
+  },
+  {
+    "step": 250,
+    "case": {
+      "seed": 20260914006,
+      "class_label": 373
+    },
+    "AL": 4.7594936708860756,
+    "target_forwards": 317
+  },
+  {
+    "step": 250,
+    "case": {
+      "seed": 20260914008,
+      "class_label": 495
+    },
+    "AL": 4.577639751552795,
+    "target_forwards": 322
+  },
+  {
+    "step": 250,
+    "case": {
+      "seed": 20260914010,
+      "class_label": 617
+    },
+    "AL": 4.710691823899371,
+    "target_forwards": 318
+  },
+  {
+    "step": 250,
+    "case": {
+      "seed": 20260914012,
+      "class_label": 739
+    },
+    "AL": 4.451219512195122,
+    "target_forwards": 328
+  },
+  {
+    "step": 250,
+    "case": {
+      "seed": 20260914014,
+      "class_label": 861
+    },
+    "AL": 4.4363636363636365,
+    "target_forwards": 331
+  },
+  {
+    "step": 1000,
+    "case": {
+      "seed": 20260914000,
+      "class_label": 7
+    },
+    "AL": 5,
+    "target_forwards": 302
+  },
+  {
+    "step": 1000,
+    "case": {
+      "seed": 20260914002,
+      "class_label": 129
+    },
+    "AL": 4.846153846153846,
+    "target_forwards": 313
+  },
+  {
+    "step": 1000,
+    "case": {
+      "seed": 20260914004,
+      "class_label": 251
+    },
+    "AL": 5.3061224489795915,
+    "target_forwards": 295
+  },
+  {
+    "step": 1000,
+    "case": {
+      "seed": 20260914006,
+      "class_label": 373
+    },
+    "AL": 4.903225806451613,
+    "target_forwards": 310
+  },
+  {
+    "step": 1000,
+    "case": {
+      "seed": 20260914008,
+      "class_label": 495
+    },
+    "AL": 4.857142857142857,
+    "target_forwards": 309
+  },
+  {
+    "step": 1000,
+    "case": {
+      "seed": 20260914010,
+      "class_label": 617
+    },
+    "AL": 4.928571428571429,
+    "target_forwards": 308
+  },
+  {
+    "step": 1000,
+    "case": {
+      "seed": 20260914012,
+      "class_label": 739
+    },
+    "AL": 4.708860759493671,
+    "target_forwards": 316
+  },
+  {
+    "step": 1000,
+    "case": {
+      "seed": 20260914014,
+      "class_label": 861
+    },
+    "AL": 4.211764705882353,
+    "target_forwards": 340
+  },
+  {
+    "step": 3000,
+    "case": {
+      "seed": 20260914000,
+      "class_label": 7
+    },
+    "AL": 4.426829268292683,
+    "target_forwards": 329
+  },
+  {
+    "step": 3000,
+    "case": {
+      "seed": 20260914002,
+      "class_label": 129
+    },
+    "AL": 4.54320987654321,
+    "target_forwards": 325
+  },
+  {
+    "step": 3000,
+    "case": {
+      "seed": 20260914004,
+      "class_label": 251
+    },
+    "AL": 5.065789473684211,
+    "target_forwards": 304
+  },
+  {
+    "step": 3000,
+    "case": {
+      "seed": 20260914006,
+      "class_label": 373
+    },
+    "AL": 5.285714285714286,
+    "target_forwards": 294
+  },
+  {
+    "step": 3000,
+    "case": {
+      "seed": 20260914008,
+      "class_label": 495
+    },
+    "AL": 4.769230769230769,
+    "target_forwards": 313
+  },
+  {
+    "step": 3000,
+    "case": {
+      "seed": 20260914010,
+      "class_label": 617
+    },
+    "AL": 4.75796178343949,
+    "target_forwards": 315
+  },
+  {
+    "step": 3000,
+    "case": {
+      "seed": 20260914012,
+      "class_label": 739
+    },
+    "AL": 4.64375,
+    "target_forwards": 320
+  },
+  {
+    "step": 3000,
+    "case": {
+      "seed": 20260914014,
+      "class_label": 861
+    },
+    "AL": 4.235294117647059,
+    "target_forwards": 340
+  },
+  {
+    "step": 7000,
+    "case": {
+      "seed": 20260914000,
+      "class_label": 7
+    },
+    "AL": 4.756410256410256,
+    "target_forwards": 312
+  },
+  {
+    "step": 7000,
+    "case": {
+      "seed": 20260914002,
+      "class_label": 129
+    },
+    "AL": 4.877419354838709,
+    "target_forwards": 311
+  },
+  {
+    "step": 7000,
+    "case": {
+      "seed": 20260914004,
+      "class_label": 251
+    },
+    "AL": 5.059210526315789,
+    "target_forwards": 304
+  },
+  {
+    "step": 7000,
+    "case": {
+      "seed": 20260914006,
+      "class_label": 373
+    },
+    "AL": 5.342465753424658,
+    "target_forwards": 292
+  },
+  {
+    "step": 7000,
+    "case": {
+      "seed": 20260914008,
+      "class_label": 495
+    },
+    "AL": 4.552795031055901,
+    "target_forwards": 322
+  },
+  {
+    "step": 7000,
+    "case": {
+      "seed": 20260914010,
+      "class_label": 617
+    },
+    "AL": 4.62111801242236,
+    "target_forwards": 323
+  },
+  {
+    "step": 7000,
+    "case": {
+      "seed": 20260914012,
+      "class_label": 739
+    },
+    "AL": 4.770700636942675,
+    "target_forwards": 314
+  },
+  {
+    "step": 7000,
+    "case": {
+      "seed": 20260914014,
+      "class_label": 861
+    },
+    "AL": 4.121387283236994,
+    "target_forwards": 346
+  },
+  {
+    "step": 8000,
+    "case": {
+      "seed": 20260914000,
+      "class_label": 7
+    },
+    "AL": 4.58125,
+    "target_forwards": 321
+  },
+  {
+    "step": 8000,
+    "case": {
+      "seed": 20260914002,
+      "class_label": 129
+    },
+    "AL": 4.660377358490566,
+    "target_forwards": 319
+  },
+  {
+    "step": 8000,
+    "case": {
+      "seed": 20260914004,
+      "class_label": 251
+    },
+    "AL": 5.105960264900662,
+    "target_forwards": 303
+  },
+  {
+    "step": 8000,
+    "case": {
+      "seed": 20260914006,
+      "class_label": 373
+    },
+    "AL": 4.922077922077922,
+    "target_forwards": 309
+  },
+  {
+    "step": 8000,
+    "case": {
+      "seed": 20260914008,
+      "class_label": 495
+    },
+    "AL": 4.432926829268292,
+    "target_forwards": 328
+  },
+  {
+    "step": 8000,
+    "case": {
+      "seed": 20260914010,
+      "class_label": 617
+    },
+    "AL": 4.839743589743589,
+    "target_forwards": 312
+  },
+  {
+    "step": 8000,
+    "case": {
+      "seed": 20260914012,
+      "class_label": 739
+    },
+    "AL": 4.84516129032258,
+    "target_forwards": 311
+  },
+  {
+    "step": 8000,
+    "case": {
+      "seed": 20260914014,
+      "class_label": 861
+    },
+    "AL": 4.60248447204969,
+    "target_forwards": 322
+  }
+]

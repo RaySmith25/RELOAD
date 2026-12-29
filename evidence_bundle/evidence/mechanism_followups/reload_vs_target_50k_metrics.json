@@ -1,0 +1,132 @@
+{
+  "protocol": "U4 locked-bank Target-relative ImageNet-256 quality sanity check",
+  "status": "complete",
+  "completed_utc": "2026-09-15T15:16:40.342473+00:00",
+  "comparison": "reload_vs_target",
+  "official_imagenet_fid": false,
+  "strict_verifier_modified": false,
+  "samples_per_method": 50000,
+  "locked_bank": {
+    "path": "project/configs/u4_quality_locked50k_bank_aug26.json"
+  },
+  "torch_version": "2.11.0+cu128",
+  "torch_fidelity_version": "0.3.0",
+  "banks": {
+    "target": {
+      "count": 50000,
+      "shards": [
+        {
+          "rank": 0,
+          "manifest": "archive/shard_0.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 1,
+          "manifest": "archive/shard_1.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 2,
+          "manifest": "archive/shard_2.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 3,
+          "manifest": "archive/shard_3.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 4,
+          "manifest": "archive/shard_4.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 5,
+          "manifest": "archive/shard_5.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 6,
+          "manifest": "archive/shard_6.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 7,
+          "manifest": "archive/shard_7.json",
+          "status": "complete",
+          "png_count": 6250
+        }
+      ]
+    },
+    "reload": {
+      "count": 50000,
+      "shards": [
+        {
+          "rank": 0,
+          "manifest": "archive/shard_0.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 1,
+          "manifest": "archive/shard_1.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 2,
+          "manifest": "archive/shard_2.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 3,
+          "manifest": "archive/shard_3.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 4,
+          "manifest": "archive/shard_4.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 5,
+          "manifest": "archive/shard_5.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 6,
+          "manifest": "archive/shard_6.json",
+          "status": "complete",
+          "png_count": 6250
+        },
+        {
+          "rank": 7,
+          "manifest": "archive/shard_7.json",
+          "status": "complete",
+          "png_count": 6250
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "frechet_inception_distance": 1.0850692851815893,
+    "kernel_inception_distance_mean": -2.47955322265625e-07,
+    "kernel_inception_distance_std": 5.739912234095454e-05
+  },
+  "notes": [
+    "This is a generated Target-relative distribution comparison, not official ImageNet FID.",
+    "Target and ReLoaD use the same locked 50K sample bank and strict verifier configuration.",
+    "The check is an implementation/quality sanity test and does not replace the exactness proof."
+  ]
+}

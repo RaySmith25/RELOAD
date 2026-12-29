@@ -1,0 +1,50 @@
+[
+  {
+    "step": 200,
+    "al": 4.739929961015815,
+    "timing_gpu_local_clean": true,
+    "result": "project/results/fair_role_adaptation_sep23/selection_conditioning_200.json"
+  },
+  {
+    "step": 250,
+    "al": 4.702953961696945,
+    "timing_gpu_local_clean": true,
+    "result": "project/results/fair_role_adaptation_sep23/selection_conditioning_250.json"
+  },
+  {
+    "step": 500,
+    "al": 4.711206638248644,
+    "timing_gpu_local_clean": true,
+    "result": "project/results/fair_role_adaptation_sep23/selection_conditioning_500.json"
+  },
+  {
+    "step": 1000,
+    "al": 4.711219654221223,
+    "timing_gpu_local_clean": true,
+    "result": "project/results/fair_role_adaptation_sep23/selection_conditioning_1000.json"
+  },
+  {
+    "step": 2000,
+    "al": 4.682762681778428,
+    "timing_gpu_local_clean": true,
+    "result": "project/results/fair_role_adaptation_sep23/selection_conditioning_2000.json"
+  },
+  {
+    "step": 4000,
+    "al": 4.708408188371349,
+    "timing_gpu_local_clean": true,
+    "result": "project/results/fair_role_adaptation_sep23/selection_conditioning_4000.json"
+  },
+  {
+    "step": 7000,
+    "al": 4.73216588528025,
+    "timing_gpu_local_clean": true,
+    "result": "project/results/fair_role_adaptation_sep23/selection_conditioning_7000.json"
+  },
+  {
+    "step": 8000,
+    "al": 4.680922794979886,
+    "timing_gpu_local_clean": true,
+    "result": "project/results/fair_role_adaptation_sep23/selection_conditioning_8000.json"
+  }
+]

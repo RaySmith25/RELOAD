@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "comparison": "target_even_vs_target_odd",
+  "samples_per_half": 25000,
+  "split": "canonical sample_id parity",
+  "metrics": {
+    "frechet_inception_distance": 2.808923740919738,
+    "kernel_inception_distance_mean": 8.835792541503907e-06,
+    "kernel_inception_distance_std": 7.368249577264573e-05
+  },
+  "notes": "Finite-sample Target-vs-Target reference; not an official ImageNet metric."
+}

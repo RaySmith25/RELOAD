@@ -1,0 +1,20 @@
+{
+  "free_estimated_gpu_hours": 166.7000725758,
+  "stage1_checkpoint": 84056,
+  "stage1_initial_0_30020_estimated_gpu_hours": 66.85296035093555,
+  "stage1_checkpoint_interpolated_gpu_hours": 167.1157381166426,
+  "stage1_conservative_estimate_gpu_hours": 169.33118257315778,
+  "conservative_counts_entire_first_resume_window_including_1194_updates_after_checkpoint": true,
+  "actual_new_adaptation_gpu_hours": 1.1317827730046377,
+  "reload_total_estimated_gpu_hours": 170.4629653461624,
+  "missing_initial_segment_seconds_per_step": 2.0042526421,
+  "first_resume_window_hours": 25.619555555555554,
+  "historical_stage1_sensitivity_gpu_hours": [
+    149.68247075555556,
+    194.39342486666666
+  ],
+  "matching": "Approximate GPU-hour matching; not an exact measured equal-compute claim. Adaptation and preempted attempts added after training.",
+  "selected_before_evaluation": true,
+  "selection_rule": "Closest available verified early checkpoint; Role7000 fixed in advance, no new checkpoint sweep",
+  "role_steps": 7000
+}

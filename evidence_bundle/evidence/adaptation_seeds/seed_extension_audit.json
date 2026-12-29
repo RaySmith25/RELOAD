@@ -1,0 +1,429 @@
+{
+  "audit_passed": true,
+  "selection_test_seed_disjoint": true,
+  "runs": [
+    {
+      "seed": 20260925,
+      "method": "lora",
+      "selected_step": 200,
+      "summary": {
+        "wall_seconds": 14.864314179278153,
+        "target_forwards": 314.0078125,
+        "strict_al": 4.798236039008464
+      },
+      "timing_valid": false,
+      "occupancy": {
+        "observations": 386,
+        "external": 126,
+        "errors": 0,
+        "max_gap_seconds": 5.10189414024353
+      },
+      "selection_occupancy": [
+        {
+          "step": 200,
+          "observations": 179,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.099130153656006
+        },
+        {
+          "step": 250,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.099426507949829
+        },
+        {
+          "step": 500,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.092955112457275
+        },
+        {
+          "step": 1000,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.089215993881226
+        },
+        {
+          "step": 2000,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.104448080062866
+        },
+        {
+          "step": 4000,
+          "observations": 182,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.098595142364502
+        },
+        {
+          "step": 7000,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.110586881637573
+        },
+        {
+          "step": 8000,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.095506191253662
+        }
+      ],
+      "training_elapsed_gpu_hours_raw": 2.567494908571243,
+      "training_cost_valid": false,
+      "training_memory": {
+        "peak_allocated": 3979350528,
+        "peak_reserved": 4261412864
+      },
+      "trainable_parameters": 267264
+    },
+    {
+      "seed": 20260925,
+      "method": "conditioning",
+      "selected_step": 4000,
+      "summary": {
+        "wall_seconds": 13.43354990286025,
+        "target_forwards": 315.1640625,
+        "strict_al": 4.769803659288237
+      },
+      "timing_valid": true,
+      "occupancy": {
+        "observations": 350,
+        "external": 0,
+        "errors": 0,
+        "max_gap_seconds": 5.0991904735565186
+      },
+      "selection_occupancy": [
+        {
+          "step": 200,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.101911306381226
+        },
+        {
+          "step": 250,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.1025230884552
+        },
+        {
+          "step": 500,
+          "observations": 182,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.101251602172852
+        },
+        {
+          "step": 1000,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.103066921234131
+        },
+        {
+          "step": 2000,
+          "observations": 183,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.098042249679565
+        },
+        {
+          "step": 4000,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.0918943881988525
+        },
+        {
+          "step": 7000,
+          "observations": 183,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.093280792236328
+        },
+        {
+          "step": 8000,
+          "observations": 182,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.094903469085693
+        }
+      ],
+      "training_elapsed_gpu_hours_raw": 2.5782362225320603,
+      "training_cost_valid": false,
+      "training_memory": {
+        "peak_allocated": 4147040768,
+        "peak_reserved": 4422893568
+      },
+      "trainable_parameters": 14605056
+    },
+    {
+      "seed": 20260926,
+      "method": "lora",
+      "selected_step": 8000,
+      "summary": {
+        "wall_seconds": 13.3102139606126,
+        "target_forwards": 314.1484375,
+        "strict_al": 4.7916139819525645
+      },
+      "timing_valid": true,
+      "occupancy": {
+        "observations": 347,
+        "external": 0,
+        "errors": 0,
+        "max_gap_seconds": 5.150473356246948
+      },
+      "selection_occupancy": [
+        {
+          "step": 200,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.103551626205444
+        },
+        {
+          "step": 250,
+          "observations": 179,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.103393793106079
+        },
+        {
+          "step": 500,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.09627103805542
+        },
+        {
+          "step": 1000,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.096588611602783
+        },
+        {
+          "step": 2000,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.093862056732178
+        },
+        {
+          "step": 4000,
+          "observations": 182,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.097844362258911
+        },
+        {
+          "step": 7000,
+          "observations": 182,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.0925211906433105
+        },
+        {
+          "step": 8000,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.0931830406188965
+        }
+      ],
+      "training_elapsed_gpu_hours_raw": 2.5726126413875154,
+      "training_cost_valid": false,
+      "training_memory": {
+        "peak_allocated": 3979350528,
+        "peak_reserved": 4261412864
+      },
+      "trainable_parameters": 267264
+    },
+    {
+      "seed": 20260926,
+      "method": "conditioning",
+      "selected_step": 250,
+      "summary": {
+        "wall_seconds": 13.604467720921093,
+        "target_forwards": 315.59375,
+        "strict_al": 4.762566727500172
+      },
+      "timing_valid": true,
+      "occupancy": {
+        "observations": 354,
+        "external": 0,
+        "errors": 0,
+        "max_gap_seconds": 5.104357957839966
+      },
+      "selection_occupancy": [
+        {
+          "step": 200,
+          "observations": 182,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.09681248664856
+        },
+        {
+          "step": 250,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.088834285736084
+        },
+        {
+          "step": 500,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.107651472091675
+        },
+        {
+          "step": 1000,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.09666895866394
+        },
+        {
+          "step": 2000,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.1298558712005615
+        },
+        {
+          "step": 4000,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.09188437461853
+        },
+        {
+          "step": 7000,
+          "observations": 181,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.100978851318359
+        },
+        {
+          "step": 8000,
+          "observations": 180,
+          "external": 0,
+          "errors": 0,
+          "max_gap_seconds": 5.099156379699707
+        }
+      ],
+      "training_elapsed_gpu_hours_raw": 2.473286775416798,
+      "training_cost_valid": false,
+      "training_memory": {
+        "peak_allocated": 4146778624,
+        "peak_reserved": 4422893568
+      },
+      "trainable_parameters": 14605056
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 20260818,
+      "strict_al": {
+        "lora": 4.817518408899845,
+        "conditioning": 4.780586310167337,
+        "difference": 0.0369320987325088,
+        "paired_case_ci95": [
+          -0.0067034092811946435,
+          0.0806674093657675
+        ]
+      },
+      "target_forwards": {
+        "lora": 313.1328125,
+        "conditioning": 314.828125,
+        "difference": -1.6953125,
+        "paired_case_ci95": [
+          -3.609375,
+          0.1953125
+        ]
+      }
+    },
+    {
+      "seed": 20260925,
+      "strict_al": {
+        "lora": 4.798236039008464,
+        "conditioning": 4.769803659288237,
+        "difference": 0.028432379720227347,
+        "paired_case_ci95": [
+          -0.008295375049639743,
+          0.06549715573110566
+        ]
+      },
+      "target_forwards": {
+        "lora": 314.0078125,
+        "conditioning": 315.1640625,
+        "difference": -1.15625,
+        "paired_case_ci95": [
+          -2.75,
+          0.4296875
+        ]
+      }
+    },
+    {
+      "seed": 20260926,
+      "strict_al": {
+        "lora": 4.7916139819525645,
+        "conditioning": 4.762566727500172,
+        "difference": 0.02904725445239232,
+        "paired_case_ci95": [
+          -0.00965371107868204,
+          0.06667898979663667
+        ]
+      },
+      "target_forwards": {
+        "lora": 314.1484375,
+        "conditioning": 315.59375,
+        "difference": -1.4453125,
+        "paired_case_ci95": [
+          -3.1015625,
+          0.2578125
+        ]
+      }
+    }
+  ],
+  "three_training_seed_summary": {
+    "strict_al": {
+      "lora": {
+        "mean": 4.802456143286958,
+        "training_seed_sd": 0.013457963960338616
+      },
+      "conditioning": {
+        "mean": 4.770985565651915,
+        "training_seed_sd": 0.009067745963803537
+      },
+      "mean_difference": 0.03147057763504282,
+      "difference_training_seed_sd": 0.004739797174733664
+    },
+    "target_forwards": {
+      "lora": {
+        "mean": 313.7630208333333,
+        "training_seed_sd": 0.5502869753213621
+      },
+      "conditioning": {
+        "mean": 315.1953125,
+        "training_seed_sd": 0.383767940337973
+      },
+      "mean_difference": -1.4322916666666667,
+      "difference_training_seed_sd": 0.26976703153291975
+    }
+  },
+  "bootstrap_seed": 20260925,
+  "bootstrap_replicates": 10000,
+  "scope": "Two methods, three training seeds, fixed LR1e-4. Old seed20260818 reused from verified four-arm final128. Case-bootstrap intervals are conditional on each trained checkpoint, not training-seed uncertainty. No pooled 384-independent-seed claim. No cross-device paired speed claim. No full-finetune multiseed or LR search.",
+  "claim": "AL improvements are positive in three observed seeds; stable superiority across arbitrary training seeds is not established. Contaminated timing and training GPU-hours excluded."
+}

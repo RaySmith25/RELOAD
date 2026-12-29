@@ -1,0 +1,62 @@
+{
+  "schema": 2,
+  "environment": {
+    "python": "3.10.20",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "numpy": "2.2.6",
+      "timm": "1.0.28",
+      "diffusers": "0.39.0",
+      "PyYAML": "6.0.3",
+      "pytest": "9.1.1",
+      "safetensors": "0.8.0",
+      "huggingface-hub": "1.24.0",
+      "Pillow": "12.3.0",
+      "scipy": "1.15.3",
+      "torch-fidelity": null
+    }
+  },
+  "models": {
+    "base": {
+      "file": "checkpoints/parallel_dflash_1block_weighted8_bf16_step180120.pt",
+      "global_step": 180120,
+      "bytes": 145227189,
+      "tensor_count": 26,
+      "all_tensors_equal": true,
+      "sha256": "23129c191077e696f07b8ab3e29a06ce8f70d0803f17add2a4351e57930c3b7a",
+      "training_file_sha256": "19a02a01e1aeb2bb6b256b58e4536fde775d78e9d480b2cc7cd5df44c3b06eda",
+      "license": "CC-BY-NC-4.0"
+    },
+    "role": {
+      "file": "checkpoints/role_lowrank8_dflash180120_effect_full8000_step007000.pt",
+      "global_step": 7000,
+      "bytes": 291527799,
+      "tensor_count": 64,
+      "all_tensors_equal": true,
+      "sha256": "f0b8d0c41ca089abafacbdef25b1d94c2e61ac91c5015925968a39ba204cf79b",
+      "training_file_sha256": "08553eafa9473998fc80b68451e511b1ec4dcce0b30fed2ef22ae2329b28fcd7",
+      "license": "CC-BY-NC-4.0"
+    },
+    "free": {
+      "file": "checkpoints/free_drafter_256_fullblock_tf32.pt",
+      "global_step": 180120,
+      "bytes": 128138710,
+      "tensor_count": 23,
+      "all_tensors_equal": true,
+      "sha256": "053b1b4379f933a6f8fce2a580963d4824b9cd4147251095d8b9d0cd51a43dcb",
+      "training_file_sha256": "2316895582d9185f9b486806825cc72312e9e4c6a2a08afdf571fe93c10708d8",
+      "license": "CC-BY-NC-4.0"
+    }
+  },
+  "target": {
+    "file": "checkpoints/DiT-XL-2-256x256.pt",
+    "included": false,
+    "sha256": "9ec1876e4c03471bca126663a30e2d1b20610b6d2f87850a39a36f25cc685521",
+    "bytes": 2700611775,
+    "url": "https://dl.fbaipublicfiles.com/DiT/models/DiT-XL-2-256x256.pt"
+  },
+  "optimizer_state_included": false,
+  "purpose": "EMA parameters for inference and Stage II initialization. Optimizer state is excluded.",
+  "asset": "RELOAD-weights-v1.0.0.zip"
+}

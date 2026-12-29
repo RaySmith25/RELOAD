@@ -1,0 +1,785 @@
+{
+  "pass_integrity": true,
+  "strict_verifier_modified": false,
+  "case": {
+    "seed": 20260915031,
+    "class_label": 317
+  },
+  "checks": {
+    "dropout_pass": true,
+    "observer_matches_control": true,
+    "target_cache_observed": true,
+    "coarse_cache_builder_observed": true,
+    "reencode_cache_builder_observed": true,
+    "call_count_alignment": true,
+    "coarse_parent_identity_all_calls": true,
+    "reencode_parent_identity_all_calls": true,
+    "reencode_forward_uses_built_kv_all_calls": true,
+    "prior_itemwise_audit_pass": true
+  },
+  "counts": {
+    "target_with_cache": 151,
+    "coarse_cache_build": 151,
+    "reencode_cache_build": 151,
+    "coarse_forward": 151,
+    "reencode_forward": 151
+  },
+  "observed": {
+    "accepted_lengths": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      5,
+      8,
+      8,
+      6,
+      8,
+      8,
+      8,
+      7,
+      8,
+      8,
+      7,
+      5,
+      8,
+      8,
+      8,
+      6,
+      8,
+      6,
+      8,
+      8,
+      3,
+      8,
+      8,
+      6,
+      8,
+      8,
+      8,
+      6,
+      8,
+      6,
+      5,
+      5,
+      8,
+      2,
+      8,
+      8,
+      8,
+      8,
+      8,
+      4,
+      7,
+      8,
+      8,
+      8,
+      1,
+      8,
+      8,
+      8,
+      1,
+      8,
+      1,
+      8,
+      8,
+      8,
+      8,
+      2,
+      8,
+      8,
+      3,
+      8,
+      8,
+      8,
+      5,
+      2,
+      8,
+      8,
+      8,
+      4,
+      3,
+      4,
+      2,
+      0,
+      5,
+      3,
+      8,
+      6,
+      8,
+      8,
+      6,
+      0,
+      8,
+      5,
+      2,
+      8,
+      1,
+      4,
+      6,
+      5,
+      8,
+      2,
+      5,
+      8,
+      7,
+      8,
+      3,
+      6,
+      5,
+      8,
+      8,
+      7,
+      2,
+      1,
+      4,
+      4,
+      2,
+      7,
+      4,
+      0,
+      0,
+      6,
+      8,
+      6,
+      1,
+      0,
+      1,
+      4,
+      0,
+      1,
+      0,
+      5,
+      0,
+      1,
+      0,
+      0,
+      0,
+      3,
+      0,
+      4,
+      2,
+      1,
+      3,
+      3,
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "target_forwards": 302,
+    "strict_al": 5.033112582781457
+  },
+  "control": {
+    "accepted_lengths": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      5,
+      8,
+      8,
+      6,
+      8,
+      8,
+      8,
+      7,
+      8,
+      8,
+      7,
+      5,
+      8,
+      8,
+      8,
+      6,
+      8,
+      6,
+      8,
+      8,
+      3,
+      8,
+      8,
+      6,
+      8,
+      8,
+      8,
+      6,
+      8,
+      6,
+      5,
+      5,
+      8,
+      2,
+      8,
+      8,
+      8,
+      8,
+      8,
+      4,
+      7,
+      8,
+      8,
+      8,
+      1,
+      8,
+      8,
+      8,
+      1,
+      8,
+      1,
+      8,
+      8,
+      8,
+      8,
+      2,
+      8,
+      8,
+      3,
+      8,
+      8,
+      8,
+      5,
+      2,
+      8,
+      8,
+      8,
+      4,
+      3,
+      4,
+      2,
+      0,
+      5,
+      3,
+      8,
+      6,
+      8,
+      8,
+      6,
+      0,
+      8,
+      5,
+      2,
+      8,
+      1,
+      4,
+      6,
+      5,
+      8,
+      2,
+      5,
+      8,
+      7,
+      8,
+      3,
+      6,
+      5,
+      8,
+      8,
+      7,
+      2,
+      1,
+      4,
+      4,
+      2,
+      7,
+      4,
+      0,
+      0,
+      6,
+      8,
+      6,
+      1,
+      0,
+      1,
+      4,
+      0,
+      1,
+      0,
+      5,
+      0,
+      1,
+      0,
+      0,
+      0,
+      3,
+      0,
+      4,
+      2,
+      1,
+      3,
+      3,
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "target_forwards": 302,
+    "strict_al": 5.033112582781457
+  },
+  "aggregate_all_calls": {
+    "coarse": {
+      "evaluated": 151,
+      "parent_equal": 151
+    },
+    "reencode": {
+      "evaluated": 151,
+      "parent_equal": 151
+    },
+    "rerun_forward": {
+      "evaluated": 151,
+      "kv_present": 151,
+      "kv_equals_last_built": 151
+    }
+  },
+  "first_three_examples": {
+    "cache_builds": {
+      "coarse": [
+        {
+          "call": 1,
+          "input_shapes": [
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ]
+          ],
+          "parent_available": true,
+          "input_equals_latest_parent": true,
+          "built_context_kv": [
+            {
+              "layer_index": 0,
+              "key_shape": [
+                1,
+                16,
+                256,
+                72
+              ],
+              "value_shape": [
+                1,
+                16,
+                256,
+                72
+              ]
+            }
+          ]
+        },
+        {
+          "call": 2,
+          "input_shapes": [
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ]
+          ],
+          "parent_available": true,
+          "input_equals_latest_parent": true,
+          "built_context_kv": [
+            {
+              "layer_index": 0,
+              "key_shape": [
+                1,
+                16,
+                256,
+                72
+              ],
+              "value_shape": [
+                1,
+                16,
+                256,
+                72
+              ]
+            }
+          ]
+        },
+        {
+          "call": 3,
+          "input_shapes": [
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ]
+          ],
+          "parent_available": true,
+          "input_equals_latest_parent": true,
+          "built_context_kv": [
+            {
+              "layer_index": 0,
+              "key_shape": [
+                1,
+                16,
+                256,
+                72
+              ],
+              "value_shape": [
+                1,
+                16,
+                256,
+                72
+              ]
+            }
+          ]
+        }
+      ],
+      "reencode": [
+        {
+          "call": 1,
+          "input_shapes": [
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ]
+          ],
+          "parent_available": true,
+          "input_equals_latest_parent": true,
+          "built_context_kv": [
+            {
+              "layer_index": 0,
+              "key_shape": [
+                1,
+                16,
+                256,
+                72
+              ],
+              "value_shape": [
+                1,
+                16,
+                256,
+                72
+              ]
+            }
+          ]
+        },
+        {
+          "call": 2,
+          "input_shapes": [
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ]
+          ],
+          "parent_available": true,
+          "input_equals_latest_parent": true,
+          "built_context_kv": [
+            {
+              "layer_index": 0,
+              "key_shape": [
+                1,
+                16,
+                256,
+                72
+              ],
+              "value_shape": [
+                1,
+                16,
+                256,
+                72
+              ]
+            }
+          ]
+        },
+        {
+          "call": 3,
+          "input_shapes": [
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ],
+            [
+              1,
+              256,
+              1152
+            ]
+          ],
+          "parent_available": true,
+          "input_equals_latest_parent": true,
+          "built_context_kv": [
+            {
+              "layer_index": 0,
+              "key_shape": [
+                1,
+                16,
+                256,
+                72
+              ],
+              "value_shape": [
+                1,
+                16,
+                256,
+                72
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "rerun_forward": [
+      {
+        "call": 1,
+        "target_hidden_features_is_none": true,
+        "target_context_kv_present": true,
+        "supplied_context_kv": [
+          {
+            "layer_index": 0,
+            "key_shape": [
+              1,
+              16,
+              256,
+              72
+            ],
+            "value_shape": [
+              1,
+              16,
+              256,
+              72
+            ]
+          }
+        ],
+        "supplied_equals_last_built": true
+      },
+      {
+        "call": 2,
+        "target_hidden_features_is_none": true,
+        "target_context_kv_present": true,
+        "supplied_context_kv": [
+          {
+            "layer_index": 0,
+            "key_shape": [
+              1,
+              16,
+              256,
+              72
+            ],
+            "value_shape": [
+              1,
+              16,
+              256,
+              72
+            ]
+          }
+        ],
+        "supplied_equals_last_built": true
+      },
+      {
+        "call": 3,
+        "target_hidden_features_is_none": true,
+        "target_context_kv_present": true,
+        "supplied_context_kv": [
+          {
+            "layer_index": 0,
+            "key_shape": [
+              1,
+              16,
+              256,
+              72
+            ],
+            "value_shape": [
+              1,
+              16,
+              256,
+              72
+            ]
+          }
+        ],
+        "supplied_equals_last_built": true
+      }
+    ]
+  },
+  "all_failures": {
+    "coarse": [],
+    "reencode": [],
+    "rerun_forward": []
+  },
+  "dropout_modules": [
+    {
+      "name": "base_drafter.blocks.0.attn.attn_drop",
+      "p": 0.0,
+      "training": false
+    },
+    {
+      "name": "base_drafter.blocks.0.attn.proj_drop",
+      "p": 0.0,
+      "training": false
+    },
+    {
+      "name": "base_drafter.blocks.0.mlp.drop1",
+      "p": 0.0,
+      "training": false
+    },
+    {
+      "name": "base_drafter.blocks.0.mlp.drop2",
+      "p": 0.0,
+      "training": false
+    },
+    {
+      "name": "reencoder_drafter.blocks.0.attn.attn_drop",
+      "p": 0.0,
+      "training": false
+    },
+    {
+      "name": "reencoder_drafter.blocks.0.attn.proj_drop",
+      "p": 0.0,
+      "training": false
+    },
+    {
+      "name": "reencoder_drafter.blocks.0.mlp.drop1",
+      "p": 0.0,
+      "training": false
+    },
+    {
+      "name": "reencoder_drafter.blocks.0.mlp.drop2",
+      "p": 0.0,
+      "training": false
+    }
+  ],
+  "prior_itemwise_layout_audit": {
+    "path": "project/results/implementation_robustness_air_sep14/summary.json"
+  },
+  "checkpoint": "checkpoints/role_lora_matched_dflash180120_full8000_sep06_step007000.pt",
+  "notes": [
+    "The optimized rerun path consumes role-specific K/V built from the same parent Target hidden features.",
+    "The observer returns original outputs and does not alter the production sampler or verifier.",
+    "Pass/fail is accumulated over every call; only the first three passing examples and every failure are retained in detail."
+  ]
+}

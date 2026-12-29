@@ -1,0 +1,279 @@
+{
+  "evidence_scope": {
+    "coarse_rerun_graph_evidence_kind": "transferred_inferred_not_live_u3",
+    "statement": "U3 directly records physical Target/CFG and aggregate drafter counters. The H8 coarse-B1/rerun-B8 graph is transferred from a separately frozen U0 live-hook audit only after exact implementation/config/checkpoint binding; it was not observed live inside U3.",
+    "u3_live_drafter_hook_or_loader_readback_present": false
+  },
+  "graph_contract_version": "reload-u3-transferred-inferred-graph-contract-v2",
+  "immutable_expected_provenance": {},
+  "inferred_row_contracts": {
+    "free180": "all ranks active; physical Target samples == target_forwards - rounds + proposed; autoregressive drafter calls/samples/heads == proposed",
+    "reload_role7000": "all ranks active; physical Target samples == target_forwards - rounds + proposed; aggregate drafter calls == 2x rounds and samples == rounds + proposed",
+    "target": "rank0-only; physical samples == logical target_forwards; CFG samples == 2x"
+  },
+  "inputs": {
+    "auditor": {
+      "path": "project/scripts/audit_u3_execution_graph_sidecar.py"
+    },
+    "bank": {
+      "path": "project/configs/u3_h8_strong_scaling_locked32_bank_aug26.json"
+    },
+    "frozen_u0_live_hook_audit": {
+      "cases": 100,
+      "hook_batches": [
+        1,
+        8
+      ],
+      "hook_roles": [
+        "coarse",
+        "reencoder"
+      ],
+      "path": "project/results/u0_graph_production_role7000_dflash180_h8_omitfixed_100cases_aug26.json",
+      "rollout_metadata": {
+        "coarse_parallel_head_count": 7,
+        "omit_unused_terminal_coarse_prediction_active": true,
+        "omit_unused_terminal_coarse_prediction_requested": true,
+        "packed_state_rerun": true,
+        "parallel_backbone_forward_count": 2,
+        "parallel_backbone_sample_count": 9,
+        "parallel_head_count": 8,
+        "parallel_head_prediction_count": 15,
+        "recursive_horizon_active": false,
+        "recursive_horizon_base_length": 8,
+        "recursive_horizon_enabled": false,
+        "recursive_horizon_stride": 8
+      }
+    },
+    "launcher": {
+      "path": "project/scripts/run_u3_execution_graph_gate_air1_aug26.sh"
+    },
+    "performance_done": {
+      "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_strong_scaling.done"
+    },
+    "result_dir": "project/results/u3_h8_strong_scaling_aug26",
+    "u3_result_files": {
+      "g1": {
+        "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_g1_strict32.json",
+        "rows": 96
+      },
+      "g2": {
+        "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_g2_strict32.json",
+        "rows": 96
+      },
+      "g4": {
+        "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_g4_strict32.json",
+        "rows": 96
+      },
+      "g8": {
+        "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_g8_strict32.json",
+        "rows": 96
+      }
+    }
+  },
+  "output_path": "project/results/u3_h8_strong_scaling_aug26/u3_execution_graph_gate.json",
+  "pairing": {
+    "case_grid_complete_and_unique": true,
+    "execution_order_matches_within_case_and_across_gpu_counts": true,
+    "gpu_counts": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "measured_cases": 32,
+    "methods": [
+      "target",
+      "free180",
+      "reload_role7000"
+    ],
+    "seed_class_matches_locked_bank": true,
+    "target_final_latent_matches_across_gpu_counts": true
+  },
+  "pass": true,
+  "per_gpu": {
+    "g1": {
+      "active_rank_indices": {
+        "free180": [
+          0
+        ],
+        "reload_role7000": [
+          0
+        ],
+        "target": [
+          0
+        ]
+      },
+      "inferred_physical_cfg_sample_totals": {
+        "free180": 91292,
+        "reload_role7000": 89162,
+        "target": 64000
+      },
+      "inferred_physical_target_sample_totals": {
+        "free180": 45646,
+        "reload_role7000": 44581,
+        "target": 32000
+      },
+      "method_counts": {
+        "free180": 32,
+        "reload_role7000": 32,
+        "target": 32
+      },
+      "physical_counter_and_cfg_identities_pass": true,
+      "proposal_slots_per_rank": [
+        8
+      ],
+      "rows": 96
+    },
+    "g2": {
+      "active_rank_indices": {
+        "free180": [
+          0,
+          1
+        ],
+        "reload_role7000": [
+          0,
+          1
+        ],
+        "target": [
+          0
+        ]
+      },
+      "inferred_physical_cfg_sample_totals": {
+        "free180": 91694,
+        "reload_role7000": 89222,
+        "target": 64000
+      },
+      "inferred_physical_target_sample_totals": {
+        "free180": 45847,
+        "reload_role7000": 44611,
+        "target": 32000
+      },
+      "method_counts": {
+        "free180": 32,
+        "reload_role7000": 32,
+        "target": 32
+      },
+      "physical_counter_and_cfg_identities_pass": true,
+      "proposal_slots_per_rank": [
+        4,
+        4
+      ],
+      "rows": 96
+    },
+    "g4": {
+      "active_rank_indices": {
+        "free180": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "reload_role7000": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "target": [
+          0
+        ]
+      },
+      "inferred_physical_cfg_sample_totals": {
+        "free180": 91476,
+        "reload_role7000": 88690,
+        "target": 64000
+      },
+      "inferred_physical_target_sample_totals": {
+        "free180": 45738,
+        "reload_role7000": 44345,
+        "target": 32000
+      },
+      "method_counts": {
+        "free180": 32,
+        "reload_role7000": 32,
+        "target": 32
+      },
+      "physical_counter_and_cfg_identities_pass": true,
+      "proposal_slots_per_rank": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "rows": 96
+    },
+    "g8": {
+      "active_rank_indices": {
+        "free180": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "reload_role7000": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "target": [
+          0
+        ]
+      },
+      "inferred_physical_cfg_sample_totals": {
+        "free180": 91566,
+        "reload_role7000": 89326,
+        "target": 64000
+      },
+      "inferred_physical_target_sample_totals": {
+        "free180": 45783,
+        "reload_role7000": 44663,
+        "target": 32000
+      },
+      "method_counts": {
+        "free180": 32,
+        "reload_role7000": 32,
+        "target": 32
+      },
+      "physical_counter_and_cfg_identities_pass": true,
+      "proposal_slots_per_rank": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": 96
+    }
+  },
+  "schema_version": 2,
+  "strict_verifier_modified": false,
+  "total_rows_checked": 384,
+  "transferred_full_round_contract": {
+    "coarse_backbone_calls_per_full_round": 1,
+    "coarse_head_predictions_per_full_round": 7,
+    "effective_horizon": 8,
+    "recursive_horizon_base_length": 8,
+    "recursive_horizon_enabled": false,
+    "recursive_horizon_stride": 8,
+    "requested_horizon": 8,
+    "rerun_backbone_calls_per_full_round": 1,
+    "rerun_batch_per_full_round": 8,
+    "source": "frozen U0 live-hook audit",
+    "terminal_coarse_prediction_omitted": true,
+    "total_backbone_calls_per_full_round": 2,
+    "total_backbone_samples_per_full_round": 9,
+    "total_head_predictions_per_full_round": 15
+  }
+}

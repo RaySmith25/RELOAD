@@ -1,0 +1,100 @@
+{
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20260918,
+  "input": ".server_patch/experiments/review_coverage_sep18/results/training_free_drafter_g8_v2/result.json",
+  "methods": {
+    "free180": {
+      "mean_acceptance_rate": 0.5777307760402141,
+      "mean_e2e_s": 7.70579994142463,
+      "mean_strict_al": 4.5836885462600545,
+      "mean_target_forwards": 322.3203125
+    },
+    "reload_role7000": {
+      "mean_acceptance_rate": 0.6040789314575505,
+      "mean_e2e_s": 7.00434793986642,
+      "mean_strict_al": 4.785605911294278,
+      "mean_target_forwards": 314.4921875
+    },
+    "target": {
+      "mean_acceptance_rate": null,
+      "mean_e2e_s": 15.100344352962566,
+      "mean_strict_al": null,
+      "mean_target_forwards": 1000.0
+    },
+    "training_free_drafter": {
+      "mean_acceptance_rate": 0.1657343014150579,
+      "mean_e2e_s": 9.26189638004871,
+      "mean_strict_al": 1.318053002114015,
+      "mean_target_forwards": 432.9140625
+    }
+  },
+  "paired_bootstrap": {
+    "free180": {
+      "delta_al_vs_free": 0.0,
+      "delta_al_vs_free_ci95": [
+        0.0,
+        0.0
+      ],
+      "delta_calls_vs_free": 0.0,
+      "delta_calls_vs_free_ci95": [
+        0.0,
+        0.0
+      ],
+      "free_speedup": 1.0,
+      "free_speedup_ci95": [
+        1.0,
+        1.0
+      ],
+      "target_speedup": 1.9596076290258388,
+      "target_speedup_ci95": [
+        1.946582649442596,
+        1.9728068608634655
+      ]
+    },
+    "reload_role7000": {
+      "delta_al_vs_free": 0.2019173650342232,
+      "delta_al_vs_free_ci95": [
+        0.14934004275163992,
+        0.2534241680493598
+      ],
+      "delta_calls_vs_free": -7.828125,
+      "delta_calls_vs_free_ci95": [
+        -10.15625,
+        -5.4765625
+      ],
+      "free_speedup": 1.1001452251630417,
+      "free_speedup_ci95": [
+        1.0919574149762306,
+        1.1082565394435255
+      ],
+      "target_speedup": 2.1558529762658454,
+      "target_speedup_ci95": [
+        2.141027532846393,
+        2.1709179164128796
+      ]
+    },
+    "training_free_drafter": {
+      "delta_al_vs_free": -3.2656355441460394,
+      "delta_al_vs_free_ci95": [
+        -3.3133271202135104,
+        -3.2181260531630325
+      ],
+      "delta_calls_vs_free": 110.59375,
+      "delta_calls_vs_free_ci95": [
+        107.2265625,
+        113.8984375
+      ],
+      "free_speedup": 0.831989435557052,
+      "free_speedup_ci95": [
+        0.824847396549841,
+        0.8393582382748462
+      ],
+      "target_speedup": 1.6303728451865005,
+      "target_speedup_ci95": [
+        1.6199341375212593,
+        1.6408817350848015
+      ]
+    }
+  },
+  "paired_cases": 128
+}

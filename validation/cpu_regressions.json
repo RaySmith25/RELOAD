@@ -1,0 +1,417 @@
+{
+  "command": "MKL_CBWR=COMPATIBLE CUDA_VISIBLE_DEVICES=\"\" python -m pytest -q -p no:cacheprovider",
+  "tests": 102,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "name": "test_log_acceptance_matches_gaussian_density_ratio",
+      "class": "tests.test_acceptance_probability"
+    },
+    {
+      "name": "test_terminal_coarse_omission_matches_full_rerun[shared_causal]",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_terminal_coarse_omission_matches_full_rerun[independent]",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_terminal_coarse_omission_preserves_strict_sampler[sample]",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_terminal_coarse_omission_preserves_strict_sampler[block]",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_tensor_diagnostics_keep_the_complete_coarse_prediction",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_terminal_coarse_omission_tracks_dynamic_length[2]",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_terminal_coarse_omission_tracks_dynamic_length[3]",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_terminal_coarse_omission_tracks_dynamic_length[5]",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_terminal_coarse_omission_tracks_dynamic_length[8]",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_single_step_tail_keeps_the_anchor_prediction",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_existing_sampler_keeps_block_plus_carried_context_disabled",
+      "class": "tests.test_coarse_parent_only"
+    },
+    {
+      "name": "test_cached_target_context_matches_expanded_hidden_path",
+      "class": "tests.test_context_cache_fast_path"
+    },
+    {
+      "name": "test_end_to_end_all_accept_reaches_terminal_state",
+      "class": "tests.test_end_to_end"
+    },
+    {
+      "name": "test_target_hidden_states_are_captured_in_one_target_forward",
+      "class": "tests.test_kv_parallel_drafter"
+    },
+    {
+      "name": "test_dflash_uses_one_block_without_expanding_backbone_batch",
+      "class": "tests.test_kv_parallel_drafter"
+    },
+    {
+      "name": "test_dflash_context_bypasses_query_projection_and_receives_gradients",
+      "class": "tests.test_kv_parallel_drafter"
+    },
+    {
+      "name": "test_dflash_does_not_fuse_the_legacy_free_top_feature_into_input",
+      "class": "tests.test_kv_parallel_drafter"
+    },
+    {
+      "name": "test_dflash_requires_exactly_five_target_layers_and_features",
+      "class": "tests.test_kv_parallel_drafter"
+    },
+    {
+      "name": "test_dflash_freezes_shared_modules_and_trains_only_draft_side",
+      "class": "tests.test_kv_parallel_drafter"
+    },
+    {
+      "name": "test_zero_initialized_delta_is_exact_and_only_adapter_is_trainable",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_merged_weight_matches_adapter_without_bias_change",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_role_adapter_spec_preserves_uniform_defaults_and_accepts_overrides",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_role_adapter_spec_rejects_invalid_overrides[keywords0-ValueError]",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_role_adapter_spec_rejects_invalid_overrides[keywords1-ValueError]",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_role_adapter_spec_rejects_invalid_overrides[keywords2-TypeError]",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_role_adapter_spec_rejects_invalid_overrides[keywords3-ValueError]",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_role_adapter_spec_rejects_invalid_overrides[keywords4-TypeError]",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_nonuniform_ranks_are_installed_on_the_requested_modules",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_uniform_state_dict_remains_strictly_loadable",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_full_role_adapter_merge_preserves_every_target_linear",
+      "class": "tests.test_low_rank_role_specialization"
+    },
+    {
+      "name": "test_packed_free_matches_one_local_call_per_source[1]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_packed_free_matches_one_local_call_per_source[4]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_packed_free_matches_one_local_call_per_source[8]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_current_noise_cannot_change_its_own_drift[0]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_current_noise_cannot_change_its_own_drift[2]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_current_noise_cannot_change_its_own_drift[3]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_verification_partitions_every_proposal_once[1]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_verification_partitions_every_proposal_once[2]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_verification_partitions_every_proposal_once[4]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_verification_partitions_every_proposal_once[8]",
+      "class": "tests.test_packed_controls"
+    },
+    {
+      "name": "test_packed_target_matches_serial_target",
+      "class": "tests.test_packed_verification"
+    },
+    {
+      "name": "test_parallel_drafter_shape_dtype_gradient_and_single_block_call",
+      "class": "tests.test_parallel_drafter"
+    },
+    {
+      "name": "test_parallel_drafter_is_deterministic_and_autoregressive_checkpoint_adapts",
+      "class": "tests.test_parallel_drafter"
+    },
+    {
+      "name": "test_length_one_exactly_matches_serial_drafter_after_adaptation",
+      "class": "tests.test_parallel_drafter"
+    },
+    {
+      "name": "test_absolute_timestep_heads_are_independent",
+      "class": "tests.test_parallel_drafter"
+    },
+    {
+      "name": "test_parallel_timesteps_must_be_consecutive",
+      "class": "tests.test_parallel_drafter"
+    },
+    {
+      "name": "test_parallel_rollout_matches_manual_scheduler_construction",
+      "class": "tests.test_parallel_drafter"
+    },
+    {
+      "name": "test_parallel_teacher_input_uses_detached_on_policy_prefix",
+      "class": "tests.test_parallel_training"
+    },
+    {
+      "name": "test_parallel_teacher_input_validates_position",
+      "class": "tests.test_parallel_training"
+    },
+    {
+      "name": "test_parallel_teacher_batch_uses_one_detached_rollout_for_all_heads",
+      "class": "tests.test_parallel_training"
+    },
+    {
+      "name": "test_weighted_parallel_noise_loss_supervises_every_head",
+      "class": "tests.test_parallel_training"
+    },
+    {
+      "name": "test_identical_means_always_accept",
+      "class": "tests.test_reflection_coupling"
+    },
+    {
+      "name": "test_zero_variance_point_mass_is_exact",
+      "class": "tests.test_reflection_coupling"
+    },
+    {
+      "name": "test_high_dimensional_target_marginal_and_acceptance",
+      "class": "tests.test_reflection_coupling"
+    },
+    {
+      "name": "test_step_zero_matches_shared_weight_packed_rerun",
+      "class": "tests.test_role_decoupled_dflash"
+    },
+    {
+      "name": "test_only_reencoder_owned_dflash_parameters_are_trainable",
+      "class": "tests.test_role_decoupled_dflash"
+    },
+    {
+      "name": "test_transition_mean_matches_free_equation_29",
+      "class": "tests.test_scheduler"
+    },
+    {
+      "name": "test_schedule_is_stateless_and_replayable",
+      "class": "tests.test_scheduler"
+    },
+    {
+      "name": "test_target_feature_and_drafter_shapes",
+      "class": "tests.test_shapes"
+    },
+    {
+      "name": "test_drafter_unfreezes_owned_copy_but_not_shared_embeddings",
+      "class": "tests.test_shapes"
+    },
+    {
+      "name": "test_position_acceptance_and_prefix_survival_statistics",
+      "class": "tests.test_statistics"
+    },
+    {
+      "name": "test_rejection_carries_parent_of_reflection_residual",
+      "class": "tests.test_target_context_carry"
+    },
+    {
+      "name": "test_full_accept_carries_parent_of_last_proposal",
+      "class": "tests.test_target_context_carry"
+    },
+    {
+      "name": "test_select_context_preserves_sample_batch",
+      "class": "tests.test_target_context_carry"
+    },
+    {
+      "name": "test_missing_hidden_features_is_rejected",
+      "class": "tests.test_target_context_carry"
+    },
+    {
+      "name": "test_carry_reaches_terminal_state_with_fewer_target_calls",
+      "class": "tests.test_target_context_carry"
+    },
+    {
+      "name": "test_wrapper_does_not_change_target_output",
+      "class": "tests.test_target_equivalence"
+    },
+    {
+      "name": "test_draft_length_zero_is_seedwise_target_equivalent",
+      "class": "tests.test_target_equivalence"
+    },
+    {
+      "name": "test_cfg_matches_official_first_half_three_channel_rule",
+      "class": "tests.test_target_equivalence"
+    },
+    {
+      "name": "test_batch_layout_preserves_historical_accumulation_one",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_batch_layout_uses_effective_global_batch_semantics",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_invalid_batch_layout_is_rejected[training0-4]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_invalid_batch_layout_is_rejected[training1-4]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_invalid_batch_layout_is_rejected[training2-0]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_historical_config_defaults_are_resume_compatible",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed0]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed1]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed2]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed3]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed4]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed5]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed6]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed7]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed8]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed9]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_contract_rejects_training_semantic_changes[changed10]",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_resume_cursor_supports_historical_and_mid_epoch_checkpoints",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_checkpoint_progress_distinguishes_mid_epoch_and_epoch_end",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_step_checkpoint_schedule_uses_optimizer_steps",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_legacy_resume_contract_missing_new_fields_is_compatible",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_max_step_cap_short_circuits_completed_resume",
+      "class": "tests.test_train_free_runtime"
+    },
+    {
+      "name": "test_affine_prefix_inputs_matches_serial_ddpm_rollout",
+      "class": "tests.test_vectorized_rollout"
+    },
+    {
+      "name": "test_affine_prefix_inputs_handles_terminal_zero_variance_step",
+      "class": "tests.test_vectorized_rollout"
+    },
+    {
+      "name": "test_short_prefix_with_endpoint_matches_full_prefix_sources",
+      "class": "tests.test_vectorized_rollout"
+    },
+    {
+      "name": "test_empty_prefix_endpoint_is_the_anchor",
+      "class": "tests.test_vectorized_rollout"
+    },
+    {
+      "name": "test_affine_prefix_inputs_can_retain_the_final_endpoint",
+      "class": "tests.test_vectorized_rollout"
+    },
+    {
+      "name": "test_affine_prefix_inputs_empty_endpoint_is_anchor",
+      "class": "tests.test_vectorized_rollout"
+    },
+    {
+      "name": "test_vectorized_strict_coupling_matches_scalar_with_fixed_uniforms",
+      "class": "tests.test_vectorized_verification"
+    },
+    {
+      "name": "test_vectorized_strict_coupling_all_accepts",
+      "class": "tests.test_vectorized_verification"
+    },
+    {
+      "name": "test_all_accept_prefix",
+      "class": "tests.test_verification_prefix"
+    },
+    {
+      "name": "test_middle_rejection_discards_suffix_and_commits_correction",
+      "class": "tests.test_verification_prefix"
+    }
+  ]
+}

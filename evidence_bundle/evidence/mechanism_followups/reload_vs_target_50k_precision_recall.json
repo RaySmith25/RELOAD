@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "protocol": "Improved precision/recall on torch-fidelity Inception-2048 features",
+  "samples_per_method": 50000,
+  "nearest_neighbors": 3,
+  "precision_reload_in_target_manifold": 0.7229400277137756,
+  "recall_target_in_reload_manifold": 0.7289000153541565,
+  "precision_hits": 36147,
+  "recall_hits": 36445,
+  "strict_verifier_modified": false,
+  "notes": "Target-relative generated-distribution diagnostic; not an official ImageNet precision/recall result."
+}

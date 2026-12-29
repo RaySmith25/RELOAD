@@ -1,0 +1,70 @@
+{
+  "host": "node-1",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "configs": [
+    {
+      "method": "free_strict",
+      "target": {
+        "dit_root": "upstream/DiT-main",
+        "model": "DiT-XL/2",
+        "checkpoint": "checkpoints/DiT-XL-2-256x256.pt",
+        "image_size": 256,
+        "num_classes": 1000,
+        "class_dropout_probability": 0.1,
+        "dtype": "fp32"
+      },
+      "schedule": {
+        "type": "ddpm_fixed_posterior",
+        "num_train_timesteps": 1000,
+        "beta_start": 0.0001,
+        "beta_end": 0.02
+      },
+      "runtime": {
+        "float32_matmul_precision": "high",
+        "allow_tf32": true
+      },
+      "free": {
+        "draft_length": 8,
+        "max_draft_length": 8,
+        "drafter_architecture": "parallel_dflash_role_low_rank",
+        "draft_strategy": "parallel",
+        "draft_depth": 1,
+        "parallel_head_rank": 16,
+        "role_low_rank": 8,
+        "role_low_rank_alpha": 8,
+        "role_low_rank_merge_for_inference": true,
+        "packed_state_rerun_noise_mode": "shared_causal",
+        "check_packed_state_rerun_chain": false,
+        "omit_unused_terminal_coarse_prediction": true,
+        "recursive_horizon_enabled": false,
+        "recursive_horizon_base_length": 8,
+        "recursive_horizon_stride": 8,
+        "target_hidden_layers": [
+          1,
+          7,
+          13,
+          19,
+          25
+        ],
+        "drafter_checkpoint": "checkpoints/role_lowrank8_dflash180120_effect_full8000_step007000.pt",
+        "checkpoint_state": "ema",
+        "strict_verification": true,
+        "relax_verification": false,
+        "verification_mode": "sample"
+      },
+      "sampling": {
+        "seed": 0,
+        "batch_size": 1,
+        "class_labels": [
+          207
+        ],
+        "guidance_scale": 1.5,
+        "output": "outputs/role_lowrank8_dflash180120_effect_full8000_step007000_h16_ema_eval.pt"
+      }
+    }
+  ],
+  "bank": null,
+  "visible_devices": "1",
+  "strict_verifier_modified": false
+}

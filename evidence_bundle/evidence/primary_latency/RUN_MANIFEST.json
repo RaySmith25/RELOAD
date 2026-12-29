@@ -1,0 +1,70 @@
+{
+  "campaign": "u2_g8_paper_three_dflash180_role7000_locked256_aug30_anonymous",
+  "status": "complete",
+  "started_utc": "2026-08-30T15:56:18Z",
+  "completed_local_date": "2026-08-31",
+  "host": "node-3",
+  "gpu_allocation": {
+    "world_size": 8,
+    "physical_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "model": "NVIDIA A100-SXM4-80GB",
+    "worker_pids_count": 8,
+    "gpu_uuids_count": 8
+  },
+  "software": {
+    "python": "3.10.20",
+    "torch": "2.11.0+cu128",
+    "cuda_runtime": "12.8",
+    "cudnn": 91900,
+    "nvidia_driver": "565.57.01"
+  },
+  "protocol": {
+    "methods": [
+      "target",
+      "free180",
+      "reload_role7000"
+    ],
+    "measured_offset": 0,
+    "paired_cases": 256,
+    "horizon": 8,
+    "batch_size": 1,
+    "guidance_scale": 1.5,
+    "verification_mode": "sample",
+    "strict_verification": true,
+    "strict_verifier_modified": false,
+    "relax_verification": false,
+    "vectorized_verification": true,
+    "shared_causal_noise": true,
+    "recursive_horizon_enabled": false,
+    "omit_unused_terminal_coarse_prediction": true,
+    "method_order": "balanced three-way rotation stored per row"
+  },
+  "bootstrap": {
+    "resamples": 50000,
+    "seed": 20260831,
+    "unit": "paired case index"
+  },
+  "integrity_rules": [
+    "admit only exactly 768 rows covering sample indices 0..255 for all three methods",
+    "require target active rank [0] and FREE/ReLoaD active ranks [0..7]",
+    "require per-rank physical-forward identities",
+    "invalidate the campaign if gpu_process_audit.log contains any foreign GPU PID",
+    "require the launcher-created done marker before aggregation"
+  ],
+  "final_integrity": {
+    "pass": true,
+    "rows": 768,
+    "paired_cases": 256,
+    "foreign_gpu_pids_count": 0,
+    "strict_verifier_modified": false
+  }
+}

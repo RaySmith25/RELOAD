@@ -1,0 +1,12 @@
+{
+  "parameters": {
+    "blocks.0.adaLN_modulation.1.weight": 7962624,
+    "blocks.0.adaLN_modulation.1.bias": 6912,
+    "context_projection.weight": 6635520
+  },
+  "total": 14605056,
+  "coarse_frozen": true,
+  "seed": 20260818,
+  "shared_gpu": true,
+  "formal_training_time_valid": false
+}

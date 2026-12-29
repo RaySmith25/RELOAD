@@ -1,0 +1,114 @@
+{
+  "bootstrap_resamples": 50000,
+  "bootstrap_seed": 20260831,
+  "gpu_isolation": {
+    "expected_worker_pids_count": 8,
+    "foreign_gpu_pids_count": 0,
+    "observed_gpu_pids_count": 8
+  },
+  "integrity_failures": [],
+  "method_counts": {
+    "free180": 256,
+    "reload_role7000": 256,
+    "target": 256
+  },
+  "methods": {
+    "free180": {
+      "cases": 256,
+      "mean_allocated_gpu_seconds": 48.73671947910043,
+      "mean_communication_seconds": 0.05305795459662477,
+      "mean_strict_al": 4.536344248136979,
+      "mean_target_forwards": 324.5078125,
+      "mean_wall_seconds": 6.092089934887554,
+      "median_wall_seconds": 6.079967208090238,
+      "peak_allocated_bytes_per_rank_max": 3169753088,
+      "pooled_acceptance_rate": 0.5704922117622749
+    },
+    "reload_role7000": {
+      "cases": 256,
+      "mean_allocated_gpu_seconds": 43.85870602041541,
+      "mean_communication_seconds": 0.05217395537874836,
+      "mean_strict_al": 4.764471944900045,
+      "mean_target_forwards": 315.29296875,
+      "mean_wall_seconds": 5.482338252551926,
+      "median_wall_seconds": 5.451209232909605,
+      "peak_allocated_bytes_per_rank_max": 3275006464,
+      "pooled_acceptance_rate": 0.5997294834825244
+    },
+    "target": {
+      "cases": 256,
+      "mean_allocated_gpu_seconds": 100.28045468991331,
+      "mean_communication_seconds": 0.0,
+      "mean_strict_al": null,
+      "mean_target_forwards": 1000.0,
+      "mean_wall_seconds": 12.535056836239164,
+      "median_wall_seconds": 12.525840718531981,
+      "peak_allocated_bytes_per_rank_max": 3169089024,
+      "pooled_acceptance_rate": null
+    }
+  },
+  "paired_bootstrap_95ci": {
+    "free_over_reload": [
+      1.1054999621838255,
+      1.1170247759931224
+    ],
+    "reload_minus_free_al": [
+      0.1918614937900532,
+      0.264801681675695
+    ],
+    "reload_minus_free_calls": [
+      -10.90625,
+      -7.54296875
+    ],
+    "target_over_reload": [
+      2.275143507764883,
+      2.2976645006755576
+    ]
+  },
+  "paired_cases": 256,
+  "paired_point_estimates": {
+    "free_over_reload": 1.1112210984157715,
+    "reload_al_wins": 202,
+    "reload_minus_free_al": 0.22812769676306566,
+    "reload_minus_free_calls": -9.21484375,
+    "reload_timing_wins": 254,
+    "target_over_reload": 2.2864435317183007
+  },
+  "pass_integrity": true,
+  "protocol_integrity": {
+    "allow_tf32": true,
+    "cuda_version": "12.8",
+    "device_names": [
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB"
+    ],
+    "distributed_harness_methods": [
+      "target",
+      "free180",
+      "reload_role7000"
+    ],
+    "float32_matmul_precision": "high",
+    "required_fields": {
+      "batch_size": 1,
+      "gpu_count": 8,
+      "guidance_scale": 1.5,
+      "horizon": 8,
+      "measured_count": 256,
+      "relax_verification": false,
+      "selection_permitted": false,
+      "strict_verification": true,
+      "strict_verifier_modified": false,
+      "verification_mode": "sample",
+      "world_size": 8
+    },
+    "torch_version": "2.11.0+cu128",
+    "visible_devices": "0,1,2,3,4,5,6,7"
+  },
+  "schema_version": 1
+}

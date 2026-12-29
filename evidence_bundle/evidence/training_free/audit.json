@@ -1,0 +1,18 @@
+{
+  "integrity_pass": true,
+  "paired_cases": 128,
+  "rows": 512,
+  "gpu_count": 8,
+  "strict_verifier_modified": false,
+  "training_free_zero_drafter_counters": true,
+  "physical_counter_checks_pass": true,
+  "occupancy_snapshots": 515,
+  "first_snapshot": "2026-09-18T02:43:56Z",
+  "last_snapshot": "2026-09-18T04:10:52Z",
+  "observed_gpu_pids_count": 16,
+  "unrecognized_gpu_pids_count": 0,
+  "no_external_gpu_process_observed": true,
+  "occupancy_limit": "Periodic observations, not proof of continuous exclusivity.",
+  "baseline_scope": "One-step-lagged verified Target score reuse, unchanged sample-level reflection; not a full reproduction of the block-verifier paper.",
+  "target_execution": "B=1 sequential Target runs on rank zero inside the same G-rank harness; nonzero ranks remain allocated and wait because Target has no packed proposal batch to partition"
+}

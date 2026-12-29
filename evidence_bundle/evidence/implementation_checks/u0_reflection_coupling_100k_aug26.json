@@ -1,0 +1,190 @@
+{
+  "audit": "U0 correctness and execution graph",
+  "stage": "coupling",
+  "strict_verifier_modified": false,
+  "command": "scripts/audit_u0_correctness.py --stage coupling --coupling-device cuda:0 --coupling-samples 100000 --coupling-chunk-size 512 --output results/u0_reflection_coupling_100k_aug26.json",
+  "root": "archive/FREE_DFlash_DSpark",
+  "git": {
+    "commit": null,
+    "branch": null,
+    "dirty": null,
+    "status_porcelain": null
+  },
+  "implementation_files": [
+    {
+      "path": "project/free/coupling.py",
+      "exists": true,
+      "size_bytes": 14977
+    },
+    {
+      "path": "project/free/rollout.py",
+      "exists": true,
+      "size_bytes": 47305
+    },
+    {
+      "path": "project/free/sampler.py",
+      "exists": true,
+      "size_bytes": 20828
+    },
+    {
+      "path": "project/free/verification.py",
+      "exists": true,
+      "size_bytes": 14360
+    },
+    {
+      "path": "project/scripts/audit_u0_correctness.py",
+      "exists": true,
+      "size_bytes": 41555
+    }
+  ],
+  "torch_version": "2.11.0+cu128",
+  "gpu": {
+    "name": "NVIDIA A100-SXM4-80GB",
+    "capability": [
+      8,
+      0
+    ],
+    "torch_cuda": "12.8"
+  },
+  "protocol": {
+    "samples_per_condition": 100000,
+    "chunk_size": 512,
+    "device": "cuda:0",
+    "conditions": [
+      {
+        "name": "identical_d1_v1",
+        "dimension": 1,
+        "normalized_shift": 0.0,
+        "variance": 1.0
+      },
+      {
+        "name": "small_d1_v025",
+        "dimension": 1,
+        "normalized_shift": 0.5,
+        "variance": 0.25
+      },
+      {
+        "name": "medium_d3_v1",
+        "dimension": 3,
+        "normalized_shift": 1.0,
+        "variance": 1.0
+      },
+      {
+        "name": "large_d64_v4",
+        "dimension": 64,
+        "normalized_shift": 2.0,
+        "variance": 4.0
+      },
+      {
+        "name": "latent4096_v1",
+        "dimension": 4096,
+        "normalized_shift": 1.0,
+        "variance": 1.0
+      }
+    ],
+    "marginal_checks": [
+      "analytic maximal-coupling acceptance",
+      "Target coordinate means and variances",
+      "Target radial second moment",
+      "one-dimensional projected Target KS"
+    ]
+  },
+  "conditions": [
+    {
+      "name": "identical_d1_v1",
+      "dimension": 1,
+      "normalized_shift": 0.0,
+      "variance": 1.0,
+      "samples": 100000,
+      "observed_acceptance": 1.0,
+      "analytic_acceptance": 1.0,
+      "acceptance_abs_error": 0.0,
+      "acceptance_six_sigma_tolerance": 0.00010001897366596101,
+      "target_marginal_coordinate_mean_max_z": 2.1843600669748566,
+      "target_marginal_coordinate_variance_max_z": 0.5604436133271408,
+      "target_marginal_radial_mean": 1.0025440817910007,
+      "target_marginal_radial_expected": 1.0,
+      "target_marginal_radial_z": 0.5688739824997069,
+      "target_marginal_projection_ks": 0.0033897347117569643,
+      "target_marginal_projection_ks_threshold": 0.006324555320336758,
+      "pass": true
+    },
+    {
+      "name": "small_d1_v025",
+      "dimension": 1,
+      "normalized_shift": 0.5,
+      "variance": 0.25,
+      "samples": 100000,
+      "observed_acceptance": 0.80338,
+      "analytic_acceptance": 0.8025873486341526,
+      "acceptance_abs_error": 0.0007926513658473855,
+      "acceptance_six_sigma_tolerance": 0.007652398474707182,
+      "target_marginal_coordinate_mean_max_z": 0.3746954102681804,
+      "target_marginal_coordinate_variance_max_z": 0.942053687261386,
+      "target_marginal_radial_mean": 1.0042043750678329,
+      "target_marginal_radial_expected": 1.0,
+      "target_marginal_radial_z": 0.9401268454579627,
+      "target_marginal_projection_ks": 0.0017803570041162453,
+      "target_marginal_projection_ks_threshold": 0.006324555320336758,
+      "pass": true
+    },
+    {
+      "name": "medium_d3_v1",
+      "dimension": 3,
+      "normalized_shift": 1.0,
+      "variance": 1.0,
+      "samples": 100000,
+      "observed_acceptance": 0.61595,
+      "analytic_acceptance": 0.6170750774519738,
+      "acceptance_abs_error": 0.001125077451973766,
+      "acceptance_six_sigma_tolerance": 0.00932310324382532,
+      "target_marginal_coordinate_mean_max_z": 0.9644073407303347,
+      "target_marginal_coordinate_variance_max_z": 1.1244347174997495,
+      "target_marginal_radial_mean": 2.996309467157559,
+      "target_marginal_radial_expected": 3.0,
+      "target_marginal_radial_z": 0.47644574124685435,
+      "target_marginal_projection_ks": 0.0020078117154144204,
+      "target_marginal_projection_ks_threshold": 0.006324555320336758,
+      "pass": true
+    },
+    {
+      "name": "large_d64_v4",
+      "dimension": 64,
+      "normalized_shift": 2.0,
+      "variance": 4.0,
+      "samples": 100000,
+      "observed_acceptance": 0.31678,
+      "analytic_acceptance": 0.31731050786291415,
+      "acceptance_abs_error": 0.0005305078629141424,
+      "acceptance_six_sigma_tolerance": 0.008930902434438379,
+      "target_marginal_coordinate_mean_max_z": 2.404769663138732,
+      "target_marginal_coordinate_variance_max_z": 2.279940204245813,
+      "target_marginal_radial_mean": 63.98886126594517,
+      "target_marginal_radial_expected": 64.0,
+      "target_marginal_radial_z": 0.31133708162369994,
+      "target_marginal_projection_ks": 0.0015953490595704833,
+      "target_marginal_projection_ks_threshold": 0.006324555320336758,
+      "pass": true
+    },
+    {
+      "name": "latent4096_v1",
+      "dimension": 4096,
+      "normalized_shift": 1.0,
+      "variance": 1.0,
+      "samples": 100000,
+      "observed_acceptance": 0.61485,
+      "analytic_acceptance": 0.6170750774519738,
+      "acceptance_abs_error": 0.002225077451973756,
+      "acceptance_six_sigma_tolerance": 0.00932310324382532,
+      "target_marginal_coordinate_mean_max_z": 3.796259152763422,
+      "target_marginal_coordinate_variance_max_z": 3.544993791193168,
+      "target_marginal_radial_mean": 4096.578094512835,
+      "target_marginal_radial_expected": 4096.0,
+      "target_marginal_radial_z": 2.0197791064367645,
+      "target_marginal_projection_ks": 0.0017886775014614997,
+      "target_marginal_projection_ks_threshold": 0.006324555320336758,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

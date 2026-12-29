@@ -1,0 +1,20 @@
+{
+  "selection_metric": "minimum mean paired wall-clock on selection bank",
+  "source": "project/results/paper_review_queue_sep07_redacted/fair_horizon_g4/selection64.json",
+  "choices": {
+    "free": {
+      "method": "free_h8",
+      "horizon": 8,
+      "wall_seconds_mean": 7.1677156221562655,
+      "strict_al": 4.53812411032299,
+      "target_forwards": 324.28125
+    },
+    "reload": {
+      "method": "ours_h8",
+      "horizon": 8,
+      "wall_seconds_mean": 6.242984403000719,
+      "strict_al": 4.767247707138926,
+      "target_forwards": 315.1875
+    }
+  }
+}

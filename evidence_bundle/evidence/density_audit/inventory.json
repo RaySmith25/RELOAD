@@ -1,0 +1,110 @@
+[
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_final.pt",
+    "size": 585220975
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000200.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000225.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000250.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000275.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000300.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000325.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000350.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000375.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000400.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000500.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step000750.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step001000.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step001250.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step001500.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step001750.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step002000.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step002250.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step002500.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step002750.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step003000.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step003500.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step004000.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step005000.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step006000.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step007000.pt",
+    "size": 583071525
+  },
+  {
+    "path": "project/checkpoints/role_lowrank8_dflash180120_effect_full8000_step008000.pt",
+    "size": 583071525
+  }
+]

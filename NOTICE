@@ -1,0 +1,10 @@
+RELOAD
+Packed Future-State Re-Encoding for Low-Latency Exact Speculative Diffusion
+
+Original implementation by Xirong Wang, Haozhi Han and Ruge Zhang.
+The Apache License, Version 2.0 applies to the authors' original software.
+See THIRD_PARTY_NOTICES.md for the scope of this license.
+
+The DiT model definition is copyright Meta Platforms, Inc. and affiliates.
+Its original license is in upstream/DiT-main/LICENSE.txt.
+The separately distributed model checkpoints carry their own terms.

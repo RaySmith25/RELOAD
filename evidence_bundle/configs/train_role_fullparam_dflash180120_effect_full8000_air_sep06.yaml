@@ -1,0 +1,65 @@
+method: free_strict
+target:
+  dit_root: upstream/DiT-main
+  model: DiT-XL/2
+  checkpoint: checkpoints/DiT-XL-2-256x256.pt
+  image_size: 256
+  num_classes: 1000
+  class_dropout_probability: 0.1
+  dtype: fp32
+schedule:
+  type: ddpm_fixed_posterior
+  num_train_timesteps: 1000
+  beta_start: 0.0001
+  beta_end: 0.02
+runtime:
+  float32_matmul_precision: high
+  allow_tf32: true
+free:
+  draft_length: 8
+  max_draft_length: 8
+  drafter_architecture: parallel_dflash_role_decoupled
+  draft_strategy: parallel
+  draft_depth: 1
+  parallel_head_rank: 16
+  target_hidden_layers: [1, 7, 13, 19, 25]
+  drafter_checkpoint: checkpoints/role_fullparam_dflash180120_effect_full8000_step007000.pt
+  checkpoint_state: ema
+  strict_verification: true
+  relax_verification: false
+sampling:
+  seed: 20260818
+  batch_size: 1
+  class_labels: [207]
+  guidance_scale: 1.5
+  output: outputs/role_fullparam_dflash180120_effect_full8000.pt
+training:
+  required_world_size: 1
+  data_root: data/imagenet/train
+  subset_fraction: 0.3
+  global_batch_size: 16
+  gradient_accumulation_steps: 16
+  num_workers: 4
+  epochs: 200
+  max_steps: 8000
+  learning_rate: 0.0001
+  weight_decay: 0.0
+  parallel_draft_length: 8
+  parallel_supervision: weighted_all
+  parallel_head_loss_weights: [0.24, 0.19, 0.15, 0.12, 0.10, 0.08, 0.07, 0.05]
+  parallel_teacher_position_chunk_size: 8
+  feature_weight: 0.0
+  smooth_weight: 0.0
+  label_dropout_probability: 0.1
+  ema_decay: 0.99
+  log_interval: 50
+  save_every_epochs: 1
+  float32_matmul_precision: high
+  allow_tf32: true
+  autocast_dtype: bf16
+  vae: archive/sd-vae-ft-mse
+  initial_drafter_checkpoint: checkpoints/parallel_dflash_1block_weighted8_bf16_step180120.pt
+  initial_checkpoint_state: ema
+  output_checkpoint: checkpoints/role_fullparam_dflash180120_effect_full8000_final.pt
+  selection_checkpoint_steps: [200, 250, 500, 1000, 2000, 4000, 7000, 8000]
+  selection_checkpoint_pattern: checkpoints/role_fullparam_dflash180120_effect_full8000_step{step:06d}.pt

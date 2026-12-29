@@ -1,0 +1,1347 @@
+{
+  "schema_version": 1,
+  "experiment": "U2 H8 unified main experiment",
+  "selection_permitted": false,
+  "namespace": "reload-u2-h8-final-v1-20260826",
+  "size": 256,
+  "measured": [
+    {
+      "sample_index": 0,
+      "seed": 1863345657683296290,
+      "class_label": 134
+    },
+    {
+      "sample_index": 1,
+      "seed": 1776368226742960187,
+      "class_label": 318
+    },
+    {
+      "sample_index": 2,
+      "seed": 1334876258862291672,
+      "class_label": 345
+    },
+    {
+      "sample_index": 3,
+      "seed": 7007902248231178839,
+      "class_label": 599
+    },
+    {
+      "sample_index": 4,
+      "seed": 1867812849298991243,
+      "class_label": 561
+    },
+    {
+      "sample_index": 5,
+      "seed": 2313402499769096743,
+      "class_label": 772
+    },
+    {
+      "sample_index": 6,
+      "seed": 7866835833620773351,
+      "class_label": 414
+    },
+    {
+      "sample_index": 7,
+      "seed": 6326139771796718983,
+      "class_label": 697
+    },
+    {
+      "sample_index": 8,
+      "seed": 4164109099004126615,
+      "class_label": 666
+    },
+    {
+      "sample_index": 9,
+      "seed": 2163008207682179084,
+      "class_label": 162
+    },
+    {
+      "sample_index": 10,
+      "seed": 3112309926938712844,
+      "class_label": 600
+    },
+    {
+      "sample_index": 11,
+      "seed": 4124981950424128642,
+      "class_label": 748
+    },
+    {
+      "sample_index": 12,
+      "seed": 3518372234081205247,
+      "class_label": 843
+    },
+    {
+      "sample_index": 13,
+      "seed": 925389475675200108,
+      "class_label": 430
+    },
+    {
+      "sample_index": 14,
+      "seed": 1503280128336624975,
+      "class_label": 819
+    },
+    {
+      "sample_index": 15,
+      "seed": 8197511638611423782,
+      "class_label": 754
+    },
+    {
+      "sample_index": 16,
+      "seed": 4081381984546046921,
+      "class_label": 394
+    },
+    {
+      "sample_index": 17,
+      "seed": 7366166561371325588,
+      "class_label": 734
+    },
+    {
+      "sample_index": 18,
+      "seed": 5064181585836111860,
+      "class_label": 716
+    },
+    {
+      "sample_index": 19,
+      "seed": 8437843209915982225,
+      "class_label": 670
+    },
+    {
+      "sample_index": 20,
+      "seed": 6995985406064968703,
+      "class_label": 316
+    },
+    {
+      "sample_index": 21,
+      "seed": 5323508634214803425,
+      "class_label": 982
+    },
+    {
+      "sample_index": 22,
+      "seed": 3623828063570326745,
+      "class_label": 168
+    },
+    {
+      "sample_index": 23,
+      "seed": 7472839954020137505,
+      "class_label": 993
+    },
+    {
+      "sample_index": 24,
+      "seed": 173743289147900387,
+      "class_label": 210
+    },
+    {
+      "sample_index": 25,
+      "seed": 6127856134171132981,
+      "class_label": 468
+    },
+    {
+      "sample_index": 26,
+      "seed": 442388787331468977,
+      "class_label": 8
+    },
+    {
+      "sample_index": 27,
+      "seed": 9101951921805921282,
+      "class_label": 278
+    },
+    {
+      "sample_index": 28,
+      "seed": 1857451692815834788,
+      "class_label": 581
+    },
+    {
+      "sample_index": 29,
+      "seed": 8608370399295753216,
+      "class_label": 796
+    },
+    {
+      "sample_index": 30,
+      "seed": 3813805649704962330,
+      "class_label": 436
+    },
+    {
+      "sample_index": 31,
+      "seed": 6009369571658697662,
+      "class_label": 580
+    },
+    {
+      "sample_index": 32,
+      "seed": 7352119640044739781,
+      "class_label": 680
+    },
+    {
+      "sample_index": 33,
+      "seed": 5627666961367785646,
+      "class_label": 345
+    },
+    {
+      "sample_index": 34,
+      "seed": 4544394219850485831,
+      "class_label": 285
+    },
+    {
+      "sample_index": 35,
+      "seed": 2937324694804784343,
+      "class_label": 528
+    },
+    {
+      "sample_index": 36,
+      "seed": 1507275457116909649,
+      "class_label": 840
+    },
+    {
+      "sample_index": 37,
+      "seed": 8393010875246709031,
+      "class_label": 487
+    },
+    {
+      "sample_index": 38,
+      "seed": 5649582918314326264,
+      "class_label": 265
+    },
+    {
+      "sample_index": 39,
+      "seed": 3302937781978931474,
+      "class_label": 334
+    },
+    {
+      "sample_index": 40,
+      "seed": 7268018389833378229,
+      "class_label": 888
+    },
+    {
+      "sample_index": 41,
+      "seed": 407703762597695739,
+      "class_label": 614
+    },
+    {
+      "sample_index": 42,
+      "seed": 7574509468509022161,
+      "class_label": 127
+    },
+    {
+      "sample_index": 43,
+      "seed": 1624306591778187082,
+      "class_label": 599
+    },
+    {
+      "sample_index": 44,
+      "seed": 4160639202226378372,
+      "class_label": 808
+    },
+    {
+      "sample_index": 45,
+      "seed": 1389416693065481223,
+      "class_label": 772
+    },
+    {
+      "sample_index": 46,
+      "seed": 6763976882550612361,
+      "class_label": 200
+    },
+    {
+      "sample_index": 47,
+      "seed": 5988158296082737916,
+      "class_label": 215
+    },
+    {
+      "sample_index": 48,
+      "seed": 364749130364534881,
+      "class_label": 880
+    },
+    {
+      "sample_index": 49,
+      "seed": 3933104318313349969,
+      "class_label": 104
+    },
+    {
+      "sample_index": 50,
+      "seed": 5321044897134005467,
+      "class_label": 412
+    },
+    {
+      "sample_index": 51,
+      "seed": 5700383915838355795,
+      "class_label": 220
+    },
+    {
+      "sample_index": 52,
+      "seed": 2004671242101940646,
+      "class_label": 886
+    },
+    {
+      "sample_index": 53,
+      "seed": 3580266815611875311,
+      "class_label": 710
+    },
+    {
+      "sample_index": 54,
+      "seed": 1571388747922421152,
+      "class_label": 508
+    },
+    {
+      "sample_index": 55,
+      "seed": 2288706371984123681,
+      "class_label": 910
+    },
+    {
+      "sample_index": 56,
+      "seed": 8862782321049314361,
+      "class_label": 777
+    },
+    {
+      "sample_index": 57,
+      "seed": 6824364868578310670,
+      "class_label": 855
+    },
+    {
+      "sample_index": 58,
+      "seed": 5398269573719825356,
+      "class_label": 729
+    },
+    {
+      "sample_index": 59,
+      "seed": 1264046802534579234,
+      "class_label": 813
+    },
+    {
+      "sample_index": 60,
+      "seed": 4601493614906367697,
+      "class_label": 617
+    },
+    {
+      "sample_index": 61,
+      "seed": 1455627267090721974,
+      "class_label": 273
+    },
+    {
+      "sample_index": 62,
+      "seed": 3055349530908943961,
+      "class_label": 663
+    },
+    {
+      "sample_index": 63,
+      "seed": 5416922496833106222,
+      "class_label": 50
+    },
+    {
+      "sample_index": 64,
+      "seed": 5949610780394575783,
+      "class_label": 925
+    },
+    {
+      "sample_index": 65,
+      "seed": 8166140431249604467,
+      "class_label": 99
+    },
+    {
+      "sample_index": 66,
+      "seed": 305360452030080960,
+      "class_label": 912
+    },
+    {
+      "sample_index": 67,
+      "seed": 4751267848885556353,
+      "class_label": 780
+    },
+    {
+      "sample_index": 68,
+      "seed": 7955606798715210847,
+      "class_label": 525
+    },
+    {
+      "sample_index": 69,
+      "seed": 8640225949500466881,
+      "class_label": 825
+    },
+    {
+      "sample_index": 70,
+      "seed": 2666400474347624832,
+      "class_label": 368
+    },
+    {
+      "sample_index": 71,
+      "seed": 1704875668409205904,
+      "class_label": 51
+    },
+    {
+      "sample_index": 72,
+      "seed": 1473823501381442239,
+      "class_label": 220
+    },
+    {
+      "sample_index": 73,
+      "seed": 8323067434053043964,
+      "class_label": 737
+    },
+    {
+      "sample_index": 74,
+      "seed": 925060347410756601,
+      "class_label": 154
+    },
+    {
+      "sample_index": 75,
+      "seed": 2273586095387096449,
+      "class_label": 794
+    },
+    {
+      "sample_index": 76,
+      "seed": 3122466487456878980,
+      "class_label": 761
+    },
+    {
+      "sample_index": 77,
+      "seed": 6138401385329546267,
+      "class_label": 202
+    },
+    {
+      "sample_index": 78,
+      "seed": 4332831542474717065,
+      "class_label": 392
+    },
+    {
+      "sample_index": 79,
+      "seed": 1701554998012996922,
+      "class_label": 197
+    },
+    {
+      "sample_index": 80,
+      "seed": 4477594807074256660,
+      "class_label": 342
+    },
+    {
+      "sample_index": 81,
+      "seed": 6519253842938407726,
+      "class_label": 747
+    },
+    {
+      "sample_index": 82,
+      "seed": 1398690274419465924,
+      "class_label": 688
+    },
+    {
+      "sample_index": 83,
+      "seed": 4898735109763088397,
+      "class_label": 383
+    },
+    {
+      "sample_index": 84,
+      "seed": 3167764986009710997,
+      "class_label": 9
+    },
+    {
+      "sample_index": 85,
+      "seed": 8993398676269705106,
+      "class_label": 468
+    },
+    {
+      "sample_index": 86,
+      "seed": 2443870369339241016,
+      "class_label": 838
+    },
+    {
+      "sample_index": 87,
+      "seed": 6863435474172485685,
+      "class_label": 896
+    },
+    {
+      "sample_index": 88,
+      "seed": 958577483954587338,
+      "class_label": 268
+    },
+    {
+      "sample_index": 89,
+      "seed": 5472078887960476001,
+      "class_label": 117
+    },
+    {
+      "sample_index": 90,
+      "seed": 6632000510447647280,
+      "class_label": 958
+    },
+    {
+      "sample_index": 91,
+      "seed": 7238870147002990104,
+      "class_label": 328
+    },
+    {
+      "sample_index": 92,
+      "seed": 4890477316360748217,
+      "class_label": 633
+    },
+    {
+      "sample_index": 93,
+      "seed": 8129081893929331900,
+      "class_label": 824
+    },
+    {
+      "sample_index": 94,
+      "seed": 3369060295901895772,
+      "class_label": 415
+    },
+    {
+      "sample_index": 95,
+      "seed": 3659208278429144866,
+      "class_label": 951
+    },
+    {
+      "sample_index": 96,
+      "seed": 1934978494124003006,
+      "class_label": 37
+    },
+    {
+      "sample_index": 97,
+      "seed": 9154406202683698183,
+      "class_label": 480
+    },
+    {
+      "sample_index": 98,
+      "seed": 1099765733663478465,
+      "class_label": 867
+    },
+    {
+      "sample_index": 99,
+      "seed": 4447334503110993020,
+      "class_label": 731
+    },
+    {
+      "sample_index": 100,
+      "seed": 5595397568022171614,
+      "class_label": 476
+    },
+    {
+      "sample_index": 101,
+      "seed": 965734689361407946,
+      "class_label": 760
+    },
+    {
+      "sample_index": 102,
+      "seed": 8597384806244792777,
+      "class_label": 359
+    },
+    {
+      "sample_index": 103,
+      "seed": 179596320672858805,
+      "class_label": 372
+    },
+    {
+      "sample_index": 104,
+      "seed": 7196130865188864929,
+      "class_label": 784
+    },
+    {
+      "sample_index": 105,
+      "seed": 3242499009861239482,
+      "class_label": 986
+    },
+    {
+      "sample_index": 106,
+      "seed": 3627141338931254295,
+      "class_label": 610
+    },
+    {
+      "sample_index": 107,
+      "seed": 8731091769990405178,
+      "class_label": 427
+    },
+    {
+      "sample_index": 108,
+      "seed": 7372509877437328595,
+      "class_label": 533
+    },
+    {
+      "sample_index": 109,
+      "seed": 7528161009936280394,
+      "class_label": 442
+    },
+    {
+      "sample_index": 110,
+      "seed": 1423515391452287748,
+      "class_label": 558
+    },
+    {
+      "sample_index": 111,
+      "seed": 4065145954476363393,
+      "class_label": 357
+    },
+    {
+      "sample_index": 112,
+      "seed": 2610061343076473693,
+      "class_label": 981
+    },
+    {
+      "sample_index": 113,
+      "seed": 7715633381790735276,
+      "class_label": 740
+    },
+    {
+      "sample_index": 114,
+      "seed": 5857403240602702093,
+      "class_label": 268
+    },
+    {
+      "sample_index": 115,
+      "seed": 6416481422101559065,
+      "class_label": 493
+    },
+    {
+      "sample_index": 116,
+      "seed": 6039570886957862713,
+      "class_label": 51
+    },
+    {
+      "sample_index": 117,
+      "seed": 8244536344771542148,
+      "class_label": 474
+    },
+    {
+      "sample_index": 118,
+      "seed": 3609205986233780590,
+      "class_label": 340
+    },
+    {
+      "sample_index": 119,
+      "seed": 1810017840238547552,
+      "class_label": 690
+    },
+    {
+      "sample_index": 120,
+      "seed": 3242487025779168194,
+      "class_label": 818
+    },
+    {
+      "sample_index": 121,
+      "seed": 7451406334444490584,
+      "class_label": 228
+    },
+    {
+      "sample_index": 122,
+      "seed": 4021442992544760681,
+      "class_label": 397
+    },
+    {
+      "sample_index": 123,
+      "seed": 1937467271349397063,
+      "class_label": 535
+    },
+    {
+      "sample_index": 124,
+      "seed": 6126092980747756344,
+      "class_label": 174
+    },
+    {
+      "sample_index": 125,
+      "seed": 7951342555818146440,
+      "class_label": 225
+    },
+    {
+      "sample_index": 126,
+      "seed": 4414004371525786102,
+      "class_label": 933
+    },
+    {
+      "sample_index": 127,
+      "seed": 7771171323733545374,
+      "class_label": 900
+    },
+    {
+      "sample_index": 128,
+      "seed": 6330008739181473903,
+      "class_label": 90
+    },
+    {
+      "sample_index": 129,
+      "seed": 1581007643664588282,
+      "class_label": 86
+    },
+    {
+      "sample_index": 130,
+      "seed": 4566637865092936008,
+      "class_label": 567
+    },
+    {
+      "sample_index": 131,
+      "seed": 3195328103917754891,
+      "class_label": 355
+    },
+    {
+      "sample_index": 132,
+      "seed": 930661020849022852,
+      "class_label": 526
+    },
+    {
+      "sample_index": 133,
+      "seed": 4706890557637743466,
+      "class_label": 406
+    },
+    {
+      "sample_index": 134,
+      "seed": 2914265255236024927,
+      "class_label": 211
+    },
+    {
+      "sample_index": 135,
+      "seed": 7805402939986922549,
+      "class_label": 671
+    },
+    {
+      "sample_index": 136,
+      "seed": 4863574341114173713,
+      "class_label": 564
+    },
+    {
+      "sample_index": 137,
+      "seed": 7824107020235438906,
+      "class_label": 293
+    },
+    {
+      "sample_index": 138,
+      "seed": 5567365638657658640,
+      "class_label": 830
+    },
+    {
+      "sample_index": 139,
+      "seed": 3536773692225258399,
+      "class_label": 707
+    },
+    {
+      "sample_index": 140,
+      "seed": 1029509487751367273,
+      "class_label": 651
+    },
+    {
+      "sample_index": 141,
+      "seed": 6051943552806561501,
+      "class_label": 611
+    },
+    {
+      "sample_index": 142,
+      "seed": 4774249357685223166,
+      "class_label": 903
+    },
+    {
+      "sample_index": 143,
+      "seed": 6939624762845108249,
+      "class_label": 861
+    },
+    {
+      "sample_index": 144,
+      "seed": 6976014538485274949,
+      "class_label": 616
+    },
+    {
+      "sample_index": 145,
+      "seed": 4940147693617081031,
+      "class_label": 958
+    },
+    {
+      "sample_index": 146,
+      "seed": 2787466652776921109,
+      "class_label": 583
+    },
+    {
+      "sample_index": 147,
+      "seed": 9200225759364743953,
+      "class_label": 513
+    },
+    {
+      "sample_index": 148,
+      "seed": 15520873887166053,
+      "class_label": 992
+    },
+    {
+      "sample_index": 149,
+      "seed": 8319219355337437791,
+      "class_label": 49
+    },
+    {
+      "sample_index": 150,
+      "seed": 7067439130388708532,
+      "class_label": 171
+    },
+    {
+      "sample_index": 151,
+      "seed": 3438370518648941509,
+      "class_label": 667
+    },
+    {
+      "sample_index": 152,
+      "seed": 4188239731538485167,
+      "class_label": 850
+    },
+    {
+      "sample_index": 153,
+      "seed": 1082749503615976688,
+      "class_label": 362
+    },
+    {
+      "sample_index": 154,
+      "seed": 101238629830461698,
+      "class_label": 566
+    },
+    {
+      "sample_index": 155,
+      "seed": 2594155285729506249,
+      "class_label": 744
+    },
+    {
+      "sample_index": 156,
+      "seed": 2950518100534346321,
+      "class_label": 197
+    },
+    {
+      "sample_index": 157,
+      "seed": 7608544824071092518,
+      "class_label": 813
+    },
+    {
+      "sample_index": 158,
+      "seed": 6202262443188672206,
+      "class_label": 440
+    },
+    {
+      "sample_index": 159,
+      "seed": 4510421789964310076,
+      "class_label": 71
+    },
+    {
+      "sample_index": 160,
+      "seed": 7284890990867525400,
+      "class_label": 546
+    },
+    {
+      "sample_index": 161,
+      "seed": 6892019144224325249,
+      "class_label": 597
+    },
+    {
+      "sample_index": 162,
+      "seed": 2162619857046346719,
+      "class_label": 202
+    },
+    {
+      "sample_index": 163,
+      "seed": 22419255385705323,
+      "class_label": 375
+    },
+    {
+      "sample_index": 164,
+      "seed": 533640549929772225,
+      "class_label": 888
+    },
+    {
+      "sample_index": 165,
+      "seed": 6101203298789780402,
+      "class_label": 415
+    },
+    {
+      "sample_index": 166,
+      "seed": 1549147672442045256,
+      "class_label": 777
+    },
+    {
+      "sample_index": 167,
+      "seed": 4678045813596925830,
+      "class_label": 640
+    },
+    {
+      "sample_index": 168,
+      "seed": 2084178144208730528,
+      "class_label": 518
+    },
+    {
+      "sample_index": 169,
+      "seed": 6420972801686598633,
+      "class_label": 744
+    },
+    {
+      "sample_index": 170,
+      "seed": 3626257851348532543,
+      "class_label": 823
+    },
+    {
+      "sample_index": 171,
+      "seed": 205586543362790248,
+      "class_label": 210
+    },
+    {
+      "sample_index": 172,
+      "seed": 6460363251693619466,
+      "class_label": 492
+    },
+    {
+      "sample_index": 173,
+      "seed": 3817450894213330954,
+      "class_label": 83
+    },
+    {
+      "sample_index": 174,
+      "seed": 1283950433349723274,
+      "class_label": 316
+    },
+    {
+      "sample_index": 175,
+      "seed": 8960469734224511923,
+      "class_label": 179
+    },
+    {
+      "sample_index": 176,
+      "seed": 7397667186204001212,
+      "class_label": 981
+    },
+    {
+      "sample_index": 177,
+      "seed": 6099938217060664603,
+      "class_label": 74
+    },
+    {
+      "sample_index": 178,
+      "seed": 3361168780113512120,
+      "class_label": 871
+    },
+    {
+      "sample_index": 179,
+      "seed": 5273624721004508690,
+      "class_label": 333
+    },
+    {
+      "sample_index": 180,
+      "seed": 803445474655817816,
+      "class_label": 770
+    },
+    {
+      "sample_index": 181,
+      "seed": 507781912996530924,
+      "class_label": 98
+    },
+    {
+      "sample_index": 182,
+      "seed": 478004673400225864,
+      "class_label": 235
+    },
+    {
+      "sample_index": 183,
+      "seed": 1564294333807144321,
+      "class_label": 297
+    },
+    {
+      "sample_index": 184,
+      "seed": 6121555187136306914,
+      "class_label": 722
+    },
+    {
+      "sample_index": 185,
+      "seed": 6112991346919854775,
+      "class_label": 612
+    },
+    {
+      "sample_index": 186,
+      "seed": 8330282294593616106,
+      "class_label": 2
+    },
+    {
+      "sample_index": 187,
+      "seed": 2133697254182346985,
+      "class_label": 989
+    },
+    {
+      "sample_index": 188,
+      "seed": 6016200224705929301,
+      "class_label": 346
+    },
+    {
+      "sample_index": 189,
+      "seed": 5217193974007909459,
+      "class_label": 419
+    },
+    {
+      "sample_index": 190,
+      "seed": 2818073770086028498,
+      "class_label": 392
+    },
+    {
+      "sample_index": 191,
+      "seed": 5317084667297890728,
+      "class_label": 375
+    },
+    {
+      "sample_index": 192,
+      "seed": 2598611828292774372,
+      "class_label": 370
+    },
+    {
+      "sample_index": 193,
+      "seed": 1988447347711497116,
+      "class_label": 176
+    },
+    {
+      "sample_index": 194,
+      "seed": 9183843403207079775,
+      "class_label": 687
+    },
+    {
+      "sample_index": 195,
+      "seed": 3099581586698540848,
+      "class_label": 53
+    },
+    {
+      "sample_index": 196,
+      "seed": 2596650498645478431,
+      "class_label": 646
+    },
+    {
+      "sample_index": 197,
+      "seed": 3783123983896010116,
+      "class_label": 231
+    },
+    {
+      "sample_index": 198,
+      "seed": 7284905979263207623,
+      "class_label": 413
+    },
+    {
+      "sample_index": 199,
+      "seed": 1891168795094457289,
+      "class_label": 899
+    },
+    {
+      "sample_index": 200,
+      "seed": 4560528421476560064,
+      "class_label": 962
+    },
+    {
+      "sample_index": 201,
+      "seed": 4862648270715575510,
+      "class_label": 324
+    },
+    {
+      "sample_index": 202,
+      "seed": 43167265830899953,
+      "class_label": 345
+    },
+    {
+      "sample_index": 203,
+      "seed": 2113354890181587123,
+      "class_label": 157
+    },
+    {
+      "sample_index": 204,
+      "seed": 1415158708801785236,
+      "class_label": 729
+    },
+    {
+      "sample_index": 205,
+      "seed": 2127485678235864488,
+      "class_label": 585
+    },
+    {
+      "sample_index": 206,
+      "seed": 3441021980696310842,
+      "class_label": 695
+    },
+    {
+      "sample_index": 207,
+      "seed": 154407213097475753,
+      "class_label": 573
+    },
+    {
+      "sample_index": 208,
+      "seed": 2759390312404542628,
+      "class_label": 90
+    },
+    {
+      "sample_index": 209,
+      "seed": 4878335862257076218,
+      "class_label": 892
+    },
+    {
+      "sample_index": 210,
+      "seed": 6389729811076862117,
+      "class_label": 854
+    },
+    {
+      "sample_index": 211,
+      "seed": 7889453432167053409,
+      "class_label": 547
+    },
+    {
+      "sample_index": 212,
+      "seed": 5890791032561326932,
+      "class_label": 292
+    },
+    {
+      "sample_index": 213,
+      "seed": 4624680976065219336,
+      "class_label": 344
+    },
+    {
+      "sample_index": 214,
+      "seed": 8386366192835183369,
+      "class_label": 910
+    },
+    {
+      "sample_index": 215,
+      "seed": 928440155510710635,
+      "class_label": 304
+    },
+    {
+      "sample_index": 216,
+      "seed": 3077105973286071454,
+      "class_label": 60
+    },
+    {
+      "sample_index": 217,
+      "seed": 8018948803801923045,
+      "class_label": 899
+    },
+    {
+      "sample_index": 218,
+      "seed": 4640085401156448757,
+      "class_label": 279
+    },
+    {
+      "sample_index": 219,
+      "seed": 1154368641551364502,
+      "class_label": 702
+    },
+    {
+      "sample_index": 220,
+      "seed": 889052627020877514,
+      "class_label": 919
+    },
+    {
+      "sample_index": 221,
+      "seed": 2636960366995114895,
+      "class_label": 189
+    },
+    {
+      "sample_index": 222,
+      "seed": 3951927698926412102,
+      "class_label": 620
+    },
+    {
+      "sample_index": 223,
+      "seed": 3681435018825435230,
+      "class_label": 206
+    },
+    {
+      "sample_index": 224,
+      "seed": 9092856376544379406,
+      "class_label": 283
+    },
+    {
+      "sample_index": 225,
+      "seed": 9116422050326306193,
+      "class_label": 26
+    },
+    {
+      "sample_index": 226,
+      "seed": 7973870383507917693,
+      "class_label": 883
+    },
+    {
+      "sample_index": 227,
+      "seed": 4469313553068737723,
+      "class_label": 167
+    },
+    {
+      "sample_index": 228,
+      "seed": 3817690873756157577,
+      "class_label": 893
+    },
+    {
+      "sample_index": 229,
+      "seed": 6583825478432467972,
+      "class_label": 597
+    },
+    {
+      "sample_index": 230,
+      "seed": 6237529573524448332,
+      "class_label": 109
+    },
+    {
+      "sample_index": 231,
+      "seed": 4449822294749373633,
+      "class_label": 732
+    },
+    {
+      "sample_index": 232,
+      "seed": 1703250748427423704,
+      "class_label": 943
+    },
+    {
+      "sample_index": 233,
+      "seed": 5693055497788604800,
+      "class_label": 916
+    },
+    {
+      "sample_index": 234,
+      "seed": 8248692318994279259,
+      "class_label": 865
+    },
+    {
+      "sample_index": 235,
+      "seed": 7528184967463355902,
+      "class_label": 333
+    },
+    {
+      "sample_index": 236,
+      "seed": 7712649787030858030,
+      "class_label": 44
+    },
+    {
+      "sample_index": 237,
+      "seed": 8384885653818168818,
+      "class_label": 2
+    },
+    {
+      "sample_index": 238,
+      "seed": 4983903066973124361,
+      "class_label": 70
+    },
+    {
+      "sample_index": 239,
+      "seed": 2046892921473164063,
+      "class_label": 130
+    },
+    {
+      "sample_index": 240,
+      "seed": 2769248014646714977,
+      "class_label": 371
+    },
+    {
+      "sample_index": 241,
+      "seed": 7521218890062049291,
+      "class_label": 195
+    },
+    {
+      "sample_index": 242,
+      "seed": 6794111241654241252,
+      "class_label": 116
+    },
+    {
+      "sample_index": 243,
+      "seed": 6760880291449546574,
+      "class_label": 577
+    },
+    {
+      "sample_index": 244,
+      "seed": 4106800500116064694,
+      "class_label": 962
+    },
+    {
+      "sample_index": 245,
+      "seed": 8019716846245056461,
+      "class_label": 479
+    },
+    {
+      "sample_index": 246,
+      "seed": 8447544833705420404,
+      "class_label": 174
+    },
+    {
+      "sample_index": 247,
+      "seed": 1202670292027349472,
+      "class_label": 798
+    },
+    {
+      "sample_index": 248,
+      "seed": 7010604922087409152,
+      "class_label": 575
+    },
+    {
+      "sample_index": 249,
+      "seed": 4768828077755736191,
+      "class_label": 535
+    },
+    {
+      "sample_index": 250,
+      "seed": 2516126439097608952,
+      "class_label": 205
+    },
+    {
+      "sample_index": 251,
+      "seed": 5689410794518964792,
+      "class_label": 46
+    },
+    {
+      "sample_index": 252,
+      "seed": 5448584504321787491,
+      "class_label": 337
+    },
+    {
+      "sample_index": 253,
+      "seed": 5744436563625366940,
+      "class_label": 809
+    },
+    {
+      "sample_index": 254,
+      "seed": 4212530419569441970,
+      "class_label": 141
+    },
+    {
+      "sample_index": 255,
+      "seed": 2087429404205210940,
+      "class_label": 440
+    }
+  ],
+  "warmup_namespace": "reload-u2-h8-warmup-v1-20260826",
+  "warmup": [
+    {
+      "sample_index": 0,
+      "seed": 756848198116070332,
+      "class_label": 468
+    },
+    {
+      "sample_index": 1,
+      "seed": 4122812486543544739,
+      "class_label": 357
+    },
+    {
+      "sample_index": 2,
+      "seed": 372081766550826809,
+      "class_label": 426
+    },
+    {
+      "sample_index": 3,
+      "seed": 77378859598693782,
+      "class_label": 675
+    },
+    {
+      "sample_index": 4,
+      "seed": 6602874201755607518,
+      "class_label": 663
+    },
+    {
+      "sample_index": 5,
+      "seed": 1177359340304978242,
+      "class_label": 887
+    },
+    {
+      "sample_index": 6,
+      "seed": 3011570431422256734,
+      "class_label": 555
+    },
+    {
+      "sample_index": 7,
+      "seed": 3022038383797567034,
+      "class_label": 751
+    }
+  ],
+  "exclusion_contract": {
+    "fixed_seed_count": 113,
+    "direct_bank_namespaces": [
+      {
+        "namespace": "role-lora-direct-h16-effect-selection-v1-20260819",
+        "size": 64
+      },
+      {
+        "namespace": "role-lora-direct-h16-effect-final-v1-20260819",
+        "size": 64
+      }
+    ],
+    "measured_overlap_with_excluded": 0,
+    "warmup_overlap_with_measured_or_excluded": 0
+  }
+}

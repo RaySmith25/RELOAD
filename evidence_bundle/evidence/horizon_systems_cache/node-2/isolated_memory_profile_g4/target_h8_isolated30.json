@@ -1,0 +1,412 @@
+{
+  "pass_integrity": true,
+  "protocol": {
+    "host": "node-2",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "configs": [
+      {
+        "method": "free_strict",
+        "target": {
+          "dit_root": "upstream/DiT-main",
+          "model": "DiT-XL/2",
+          "checkpoint": "checkpoints/DiT-XL-2-256x256.pt",
+          "image_size": 256,
+          "num_classes": 1000,
+          "class_dropout_probability": 0.1,
+          "dtype": "fp32"
+        },
+        "schedule": {
+          "type": "ddpm_fixed_posterior",
+          "num_train_timesteps": 1000,
+          "beta_start": 0.0001,
+          "beta_end": 0.02
+        },
+        "runtime": {
+          "float32_matmul_precision": "high",
+          "allow_tf32": true
+        },
+        "free": {
+          "draft_length": 8,
+          "max_draft_length": 8,
+          "drafter_architecture": "parallel_dflash_role_low_rank",
+          "draft_strategy": "parallel",
+          "draft_depth": 1,
+          "parallel_head_rank": 16,
+          "role_low_rank": 8,
+          "role_low_rank_alpha": 8,
+          "role_low_rank_merge_for_inference": true,
+          "packed_state_rerun_noise_mode": "shared_causal",
+          "check_packed_state_rerun_chain": false,
+          "omit_unused_terminal_coarse_prediction": true,
+          "recursive_horizon_enabled": false,
+          "recursive_horizon_base_length": 8,
+          "recursive_horizon_stride": 8,
+          "target_hidden_layers": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ],
+          "drafter_checkpoint": "checkpoints/role_lowrank8_dflash180120_effect_full8000_step007000.pt",
+          "checkpoint_state": "ema",
+          "strict_verification": true,
+          "relax_verification": false,
+          "verification_mode": "sample"
+        },
+        "sampling": {
+          "seed": 1134671197812938397,
+          "batch_size": 1,
+          "class_labels": [
+            487
+          ],
+          "guidance_scale": 1.5,
+          "output": "outputs/role_lowrank8_dflash180120_effect_full8000_step007000_h16_ema_eval.pt"
+        }
+      }
+    ],
+    "bank": "configs/u5_horizon_locked256_bank_aug26.json",
+    "visible_devices": "0,1,2,3",
+    "strict_verifier_modified": false
+  },
+  "world_size": 4,
+  "cfg": 1.5,
+  "horizon": 8,
+  "paired_cases": 30,
+  "methods": [
+    "target"
+  ],
+  "isolated_method_loading": true,
+  "profiled": false,
+  "timing_is_instrumented": false,
+  "notes": "Profiler self-device kernel and NCCL durations can overlap across ranks; do not sum them into exclusive E2E phases.",
+  "memory": [
+    {
+      "rank": 0,
+      "resident_bytes": 2724898304,
+      "peak_allocated_bytes": 2763683840,
+      "peak_reserved_bytes": 2969567232,
+      "incremental_peak_bytes": 38785536
+    },
+    {
+      "rank": 1,
+      "resident_bytes": 2724898304,
+      "peak_allocated_bytes": 2724898816,
+      "peak_reserved_bytes": 2927624192,
+      "incremental_peak_bytes": 512
+    },
+    {
+      "rank": 2,
+      "resident_bytes": 2724898304,
+      "peak_allocated_bytes": 2724898816,
+      "peak_reserved_bytes": 2927624192,
+      "incremental_peak_bytes": 512
+    },
+    {
+      "rank": 3,
+      "resident_bytes": 2724898304,
+      "peak_allocated_bytes": 2724898816,
+      "peak_reserved_bytes": 2927624192,
+      "incremental_peak_bytes": 512
+    }
+  ],
+  "live_gate": {},
+  "summary": {
+    "target": {
+      "wall_seconds": 12.075452557098469,
+      "target_forwards": 1000.0
+    }
+  },
+  "speedups": {},
+  "rows": [
+    {
+      "method": "target",
+      "seed": 3855005575117496368,
+      "class_label": 783,
+      "warmup": true,
+      "wall_seconds": 12.42731989400636,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 3030785553676351562,
+      "class_label": 56,
+      "warmup": true,
+      "wall_seconds": 12.065096315011033,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 3563327438656206466,
+      "class_label": 3,
+      "warmup": false,
+      "wall_seconds": 12.061064649999025,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 7158797646139708620,
+      "class_label": 913,
+      "warmup": false,
+      "wall_seconds": 12.066484797003795,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 4346900624245026470,
+      "class_label": 774,
+      "warmup": false,
+      "wall_seconds": 12.061189447995275,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 2666951953162706236,
+      "class_label": 942,
+      "warmup": false,
+      "wall_seconds": 12.063777785995626,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 4834416071774325667,
+      "class_label": 833,
+      "warmup": false,
+      "wall_seconds": 12.061061539992807,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 5367956349581884707,
+      "class_label": 374,
+      "warmup": false,
+      "wall_seconds": 12.062306021995028,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 3963072382324879767,
+      "class_label": 345,
+      "warmup": false,
+      "wall_seconds": 12.055501540002297,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 4980661193052235813,
+      "class_label": 85,
+      "warmup": false,
+      "wall_seconds": 12.076325647998601,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 3141501021511466217,
+      "class_label": 447,
+      "warmup": false,
+      "wall_seconds": 12.073127205003402,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 5219335661975914223,
+      "class_label": 434,
+      "warmup": false,
+      "wall_seconds": 12.078870415993151,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 1077536530462008192,
+      "class_label": 224,
+      "warmup": false,
+      "wall_seconds": 12.086468110006535,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 7402032729239677733,
+      "class_label": 618,
+      "warmup": false,
+      "wall_seconds": 12.075586216000374,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 1797452481746175611,
+      "class_label": 548,
+      "warmup": false,
+      "wall_seconds": 12.077286603991524,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 4575120394789178678,
+      "class_label": 616,
+      "warmup": false,
+      "wall_seconds": 12.075609423001879,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 3350337522599977554,
+      "class_label": 567,
+      "warmup": false,
+      "wall_seconds": 12.07723859998805,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 4683838648617337695,
+      "class_label": 15,
+      "warmup": false,
+      "wall_seconds": 12.08248163999815,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 8986416180684562908,
+      "class_label": 328,
+      "warmup": false,
+      "wall_seconds": 12.07649524199951,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 5748225642925344443,
+      "class_label": 816,
+      "warmup": false,
+      "wall_seconds": 12.074041094005224,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 296833138025967816,
+      "class_label": 411,
+      "warmup": false,
+      "wall_seconds": 12.077460036001867,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 863560183840726240,
+      "class_label": 879,
+      "warmup": false,
+      "wall_seconds": 12.08065780600009,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 7184583932785175111,
+      "class_label": 108,
+      "warmup": false,
+      "wall_seconds": 12.075878347997786,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 2425115025943505764,
+      "class_label": 801,
+      "warmup": false,
+      "wall_seconds": 12.076416715994128,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 1326305579692866277,
+      "class_label": 353,
+      "warmup": false,
+      "wall_seconds": 12.08024209800351,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 7447099482375547765,
+      "class_label": 899,
+      "warmup": false,
+      "wall_seconds": 12.083795051992638,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 5100461688620200792,
+      "class_label": 435,
+      "warmup": false,
+      "wall_seconds": 12.080025386007037,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 8259006445671812625,
+      "class_label": 115,
+      "warmup": false,
+      "wall_seconds": 12.094586302991956,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 3241392070804524834,
+      "class_label": 438,
+      "warmup": false,
+      "wall_seconds": 12.082202977995621,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 3807825071657628957,
+      "class_label": 606,
+      "warmup": false,
+      "wall_seconds": 12.082064018002711,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 6404440071451257945,
+      "class_label": 663,
+      "warmup": false,
+      "wall_seconds": 12.086234993999824,
+      "target_forwards": 1000,
+      "strict_al": null
+    },
+    {
+      "method": "target",
+      "seed": 1134671197812938397,
+      "class_label": 487,
+      "warmup": false,
+      "wall_seconds": 12.079096996996668,
+      "target_forwards": 1000,
+      "strict_al": null
+    }
+  ]
+}

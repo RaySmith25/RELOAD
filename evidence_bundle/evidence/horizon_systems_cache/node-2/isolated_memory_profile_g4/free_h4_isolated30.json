@@ -1,0 +1,402 @@
+{
+  "pass_integrity": true,
+  "protocol": {
+    "host": "node-2",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "configs": [
+      {
+        "method": "free_strict",
+        "runtime": {
+          "float32_matmul_precision": "high",
+          "allow_tf32": true
+        },
+        "target": {
+          "dit_root": "upstream/DiT-main",
+          "model": "DiT-XL/2",
+          "checkpoint": "checkpoints/DiT-XL-2-256x256.pt",
+          "image_size": 256,
+          "num_classes": 1000,
+          "class_dropout_probability": 0.1,
+          "dtype": "fp32"
+        },
+        "schedule": {
+          "type": "ddpm_fixed_posterior",
+          "num_train_timesteps": 1000,
+          "beta_start": 0.0001,
+          "beta_end": 0.02
+        },
+        "free": {
+          "draft_length": 4,
+          "drafter_architecture": "autoregressive",
+          "draft_strategy": "autoregressive",
+          "feature_layer": -1,
+          "feature_location": "final_transformer_block_output_after_full_residual",
+          "feature_normalized": false,
+          "drafter_checkpoint": "checkpoints/free_drafter_256_fullblock_tf32.pt",
+          "strict_verification": true,
+          "relax_verification": false,
+          "max_draft_length": 4,
+          "verification_mode": "sample",
+          "checkpoint_state": "ema"
+        },
+        "sampling": {
+          "seed": 1134671197812938397,
+          "batch_size": 1,
+          "class_labels": [
+            487
+          ],
+          "guidance_scale": 1.5,
+          "output": "outputs/free_strict_fullblock_tf32_latent.pt"
+        },
+        "benchmark": {
+          "warmup_runs": 1,
+          "measured_runs": 5
+        }
+      }
+    ],
+    "bank": "configs/u5_horizon_locked256_bank_aug26.json",
+    "visible_devices": "0,1,2,3",
+    "strict_verifier_modified": false
+  },
+  "world_size": 4,
+  "cfg": 1.5,
+  "horizon": 4,
+  "paired_cases": 30,
+  "methods": [
+    "free"
+  ],
+  "isolated_method_loading": true,
+  "profiled": false,
+  "timing_is_instrumented": false,
+  "notes": "Profiler self-device kernel and NCCL durations can overlap across ranks; do not sum them into exclusive E2E phases.",
+  "memory": [
+    {
+      "rank": 0,
+      "resident_bytes": 2844396544,
+      "peak_allocated_bytes": 2883518976,
+      "peak_reserved_bytes": 3101687808,
+      "incremental_peak_bytes": 39122432
+    },
+    {
+      "rank": 1,
+      "resident_bytes": 2724898304,
+      "peak_allocated_bytes": 2763799040,
+      "peak_reserved_bytes": 2969567232,
+      "incremental_peak_bytes": 38900736
+    },
+    {
+      "rank": 2,
+      "resident_bytes": 2724898304,
+      "peak_allocated_bytes": 2763799040,
+      "peak_reserved_bytes": 2969567232,
+      "incremental_peak_bytes": 38900736
+    },
+    {
+      "rank": 3,
+      "resident_bytes": 2724898304,
+      "peak_allocated_bytes": 2763799040,
+      "peak_reserved_bytes": 2969567232,
+      "incremental_peak_bytes": 38900736
+    }
+  ],
+  "live_gate": {},
+  "summary": {
+    "free": {
+      "wall_seconds": 7.384946581735373,
+      "target_forwards": 457.3333333333333,
+      "strict_al": 3.000739983495946
+    }
+  },
+  "speedups": {},
+  "rows": [
+    {
+      "method": "free",
+      "seed": 3855005575117496368,
+      "class_label": 783,
+      "warmup": true,
+      "wall_seconds": 8.792931206000503,
+      "target_forwards": 445,
+      "strict_al": 3.175675675675676
+    },
+    {
+      "method": "free",
+      "seed": 3030785553676351562,
+      "class_label": 56,
+      "warmup": true,
+      "wall_seconds": 7.350197452993598,
+      "target_forwards": 455,
+      "strict_al": 3.079295154185022
+    },
+    {
+      "method": "free",
+      "seed": 3563327438656206466,
+      "class_label": 3,
+      "warmup": false,
+      "wall_seconds": 7.528598609002074,
+      "target_forwards": 467,
+      "strict_al": 2.8626609442060085
+    },
+    {
+      "method": "free",
+      "seed": 7158797646139708620,
+      "class_label": 913,
+      "warmup": false,
+      "wall_seconds": 7.223872100003064,
+      "target_forwards": 444,
+      "strict_al": 3.184684684684685
+    },
+    {
+      "method": "free",
+      "seed": 4346900624245026470,
+      "class_label": 774,
+      "warmup": false,
+      "wall_seconds": 7.67911438801093,
+      "target_forwards": 478,
+      "strict_al": 2.774058577405858
+    },
+    {
+      "method": "free",
+      "seed": 2666951953162706236,
+      "class_label": 942,
+      "warmup": false,
+      "wall_seconds": 7.513066740008071,
+      "target_forwards": 464,
+      "strict_al": 2.896551724137931
+    },
+    {
+      "method": "free",
+      "seed": 4834416071774325667,
+      "class_label": 833,
+      "warmup": false,
+      "wall_seconds": 7.487999195000157,
+      "target_forwards": 463,
+      "strict_al": 2.9264069264069263
+    },
+    {
+      "method": "free",
+      "seed": 5367956349581884707,
+      "class_label": 374,
+      "warmup": false,
+      "wall_seconds": 7.154211828004918,
+      "target_forwards": 441,
+      "strict_al": 3.1772727272727272
+    },
+    {
+      "method": "free",
+      "seed": 3963072382324879767,
+      "class_label": 345,
+      "warmup": false,
+      "wall_seconds": 7.355147884009057,
+      "target_forwards": 458,
+      "strict_al": 2.978165938864629
+    },
+    {
+      "method": "free",
+      "seed": 4980661193052235813,
+      "class_label": 85,
+      "warmup": false,
+      "wall_seconds": 7.520772021001903,
+      "target_forwards": 468,
+      "strict_al": 2.8461538461538463
+    },
+    {
+      "method": "free",
+      "seed": 3141501021511466217,
+      "class_label": 447,
+      "warmup": false,
+      "wall_seconds": 7.440259524999419,
+      "target_forwards": 459,
+      "strict_al": 2.965065502183406
+    },
+    {
+      "method": "free",
+      "seed": 5219335661975914223,
+      "class_label": 434,
+      "warmup": false,
+      "wall_seconds": 7.315243477001786,
+      "target_forwards": 454,
+      "strict_al": 3.0440528634361232
+    },
+    {
+      "method": "free",
+      "seed": 1077536530462008192,
+      "class_label": 224,
+      "warmup": false,
+      "wall_seconds": 7.305766201010556,
+      "target_forwards": 451,
+      "strict_al": 3.08
+    },
+    {
+      "method": "free",
+      "seed": 7402032729239677733,
+      "class_label": 618,
+      "warmup": false,
+      "wall_seconds": 7.399246187997051,
+      "target_forwards": 459,
+      "strict_al": 2.995633187772926
+    },
+    {
+      "method": "free",
+      "seed": 1797452481746175611,
+      "class_label": 548,
+      "warmup": false,
+      "wall_seconds": 7.573032165004406,
+      "target_forwards": 470,
+      "strict_al": 2.8638297872340424
+    },
+    {
+      "method": "free",
+      "seed": 4575120394789178678,
+      "class_label": 616,
+      "warmup": false,
+      "wall_seconds": 7.368810030005989,
+      "target_forwards": 458,
+      "strict_al": 2.995633187772926
+    },
+    {
+      "method": "free",
+      "seed": 3350337522599977554,
+      "class_label": 567,
+      "warmup": false,
+      "wall_seconds": 7.557837133994326,
+      "target_forwards": 470,
+      "strict_al": 2.8468085106382977
+    },
+    {
+      "method": "free",
+      "seed": 4683838648617337695,
+      "class_label": 15,
+      "warmup": false,
+      "wall_seconds": 7.333818717001122,
+      "target_forwards": 454,
+      "strict_al": 3.0176211453744495
+    },
+    {
+      "method": "free",
+      "seed": 8986416180684562908,
+      "class_label": 328,
+      "warmup": false,
+      "wall_seconds": 7.033375083003193,
+      "target_forwards": 434,
+      "strict_al": 3.3225806451612905
+    },
+    {
+      "method": "free",
+      "seed": 5748225642925344443,
+      "class_label": 816,
+      "warmup": false,
+      "wall_seconds": 7.308094759006053,
+      "target_forwards": 453,
+      "strict_al": 3.0530973451327434
+    },
+    {
+      "method": "free",
+      "seed": 296833138025967816,
+      "class_label": 411,
+      "warmup": false,
+      "wall_seconds": 7.575846930005355,
+      "target_forwards": 469,
+      "strict_al": 2.8675213675213675
+    },
+    {
+      "method": "free",
+      "seed": 863560183840726240,
+      "class_label": 879,
+      "warmup": false,
+      "wall_seconds": 7.238215606994345,
+      "target_forwards": 448,
+      "strict_al": 3.09375
+    },
+    {
+      "method": "free",
+      "seed": 7184583932785175111,
+      "class_label": 108,
+      "warmup": false,
+      "wall_seconds": 7.261715183005435,
+      "target_forwards": 450,
+      "strict_al": 3.0933333333333333
+    },
+    {
+      "method": "free",
+      "seed": 2425115025943505764,
+      "class_label": 801,
+      "warmup": false,
+      "wall_seconds": 7.2731526989955455,
+      "target_forwards": 451,
+      "strict_al": 3.08
+    },
+    {
+      "method": "free",
+      "seed": 1326305579692866277,
+      "class_label": 353,
+      "warmup": false,
+      "wall_seconds": 7.391878737995285,
+      "target_forwards": 458,
+      "strict_al": 2.978165938864629
+    },
+    {
+      "method": "free",
+      "seed": 7447099482375547765,
+      "class_label": 899,
+      "warmup": false,
+      "wall_seconds": 7.54332088099909,
+      "target_forwards": 469,
+      "strict_al": 2.8547008547008548
+    },
+    {
+      "method": "free",
+      "seed": 5100461688620200792,
+      "class_label": 435,
+      "warmup": false,
+      "wall_seconds": 7.463631222999538,
+      "target_forwards": 466,
+      "strict_al": 2.9098712446351933
+    },
+    {
+      "method": "free",
+      "seed": 8259006445671812625,
+      "class_label": 115,
+      "warmup": false,
+      "wall_seconds": 7.313202257006196,
+      "target_forwards": 448,
+      "strict_al": 3.1026785714285716
+    },
+    {
+      "method": "free",
+      "seed": 3241392070804524834,
+      "class_label": 438,
+      "warmup": false,
+      "wall_seconds": 7.54840998200234,
+      "target_forwards": 469,
+      "strict_al": 2.8547008547008548
+    },
+    {
+      "method": "free",
+      "seed": 3807825071657628957,
+      "class_label": 606,
+      "warmup": false,
+      "wall_seconds": 7.3537435149919474,
+      "target_forwards": 455,
+      "strict_al": 3.0308370044052864
+    },
+    {
+      "method": "free",
+      "seed": 6404440071451257945,
+      "class_label": 663,
+      "warmup": false,
+      "wall_seconds": 7.312377612004639,
+      "target_forwards": 453,
+      "strict_al": 3.075221238938053
+    },
+    {
+      "method": "free",
+      "seed": 1134671197812938397,
+      "class_label": 487,
+      "warmup": false,
+      "wall_seconds": 7.174636780997389,
+      "target_forwards": 439,
+      "strict_al": 3.2511415525114153
+    }
+  ]
+}

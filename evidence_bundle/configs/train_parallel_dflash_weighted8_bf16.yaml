@@ -1,0 +1,72 @@
+method: free_strict
+
+target:
+  dit_root: upstream/DiT-main
+  model: DiT-XL/2
+  checkpoint: checkpoints/DiT-XL-2-256x256.pt
+  image_size: 256
+  num_classes: 1000
+  class_dropout_probability: 0.1
+  dtype: fp32
+
+schedule:
+  type: ddpm_fixed_posterior
+  num_train_timesteps: 1000
+  beta_start: 0.0001
+  beta_end: 0.02
+
+free:
+  draft_length: 8
+  drafter_architecture: parallel_dflash
+  draft_strategy: parallel
+  draft_depth: 1
+  parallel_head_rank: 16
+  target_hidden_layers: [1, 7, 13, 19, 25]
+  feature_layer: -1
+  feature_location: final_transformer_block_output_after_full_residual
+  feature_normalized: false
+  drafter_checkpoint: checkpoints/parallel_dflash_1block_weighted8_bf16.pt
+  strict_verification: true
+  relax_verification: false
+
+sampling:
+  seed: 0
+  batch_size: 1
+  class_labels: [207]
+  guidance_scale: 1.5
+  output: outputs/free_parallel_dflash_weighted8_bf16_latent.pt
+
+training:
+  data_root: data/imagenet/train
+  subset_fraction: 0.3
+  global_batch_size: 256
+  num_workers: 8
+  # Dense 8-head supervision gives every head 8x more updates than random-one.
+  # Twenty epochs provide 30,020 steps for the first clean ablation.
+  epochs: 20
+  max_steps: 0
+  learning_rate: 0.0001
+  weight_decay: 0.0
+  parallel_draft_length: 8
+  parallel_supervision: weighted_all
+  parallel_head_loss_weights: [0.24, 0.19, 0.15, 0.12, 0.10, 0.08, 0.07, 0.05]
+  parallel_teacher_position_chunk_size: 8
+  feature_weight: 0.0
+  smooth_weight: 0.0
+  smooth_l1_beta: 1.0
+  label_dropout_probability: 0.1
+  ema_decay: 0.9999
+  log_interval: 50
+  save_every_epochs: 1
+  expected_trainable_parameters: 30832256
+  float32_matmul_precision: high
+  allow_tf32: true
+  autocast_dtype: bf16
+  vae: archive/sd-vae-ft-mse
+  resume_checkpoint: checkpoints/parallel_dflash_1block_weighted8_bf16_latest.pt
+  latest_checkpoint: checkpoints/parallel_dflash_1block_weighted8_bf16_latest.pt
+  output_checkpoint: checkpoints/parallel_dflash_1block_weighted8_bf16.pt
+
+benchmark:
+  warmup_runs: 3
+  measured_runs: 20

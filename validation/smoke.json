@@ -1,0 +1,669 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-09-25T05:02:36.776900+00:00",
+  "protocol": {
+    "protocol_version": "reload-u3-h8-strong-scaling-v1",
+    "audit": "U3 fixed-global-workload 1/2/4/8-GPU strong scaling",
+    "host": "node-1",
+    "gpu_count": 1,
+    "world_size": 1,
+    "batch_size": 1,
+    "horizon": 8,
+    "guidance_scale": 1.5,
+    "image_size": 256,
+    "proposal_slots_per_rank": [
+      8
+    ],
+    "fixed_global_workload": true,
+    "distributed_harness": true,
+    "distributed_harness_methods": [
+      "target",
+      "free180",
+      "reload_role7000"
+    ],
+    "target_baseline_execution": "B=1 sequential Target runs on rank zero inside the same G-rank harness; nonzero ranks remain allocated and wait because Target has no packed proposal batch to partition",
+    "active_rank_definition": "rank with at least one measured Target-model invocation; measured from evaluator-local per-rank counters, never inferred from G",
+    "proposal_slots_definition": "nominal H8 packed-verification slots per rank under production balanced contiguous partitioning",
+    "strict_verification": true,
+    "strict_verifier_modified": false,
+    "relax_verification": false,
+    "verification_mode": "sample",
+    "vectorized_verification_all_speculative_rows": true,
+    "precompute_verification_uniforms_all_speculative_rows": true,
+    "profile_internal_timing": false,
+    "communication_time_definition": "host-observed blocking NCCL broadcast/all_gather duration; no additional CUDA synchronization; all_gather may include rank wait",
+    "distributed_partition_semantics": "production balanced contiguous slices",
+    "rank0_drafters_resident_for_all_three_way_pairs": true,
+    "memory_scope": "resident-process peak; incremental values available in rank_metrics",
+    "bank": {
+      "path": "archive/locked256.json",
+      "bytes": 27087,
+      "namespace": "reload-u2-h8-final-v1-20260826",
+      "warmup_namespace": "reload-u2-h8-warmup-v1-20260826",
+      "measured_count": 256,
+      "warmup_count": 8,
+      "selection_permitted": false
+    },
+    "seed_class_bank_locked_before_run": true,
+    "selection_permitted": false,
+    "measured_offset": 0,
+    "measured_count": 2,
+    "sample_indices": [
+      0,
+      1
+    ],
+    "order": "three-way cyclic rotation by global sample index",
+    "config_files": {
+      "role": {
+        "path": "archive/reload.yaml",
+        "bytes": 1284
+      },
+      "free": {
+        "path": "archive/free.yaml",
+        "bytes": 895
+      }
+    },
+    "master_config": null,
+    "method_provenance": {
+      "target": {
+        "checkpoint": {
+          "path": "archive/DiT-XL-2-256x256.pt",
+          "bytes": 2700611775
+        },
+        "draft_strategy": null
+      },
+      "free180": {
+        "checkpoint": {
+          "path": "archive/free_drafter_256_fullblock_tf32.pt",
+          "bytes": 128140310,
+          "required_state": "ema",
+          "stored_global_step": 180120,
+          "training_initial_drafter_checkpoint": "parallel_dflash_1block_weighted8_bf16_step180120.pt",
+          "top_level_keys": [
+            "config",
+            "ema",
+            "export_note",
+            "global_step"
+          ]
+        },
+        "checkpoint_state": "ema",
+        "draft_strategy": "autoregressive"
+      },
+      "reload_role7000": {
+        "checkpoint": {
+          "path": "archive/role_lowrank8_dflash180120_effect_full8000_step007000.pt",
+          "bytes": 291534135,
+          "required_state": "ema",
+          "stored_global_step": 7000,
+          "training_initial_drafter_checkpoint": "parallel_dflash_1block_weighted8_bf16_step180120.pt",
+          "top_level_keys": [
+            "config",
+            "ema",
+            "export_note",
+            "global_step"
+          ]
+        },
+        "base_checkpoint": {
+          "path": "archive/parallel_dflash_1block_weighted8_bf16_step180120.pt",
+          "bytes": 145229109,
+          "required_state": "ema",
+          "stored_global_step": 180120,
+          "training_initial_drafter_checkpoint": "parallel_dflash_1block_weighted8_bf16_step180120.pt",
+          "top_level_keys": [
+            "config",
+            "ema",
+            "export_note",
+            "global_step"
+          ]
+        },
+        "checkpoint_state": "ema",
+        "draft_strategy": "parallel",
+        "adapter_rank": 8,
+        "adapter_alpha": 8,
+        "adapter_merged": true
+      }
+    },
+    "implementation_files": {
+      "free/sampler.py": {
+        "path": "archive/sampler.py",
+        "bytes": 24672
+      },
+      "free/rollout.py": {
+        "path": "archive/rollout.py",
+        "bytes": 56749
+      },
+      "free/verification.py": {
+        "path": "archive/verification.py",
+        "bytes": 14360
+      },
+      "free/distributed_target.py": {
+        "path": "archive/distributed_target.py",
+        "bytes": 6869
+      },
+      "free/dit_runtime.py": {
+        "path": "archive/dit_runtime.py",
+        "bytes": 30466
+      },
+      "free/dflash_parallel_drafter.py": {
+        "path": "archive/dflash_parallel_drafter.py",
+        "bytes": 31334
+      },
+      "free/role_decoupled_dflash.py": {
+        "path": "archive/role_decoupled_dflash.py",
+        "bytes": 5829
+      },
+      "free/low_rank_role_specialization.py": {
+        "path": "archive/low_rank_role_specialization.py",
+        "bytes": 21337
+      },
+      "runner": {
+        "path": "archive/evaluate_u3_h8_strong_scaling.py",
+        "bytes": 45655
+      }
+    },
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8",
+    "float32_matmul_precision": "high",
+    "allow_tf32": true,
+    "visible_devices": "0",
+    "device_names": [
+      "NVIDIA A100-SXM4-80GB"
+    ]
+  },
+  "rows": [
+    {
+      "gpu_config_id": "g1_b1_h8",
+      "gpu_count": 1,
+      "sample_index": 0,
+      "seed": 1863345657683296290,
+      "class_label": 134,
+      "order": [
+        "target",
+        "free180",
+        "reload_role7000"
+      ],
+      "method": "target",
+      "method_provenance_key": "target",
+      "elapsed_s": 15.46258628088981,
+      "wall_seconds": 15.46258628088981,
+      "e2e_seconds": 15.46258628088981,
+      "gpu_seconds": 15.46258628088981,
+      "allocated_gpu_seconds": 15.46258628088981,
+      "active_gpu_seconds": 15.46258628088981,
+      "communication_time_s": 0.0,
+      "communication_time_s_per_rank": [
+        0.0
+      ],
+      "broadcast_time_s_per_rank": [
+        0.0
+      ],
+      "all_gather_time_s_per_rank": [
+        0.0
+      ],
+      "active_ranks": 1,
+      "active_rank_indices": [
+        0
+      ],
+      "per_rank_sample_forwards": [
+        1000
+      ],
+      "per_rank_target_model_invocations": [
+        1000
+      ],
+      "per_rank_cfg_expanded_sample_forwards": [
+        2000
+      ],
+      "per_rank_peak_allocated_bytes": [
+        3169089024
+      ],
+      "per_rank_peak_reserved_bytes": [
+        3779067904
+      ],
+      "per_rank_baseline_allocated_bytes": [
+        3139889664
+      ],
+      "proposal_slots_per_rank": [
+        8
+      ],
+      "accepted_length": null,
+      "strict_al": null,
+      "acceptance_rate": null,
+      "target_forwards": 1000,
+      "target_calls": 1000,
+      "speculative_rounds": 0,
+      "accepted_sum": 0,
+      "proposed_sum": 0,
+      "drafter_forwards": 0,
+      "drafter_backbone_samples": 0,
+      "drafter_head_predictions": 0,
+      "rank_metrics": [
+        {
+          "rank": 0,
+          "target_model_invocations": 1000,
+          "target_sample_forwards": 1000,
+          "target_cfg_expanded_sample_forwards": 2000,
+          "communication_time_s": 0.0,
+          "broadcast_time_s": 0.0,
+          "all_gather_time_s": 0.0,
+          "target_host_time_s": 15.257460626773536,
+          "baseline_allocated_bytes": 3139889664,
+          "baseline_reserved_bytes": 3779067904,
+          "peak_allocated_bytes": 3169089024,
+          "peak_reserved_bytes": 3779067904
+        }
+      ]
+    },
+    {
+      "gpu_config_id": "g1_b1_h8",
+      "gpu_count": 1,
+      "sample_index": 0,
+      "seed": 1863345657683296290,
+      "class_label": 134,
+      "order": [
+        "target",
+        "free180",
+        "reload_role7000"
+      ],
+      "method": "free180",
+      "method_provenance_key": "free180",
+      "elapsed_s": 14.378272282890975,
+      "wall_seconds": 14.378272282890975,
+      "e2e_seconds": 14.378272282890975,
+      "gpu_seconds": 14.378272282890975,
+      "allocated_gpu_seconds": 14.378272282890975,
+      "active_gpu_seconds": 14.378272282890975,
+      "communication_time_s": 0.045693229883909225,
+      "communication_time_s_per_rank": [
+        0.045693229883909225
+      ],
+      "broadcast_time_s_per_rank": [
+        0.027348515577614307
+      ],
+      "all_gather_time_s_per_rank": [
+        0.018344714306294918
+      ],
+      "active_ranks": 1,
+      "active_rank_indices": [
+        0
+      ],
+      "per_rank_sample_forwards": [
+        1453
+      ],
+      "per_rank_target_model_invocations": [
+        326
+      ],
+      "per_rank_cfg_expanded_sample_forwards": [
+        2906
+      ],
+      "per_rank_peak_allocated_bytes": [
+        3351901184
+      ],
+      "per_rank_peak_reserved_bytes": [
+        3779067904
+      ],
+      "per_rank_baseline_allocated_bytes": [
+        3139889664
+      ],
+      "proposal_slots_per_rank": [
+        8
+      ],
+      "accepted_length": 4.47239263803681,
+      "strict_al": 4.47239263803681,
+      "acceptance_rate": 0.5651162790697675,
+      "target_forwards": 326,
+      "target_calls": 326,
+      "speculative_rounds": 163,
+      "accepted_sum": 729,
+      "proposed_sum": 1290,
+      "drafter_forwards": 1290,
+      "drafter_backbone_samples": 1290,
+      "drafter_head_predictions": 1290,
+      "rank_metrics": [
+        {
+          "rank": 0,
+          "target_model_invocations": 326,
+          "target_sample_forwards": 1453,
+          "target_cfg_expanded_sample_forwards": 2906,
+          "communication_time_s": 0.045693229883909225,
+          "broadcast_time_s": 0.027348515577614307,
+          "all_gather_time_s": 0.018344714306294918,
+          "target_host_time_s": 11.903661403805017,
+          "baseline_allocated_bytes": 3139889664,
+          "baseline_reserved_bytes": 3779067904,
+          "peak_allocated_bytes": 3351901184,
+          "peak_reserved_bytes": 3779067904
+        }
+      ]
+    },
+    {
+      "gpu_config_id": "g1_b1_h8",
+      "gpu_count": 1,
+      "sample_index": 0,
+      "seed": 1863345657683296290,
+      "class_label": 134,
+      "order": [
+        "target",
+        "free180",
+        "reload_role7000"
+      ],
+      "method": "reload_role7000",
+      "method_provenance_key": "reload_role7000",
+      "elapsed_s": 12.773461675271392,
+      "wall_seconds": 12.773461675271392,
+      "e2e_seconds": 12.773461675271392,
+      "gpu_seconds": 12.773461675271392,
+      "allocated_gpu_seconds": 12.773461675271392,
+      "active_gpu_seconds": 12.773461675271392,
+      "communication_time_s": 0.04269499611109495,
+      "communication_time_s_per_rank": [
+        0.04269499611109495
+      ],
+      "broadcast_time_s_per_rank": [
+        0.025723101571202278
+      ],
+      "all_gather_time_s_per_rank": [
+        0.016971894539892673
+      ],
+      "active_ranks": 1,
+      "active_rank_indices": [
+        0
+      ],
+      "per_rank_sample_forwards": [
+        1343
+      ],
+      "per_rank_target_model_invocations": [
+        302
+      ],
+      "per_rank_cfg_expanded_sample_forwards": [
+        2686
+      ],
+      "per_rank_peak_allocated_bytes": [
+        3364353024
+      ],
+      "per_rank_peak_reserved_bytes": [
+        3779067904
+      ],
+      "per_rank_baseline_allocated_bytes": [
+        3139889664
+      ],
+      "proposal_slots_per_rank": [
+        8
+      ],
+      "accepted_length": 5.052980132450331,
+      "strict_al": 5.052980132450331,
+      "acceptance_rate": 0.6401006711409396,
+      "target_forwards": 302,
+      "target_calls": 302,
+      "speculative_rounds": 151,
+      "accepted_sum": 763,
+      "proposed_sum": 1192,
+      "drafter_forwards": 302,
+      "drafter_backbone_samples": 1343,
+      "drafter_head_predictions": 2234,
+      "rank_metrics": [
+        {
+          "rank": 0,
+          "target_model_invocations": 302,
+          "target_sample_forwards": 1343,
+          "target_cfg_expanded_sample_forwards": 2686,
+          "communication_time_s": 0.04269499611109495,
+          "broadcast_time_s": 0.025723101571202278,
+          "all_gather_time_s": 0.016971894539892673,
+          "target_host_time_s": 11.0605389168486,
+          "baseline_allocated_bytes": 3139889664,
+          "baseline_reserved_bytes": 3779067904,
+          "peak_allocated_bytes": 3364353024,
+          "peak_reserved_bytes": 3779067904
+        }
+      ]
+    },
+    {
+      "gpu_config_id": "g1_b1_h8",
+      "gpu_count": 1,
+      "sample_index": 1,
+      "seed": 1776368226742960187,
+      "class_label": 318,
+      "order": [
+        "free180",
+        "reload_role7000",
+        "target"
+      ],
+      "method": "free180",
+      "method_provenance_key": "free180",
+      "elapsed_s": 14.470791079103947,
+      "wall_seconds": 14.470791079103947,
+      "e2e_seconds": 14.470791079103947,
+      "gpu_seconds": 14.470791079103947,
+      "allocated_gpu_seconds": 14.470791079103947,
+      "active_gpu_seconds": 14.470791079103947,
+      "communication_time_s": 0.045729524455964565,
+      "communication_time_s_per_rank": [
+        0.045729524455964565
+      ],
+      "broadcast_time_s_per_rank": [
+        0.027416390366852283
+      ],
+      "all_gather_time_s_per_rank": [
+        0.018313134089112282
+      ],
+      "active_ranks": 1,
+      "active_rank_indices": [
+        0
+      ],
+      "per_rank_sample_forwards": [
+        1463
+      ],
+      "per_rank_target_model_invocations": [
+        328
+      ],
+      "per_rank_cfg_expanded_sample_forwards": [
+        2926
+      ],
+      "per_rank_peak_allocated_bytes": [
+        3351901184
+      ],
+      "per_rank_peak_reserved_bytes": [
+        3779067904
+      ],
+      "per_rank_baseline_allocated_bytes": [
+        3139889664
+      ],
+      "proposal_slots_per_rank": [
+        8
+      ],
+      "accepted_length": 4.451219512195122,
+      "strict_al": 4.451219512195122,
+      "acceptance_rate": 0.5619707467282525,
+      "target_forwards": 328,
+      "target_calls": 328,
+      "speculative_rounds": 164,
+      "accepted_sum": 730,
+      "proposed_sum": 1299,
+      "drafter_forwards": 1299,
+      "drafter_backbone_samples": 1299,
+      "drafter_head_predictions": 1299,
+      "rank_metrics": [
+        {
+          "rank": 0,
+          "target_model_invocations": 328,
+          "target_sample_forwards": 1463,
+          "target_cfg_expanded_sample_forwards": 2926,
+          "communication_time_s": 0.045729524455964565,
+          "broadcast_time_s": 0.027416390366852283,
+          "all_gather_time_s": 0.018313134089112282,
+          "target_host_time_s": 11.980597360059619,
+          "baseline_allocated_bytes": 3139889664,
+          "baseline_reserved_bytes": 3779067904,
+          "peak_allocated_bytes": 3351901184,
+          "peak_reserved_bytes": 3779067904
+        }
+      ]
+    },
+    {
+      "gpu_config_id": "g1_b1_h8",
+      "gpu_count": 1,
+      "sample_index": 1,
+      "seed": 1776368226742960187,
+      "class_label": 318,
+      "order": [
+        "free180",
+        "reload_role7000",
+        "target"
+      ],
+      "method": "reload_role7000",
+      "method_provenance_key": "reload_role7000",
+      "elapsed_s": 12.907844142988324,
+      "wall_seconds": 12.907844142988324,
+      "e2e_seconds": 12.907844142988324,
+      "gpu_seconds": 12.907844142988324,
+      "allocated_gpu_seconds": 12.907844142988324,
+      "active_gpu_seconds": 12.907844142988324,
+      "communication_time_s": 0.04347011912614107,
+      "communication_time_s_per_rank": [
+        0.04347011912614107
+      ],
+      "broadcast_time_s_per_rank": [
+        0.02624795027077198
+      ],
+      "all_gather_time_s_per_rank": [
+        0.01722216885536909
+      ],
+      "active_ranks": 1,
+      "active_rank_indices": [
+        0
+      ],
+      "per_rank_sample_forwards": [
+        1359
+      ],
+      "per_rank_target_model_invocations": [
+        305
+      ],
+      "per_rank_cfg_expanded_sample_forwards": [
+        2718
+      ],
+      "per_rank_peak_allocated_bytes": [
+        3364353024
+      ],
+      "per_rank_peak_reserved_bytes": [
+        3779067904
+      ],
+      "per_rank_baseline_allocated_bytes": [
+        3139889664
+      ],
+      "proposal_slots_per_rank": [
+        8
+      ],
+      "accepted_length": 4.9868421052631575,
+      "strict_al": 4.9868421052631575,
+      "acceptance_rate": 0.6285240464344942,
+      "target_forwards": 305,
+      "target_calls": 305,
+      "speculative_rounds": 152,
+      "accepted_sum": 758,
+      "proposed_sum": 1206,
+      "drafter_forwards": 304,
+      "drafter_backbone_samples": 1358,
+      "drafter_head_predictions": 2260,
+      "rank_metrics": [
+        {
+          "rank": 0,
+          "target_model_invocations": 305,
+          "target_sample_forwards": 1359,
+          "target_cfg_expanded_sample_forwards": 2718,
+          "communication_time_s": 0.04347011912614107,
+          "broadcast_time_s": 0.02624795027077198,
+          "all_gather_time_s": 0.01722216885536909,
+          "target_host_time_s": 11.184605884365737,
+          "baseline_allocated_bytes": 3139889664,
+          "baseline_reserved_bytes": 3779067904,
+          "peak_allocated_bytes": 3364353024,
+          "peak_reserved_bytes": 3779067904
+        }
+      ]
+    },
+    {
+      "gpu_config_id": "g1_b1_h8",
+      "gpu_count": 1,
+      "sample_index": 1,
+      "seed": 1776368226742960187,
+      "class_label": 318,
+      "order": [
+        "free180",
+        "reload_role7000",
+        "target"
+      ],
+      "method": "target",
+      "method_provenance_key": "target",
+      "elapsed_s": 15.46764309424907,
+      "wall_seconds": 15.46764309424907,
+      "e2e_seconds": 15.46764309424907,
+      "gpu_seconds": 15.46764309424907,
+      "allocated_gpu_seconds": 15.46764309424907,
+      "active_gpu_seconds": 15.46764309424907,
+      "communication_time_s": 0.0,
+      "communication_time_s_per_rank": [
+        0.0
+      ],
+      "broadcast_time_s_per_rank": [
+        0.0
+      ],
+      "all_gather_time_s_per_rank": [
+        0.0
+      ],
+      "active_ranks": 1,
+      "active_rank_indices": [
+        0
+      ],
+      "per_rank_sample_forwards": [
+        1000
+      ],
+      "per_rank_target_model_invocations": [
+        1000
+      ],
+      "per_rank_cfg_expanded_sample_forwards": [
+        2000
+      ],
+      "per_rank_peak_allocated_bytes": [
+        3169089024
+      ],
+      "per_rank_peak_reserved_bytes": [
+        3779067904
+      ],
+      "per_rank_baseline_allocated_bytes": [
+        3139889664
+      ],
+      "proposal_slots_per_rank": [
+        8
+      ],
+      "accepted_length": null,
+      "strict_al": null,
+      "acceptance_rate": null,
+      "target_forwards": 1000,
+      "target_calls": 1000,
+      "speculative_rounds": 0,
+      "accepted_sum": 0,
+      "proposed_sum": 0,
+      "drafter_forwards": 0,
+      "drafter_backbone_samples": 0,
+      "drafter_head_predictions": 0,
+      "rank_metrics": [
+        {
+          "rank": 0,
+          "target_model_invocations": 1000,
+          "target_sample_forwards": 1000,
+          "target_cfg_expanded_sample_forwards": 2000,
+          "communication_time_s": 0.0,
+          "broadcast_time_s": 0.0,
+          "all_gather_time_s": 0.0,
+          "target_host_time_s": 15.262518690899014,
+          "baseline_allocated_bytes": 3139889664,
+          "baseline_reserved_bytes": 3779067904,
+          "peak_allocated_bytes": 3169089024,
+          "peak_reserved_bytes": 3779067904
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-09-25T05:04:44.183701+00:00",
+  "completed_at": "2026-09-25T05:04:44.185060+00:00"
+}

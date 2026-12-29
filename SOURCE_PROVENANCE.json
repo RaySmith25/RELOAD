@@ -1,0 +1,344 @@
+[
+  {
+    "file": "free/__init__.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/config.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/coupling.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/dflash_parallel_drafter.py",
+    "origin": "primary measured inference snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/distributed_target.py",
+    "origin": "primary measured inference snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Retain balanced partitioning for the distributed evaluation runner."
+  },
+  {
+    "file": "free/dit_runtime.py",
+    "origin": "primary measured inference snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Restricted tensor loading and updated documentation path. Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/drafter.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/feature_extractor.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/losses.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/low_rank_role_specialization.py",
+    "origin": "primary measured inference snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/packed_free_refiner.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/parallel_drafter.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/parallel_training.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/role_decoupled_dflash.py",
+    "origin": "primary measured inference snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/rollout.py",
+    "origin": "primary measured inference snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code. Pass the cached context argument only to refiners that build it."
+  },
+  {
+    "file": "free/sampler.py",
+    "origin": "primary measured inference snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/schedules.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/statistics.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/target_context_carry.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/target_wrapper.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "free/types.py",
+    "origin": "retained pre-campaign dependency snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/verification.py",
+    "origin": "primary measured inference snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "free/training_runtime.py",
+    "origin": "retained training runtime",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "scripts/train_free.py",
+    "origin": "audited two-stage training snapshot",
+    "unchanged_from_source": false,
+    "release_change": "Restricted loading of initialization weights. Resume uses trusted local training state. Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "scripts/evaluate_u3_h8_strong_scaling.py",
+    "origin": "primary measured runner",
+    "unchanged_from_source": false,
+    "release_change": "Suppress machine names and absolute paths. Use restricted tensor loading. Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "configs/locked256.json",
+    "origin": "original primary locked case bank",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "configs/reload.yaml",
+    "origin": "retained primary runtime template",
+    "unchanged_from_source": false,
+    "release_change": "Remove unused prototype paths and options from the reproduction code."
+  },
+  {
+    "file": "configs/free.yaml",
+    "origin": "retained primary runtime template",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "upstream/DiT-main/models.py",
+    "origin": "official DiT source; original attribution retained",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "upstream/DiT-main/LICENSE.txt",
+    "origin": "official DiT source; original attribution retained",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/conftest.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_kv_parallel_drafter.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_acceptance_probability.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_reflection_coupling.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_scheduler.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_target_equivalence.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_shapes.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_verification_prefix.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_packed_verification.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_end_to_end.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_context_cache_fast_path.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_coarse_parent_only.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": false,
+    "release_change": "Keep regression checks for the reported configurations."
+  },
+  {
+    "file": "tests/test_role_decoupled_dflash.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_parallel_drafter.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_parallel_training.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": false,
+    "release_change": "Keep regression checks for the reported configurations."
+  },
+  {
+    "file": "tests/test_target_context_carry.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_vectorized_rollout.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_statistics.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_low_rank_role_specialization.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": false,
+    "release_change": "Keep regression checks for the reported configurations."
+  },
+  {
+    "file": "tests/test_vectorized_verification.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_train_free_runtime.py",
+    "origin": "retained regression test",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "configs/training/stage_i.yaml",
+    "origin": "recipe; portable fresh-start paths, not historical resume",
+    "unchanged_from_source": false
+  },
+  {
+    "file": "configs/training/stage_ii.yaml",
+    "origin": "recipe; portable fresh-start paths, not historical resume",
+    "unchanged_from_source": false,
+    "release_change": "Point unused evaluation default to selected step 7000. Stage II initializes from the Stage I EMA."
+  },
+  {
+    "file": "configs/training/strict_free.yaml",
+    "origin": "recipe; portable fresh-start paths, not historical resume",
+    "unchanged_from_source": false
+  },
+  {
+    "file": "tools/reproduce.py",
+    "origin": "RELOAD release",
+    "unchanged_from_source": false,
+    "release_change": "Release launcher with SHA-256 checks, occupancy counts and input checks"
+  },
+  {
+    "file": "README.md",
+    "origin": "RELOAD release",
+    "unchanged_from_source": false,
+    "release_change": "Project documentation. Describe the synchronized packed batch and the updated release."
+  },
+  {
+    "file": "WEIGHTS_MANIFEST.json",
+    "origin": "tensor-equality-checked export manifest",
+    "unchanged_from_source": false,
+    "release_change": "Archive and original file digests, model roles and licenses. Use the new archive name. The three model digests are unchanged."
+  },
+  {
+    "file": "tools/summarize_run.py",
+    "origin": "Release helper using original primary bootstrap and explicit paired-case validation.",
+    "unchanged_from_source": false
+  },
+  {
+    "file": "evidence_bundle/primary_bootstrap.py",
+    "origin": "Primary campaign bootstrap arithmetic and percentile rule; release input validation and optional seed added.",
+    "unchanged_from_source": false
+  },
+  {
+    "file": "evidence_bundle/test_primary_bootstrap.py",
+    "origin": "Release statistical regression tests; no new measurements.",
+    "unchanged_from_source": false
+  },
+  {
+    "file": "evidence_bundle/seed_extension.py",
+    "origin": "Read-only training-seed statistics and checkpoint-selection checks on anonymized retained records.",
+    "unchanged_from_source": false
+  },
+  {
+    "file": "evidence_bundle/test_seed_extension.py",
+    "origin": "Synthetic unit tests for training-seed analysis helpers; no new experimental measurements.",
+    "unchanged_from_source": false
+  },
+  {
+    "file": "camera_ready/verify.py",
+    "origin": "Camera-ready analysis script",
+    "unchanged_from_source": true
+  },
+  {
+    "file": "tests/test_packed_controls.py",
+    "origin": "RELOAD v1.0.0 regression tests",
+    "unchanged_from_source": false,
+    "release_change": "Check packed FREE predictions, causal source inputs and distributed proposal assignment."
+  }
+]

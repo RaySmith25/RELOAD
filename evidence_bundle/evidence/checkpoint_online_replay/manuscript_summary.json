@@ -1,0 +1,438 @@
+{
+  "bootstrap": {
+    "resamples": 50000,
+    "seed": 20260914,
+    "unit": "paired seed-class case",
+    "method": "percentile",
+    "selection_use": false
+  },
+  "checkpoint_case_bank": [
+    [
+      20260914000,
+      7
+    ],
+    [
+      20260914001,
+      68
+    ],
+    [
+      20260914002,
+      129
+    ],
+    [
+      20260914003,
+      190
+    ],
+    [
+      20260914004,
+      251
+    ],
+    [
+      20260914005,
+      312
+    ],
+    [
+      20260914006,
+      373
+    ],
+    [
+      20260914007,
+      434
+    ],
+    [
+      20260914008,
+      495
+    ],
+    [
+      20260914009,
+      556
+    ],
+    [
+      20260914010,
+      617
+    ],
+    [
+      20260914011,
+      678
+    ],
+    [
+      20260914012,
+      739
+    ],
+    [
+      20260914013,
+      800
+    ],
+    [
+      20260914014,
+      861
+    ],
+    [
+      20260914015,
+      922
+    ]
+  ],
+  "checkpoints": {
+    "250": {
+      "AL": {
+        "mean": 4.6712518202269875,
+        "ci95": [
+          4.572400868343736,
+          4.785112094979861
+        ]
+      },
+      "target_forwards": {
+        "mean": 319.4375,
+        "ci95": [
+          314.75,
+          323.6875
+        ]
+      }
+    },
+    "1000": {
+      "AL": {
+        "mean": 4.774571803668689,
+        "ci95": [
+          4.647365139629847,
+          4.897441574526847
+        ]
+      },
+      "target_forwards": {
+        "mean": 315.0,
+        "ci95": [
+          309.6875,
+          320.6875
+        ]
+      }
+    },
+    "3000": {
+      "AL": {
+        "mean": 4.692750563289729,
+        "ci95": [
+          4.547121486141382,
+          4.843089709420763
+        ]
+      },
+      "target_forwards": {
+        "mean": 318.625,
+        "ci95": [
+          312.0,
+          325.125
+        ]
+      }
+    },
+    "7000": {
+      "AL": {
+        "mean": 4.751136147383962,
+        "ci95": [
+          4.6120430920153055,
+          4.885567911592034
+        ]
+      },
+      "target_forwards": {
+        "mean": 316.0625,
+        "ci95": [
+          310.25,
+          322.375
+        ]
+      }
+    },
+    "8000": {
+      "AL": {
+        "mean": 4.7623896615119,
+        "ci95": [
+          4.668794122264989,
+          4.853820614371245
+        ]
+      },
+      "target_forwards": {
+        "mean": 315.375,
+        "ci95": [
+          311.75,
+          319.1875
+        ]
+      }
+    }
+  },
+  "step1000_minus7000": {
+    "AL": {
+      "mean": 0.023435656284727546,
+      "ci95": [
+        -0.09992938008821992,
+        0.14381142364430183
+      ]
+    },
+    "target_forwards": {
+      "mean": -1.0625,
+      "ci95": [
+        -6.4375,
+        4.4375
+      ]
+    }
+  },
+  "adaptive_case_bank": [
+    [
+      20260914100,
+      19
+    ],
+    [
+      20260914101,
+      86
+    ],
+    [
+      20260914102,
+      153
+    ],
+    [
+      20260914103,
+      220
+    ],
+    [
+      20260914104,
+      287
+    ],
+    [
+      20260914105,
+      354
+    ],
+    [
+      20260914106,
+      421
+    ],
+    [
+      20260914107,
+      488
+    ],
+    [
+      20260914108,
+      555
+    ],
+    [
+      20260914109,
+      622
+    ],
+    [
+      20260914110,
+      689
+    ],
+    [
+      20260914111,
+      756
+    ],
+    [
+      20260914112,
+      823
+    ],
+    [
+      20260914113,
+      890
+    ],
+    [
+      20260914114,
+      957
+    ],
+    [
+      20260914115,
+      24
+    ]
+  ],
+  "adaptive": {
+    "free": {
+      "fixed": {
+        "AL": {
+          "mean": 4.504730416250625,
+          "ci95": [
+            4.334934532861146,
+            4.664042709779963
+          ]
+        },
+        "target_forwards": {
+          "mean": 326.6875,
+          "ci95": [
+            319.25,
+            334.875
+          ]
+        }
+      },
+      "adaptive": {
+        "AL": {
+          "mean": 5.003976913269823,
+          "ci95": [
+            4.795574245153854,
+            5.20634640599458
+          ]
+        },
+        "target_forwards": {
+          "mean": 296.625,
+          "ci95": [
+            287.8125,
+            306.0
+          ]
+        }
+      },
+      "AL_gain": {
+        "mean": 0.49924649701919854,
+        "ci95": [
+          0.327115040158004,
+          0.6722370027060022
+        ]
+      },
+      "call_reduction": {
+        "mean": 30.0625,
+        "ci95": [
+          22.25,
+          37.75
+        ]
+      },
+      "AL_wins": 15,
+      "diagnostic_time_only": {
+        "fixed_mean": 14.569372004305478,
+        "adaptive_mean": 15.275952206749935
+      },
+      "call_reduction_percent": 9.202219246221542
+    },
+    "reload": {
+      "fixed": {
+        "AL": {
+          "mean": 4.758513867184002,
+          "ci95": [
+            4.626526033656862,
+            4.891894286409714
+          ]
+        },
+        "target_forwards": {
+          "mean": 314.9375,
+          "ci95": [
+            309.375,
+            320.4375
+          ]
+        }
+      },
+      "adaptive": {
+        "AL": {
+          "mean": 5.110742668103456,
+          "ci95": [
+            4.921336911087587,
+            5.316462045394419
+          ]
+        },
+        "target_forwards": {
+          "mean": 290.875,
+          "ci95": [
+            282.875,
+            298.5625
+          ]
+        }
+      },
+      "AL_gain": {
+        "mean": 0.3522288009194556,
+        "ci95": [
+          0.15746057272044642,
+          0.5336909145754866
+        ]
+      },
+      "call_reduction": {
+        "mean": 24.0625,
+        "ci95": [
+          16.1875,
+          31.1875
+        ]
+      },
+      "AL_wins": 13,
+      "diagnostic_time_only": {
+        "fixed_mean": 12.951455557427835,
+        "adaptive_mean": 14.046615009952802
+      },
+      "call_reduction_percent": 7.640404842230601
+    }
+  },
+  "cfg_batch_positions": 8816,
+  "robustness_modes": {
+    "fp32_strict": {
+      "source_chains": 4,
+      "positions": 5006,
+      "negative_controls": {
+        "resampled_noise": 4994,
+        "swapped_index": 4994
+      },
+      "candidate_residual": 0.0,
+      "reflection_residual": 4.76837158203125e-07,
+      "layout_replays": 80,
+      "precision_replays": 20,
+      "layout": {
+        "epsilon_max_abs": 6.67572021484375e-06,
+        "max_accept_probability_change": 0.0004898309707641602,
+        "decision_differences": 0
+      },
+      "precision": {
+        "epsilon_max_abs": 0.003156900405883789,
+        "max_accept_probability_change": 0.011917710304260254,
+        "decision_differences": 1
+      }
+    },
+    "fp32_tf32": {
+      "source_chains": 4,
+      "positions": 4997,
+      "negative_controls": {
+        "resampled_noise": 4985,
+        "swapped_index": 4985
+      },
+      "candidate_residual": 0.0,
+      "reflection_residual": 4.76837158203125e-07,
+      "layout_replays": 80,
+      "precision_replays": 20,
+      "layout": {
+        "epsilon_max_abs": 0.003239154815673828,
+        "max_accept_probability_change": 0.010197758674621582,
+        "decision_differences": 0
+      },
+      "precision": {
+        "epsilon_max_abs": 0.0030736923217773438,
+        "max_accept_probability_change": 0.011406183242797852,
+        "decision_differences": 0
+      }
+    }
+  },
+  "gaussian_chain": [
+    {
+      "layout": "packed",
+      "mean": 0.20478202402591705,
+      "variance": 0.3701624572277069,
+      "analytic_mean": 0.1962480566548569,
+      "analytic_variance": 0.3650977057765325,
+      "ks": 0.010141793594611648,
+      "dkw_alpha": 0.0001,
+      "dkw_bound": 0.015734903520943595,
+      "max_abs_vs_packed": 0,
+      "samples": 20000,
+      "steps": 16
+    },
+    {
+      "layout": "chunk257",
+      "mean": 0.20478202402591705,
+      "variance": 0.3701624572277069,
+      "analytic_mean": 0.1962480566548569,
+      "analytic_variance": 0.3650977057765325,
+      "ks": 0.010141793594611648,
+      "dkw_alpha": 0.0001,
+      "dkw_bound": 0.015734903520943595,
+      "max_abs_vs_packed": 0.0,
+      "samples": 20000,
+      "steps": 16
+    },
+    {
+      "layout": "reverse_restore",
+      "mean": 0.20478202402591705,
+      "variance": 0.3701624572277069,
+      "analytic_mean": 0.1962480566548569,
+      "analytic_variance": 0.3650977057765325,
+      "ks": 0.010141793594611648,
+      "dkw_alpha": 0.0001,
+      "dkw_bound": 0.015734903520943595,
+      "max_abs_vs_packed": 0.0,
+      "samples": 20000,
+      "steps": 16
+    }
+  ],
+  "scope": "Local summaries plus archived runner source; no new GPU runs. New bootstrap describes these case banks, not training-seed variability or selection-adjusted inference."
+}

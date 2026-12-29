@@ -1,0 +1,50 @@
+experiment: U2 H8 unified main experiment
+bank: configs/u2_h8_locked256_bank_aug26.json
+
+protocol:
+  horizon: 8
+  batch_size: 1
+  guidance_scale: 1.5
+  strict_verification: true
+  strict_verifier_modified: false
+  relax_verification: false
+  verification_mode: sample
+  vectorized_verification: true
+  precompute_verification_uniforms: true
+  recursive_horizon_enabled: false
+  packed_state_rerun_noise_mode: shared_causal
+  check_packed_state_rerun_chain: false
+  omit_unused_terminal_coarse_prediction: true
+
+checkpoints:
+  target:
+    path: checkpoints/DiT-XL-2-256x256.pt
+  free180:
+    path: checkpoints/free_drafter_256_fullblock_tf32.pt
+    state: ema
+  dflash180:
+    path: checkpoints/parallel_dflash_1block_weighted8_bf16_step180120.pt
+    state: ema
+  role7000:
+    path: checkpoints/role_lowrank8_dflash180120_effect_full8000_step007000.pt
+    state: ema
+  packed_free250:
+    path: checkpoints/packed_free_refiner_dflash180120_pilot250.pt
+    state: model
+
+config_templates:
+  target: configs/baseline_target_tf32.yaml
+  free180: configs/free_strict_fullblock_tf32.yaml
+  anchor_onepass: configs/free_parallel_dflash_tf32.yaml
+  frozen_rerun: configs/free_role_lowrank8_dflash180120_nolora_direct_h16_eval.yaml
+  role7000: configs/free_role_lowrank8_dflash180120_effect_direct_h8_ema_eval_aug25.yaml
+  packed_free250: configs/free_packed_free_refiner_dflash180120_pilot250_ema_eval.yaml
+
+methods:
+  - target
+  - free180
+  - anchor_onepass
+  - serial_frozen_rerun
+  - packed_frozen_rerun
+  - reload_role7000
+  - packed_free250_raw

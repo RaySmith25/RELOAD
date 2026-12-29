@@ -1,0 +1,3937 @@
+{
+  "experiment": "U3 fixed-workload 1/2/4/8-GPU strong scaling",
+  "schema_version": "u3-strong-scaling-aggregate-v1",
+  "pass_integrity": true,
+  "paired": true,
+  "paired_cases": 32,
+  "gpu_counts": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "methods": [
+    "target",
+    "free180",
+    "reload_role7000"
+  ],
+  "display_names": {
+    "target": "Target",
+    "free180": "FREE180",
+    "reload_role7000": "ReLoaD (Role7000)"
+  },
+  "fixed_workload": {
+    "global_batch": 1,
+    "horizon": 8,
+    "guidance_scale": 1.5
+  },
+  "warmup_rows_skipped": 0,
+  "provenance": {
+    "protocol_version": "reload-u3-h8-strong-scaling-v1"
+  },
+  "locked_bank": {
+    "path": "project/configs/u3_h8_strong_scaling_locked32_bank_aug26.json",
+    "manifest_measured_size": 32,
+    "evaluated_cases_are_locked_bank_members": true,
+    "seed_class_noise_match": true
+  },
+  "integrity": {
+    "mandatory_provenance_complete": true,
+    "provenance_identical_across_all_12_conditions": true,
+    "checkpoint_and_bank_sha_match_expected": true,
+    "condition_counts": {
+      "g1/target": 32,
+      "g1/free180": 32,
+      "g1/reload_role7000": 32,
+      "g2/target": 32,
+      "g2/free180": 32,
+      "g2/reload_role7000": 32,
+      "g4/target": 32,
+      "g4/free180": 32,
+      "g4/reload_role7000": 32,
+      "g8/target": 32,
+      "g8/free180": 32,
+      "g8/reload_role7000": 32
+    },
+    "all_12_conditions_present": true,
+    "exact_case_set_match": true,
+    "execution_order_shared_within_case": true,
+    "first_position_rotation_counts": {
+      "g1": {
+        "target": 11,
+        "free180": 11,
+        "reload_role7000": 10
+      },
+      "g2": {
+        "target": 11,
+        "free180": 11,
+        "reload_role7000": 10
+      },
+      "g4": {
+        "target": 11,
+        "free180": 11,
+        "reload_role7000": 10
+      },
+      "g8": {
+        "target": 11,
+        "free180": 11,
+        "reload_role7000": 10
+      }
+    },
+    "method_provenance_keys": {
+      "g1/target": "target",
+      "g1/free180": "free180",
+      "g1/reload_role7000": "reload_role7000",
+      "g2/target": "target",
+      "g2/free180": "free180",
+      "g2/reload_role7000": "reload_role7000",
+      "g4/target": "target",
+      "g4/free180": "free180",
+      "g4/reload_role7000": "reload_role7000",
+      "g8/target": "target",
+      "g8/free180": "free180",
+      "g8/reload_role7000": "reload_role7000"
+    },
+    "homogeneous_gpu_model": "NVIDIA A100-SXM4-80GB",
+    "strict_sample_verifier_unmodified": true,
+    "fixed_B1_H8_CFG1_5": true,
+    "active_rank_contract": {
+      "target": 1,
+      "free180_and_reload": "G"
+    },
+    "proposal_slots_per_rank": {
+      "g1": 8,
+      "g2": 4,
+      "g4": 2,
+      "g8": 1
+    },
+    "all_required_metrics_finite": true
+  },
+  "input_files": [
+    {
+      "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_g1_strict32.json"
+    },
+    {
+      "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_g2_strict32.json"
+    },
+    {
+      "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_g4_strict32.json"
+    },
+    {
+      "path": "project/results/u3_h8_strong_scaling_aug26/u3_h8_g8_strict32.json"
+    }
+  ],
+  "summary": {
+    "g1": {
+      "target": {
+        "latency_seconds": {
+          "mean": 16.257824384694686,
+          "median": 16.18537284154445,
+          "std": 0.27515933449112334,
+          "min": 15.834485307801515,
+          "max": 16.871001983061433,
+          "ci95": [
+            16.16625725196718,
+            16.353374900327253
+          ]
+        },
+        "accepted_length": null,
+        "target_forwards": {
+          "mean": 1000.0,
+          "median": 1000.0,
+          "std": 0.0,
+          "min": 1000.0,
+          "max": 1000.0,
+          "ci95": [
+            1000.0,
+            1000.0
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 16.257824384694686,
+          "median": 16.18537284154445,
+          "std": 0.27515933449112334,
+          "min": 15.834485307801515,
+          "max": 16.871001983061433,
+          "ci95": [
+            16.16625725196718,
+            16.353374900327253
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 16.257824384694686,
+          "median": 16.18537284154445,
+          "std": 0.27515933449112334,
+          "min": 15.834485307801515,
+          "max": 16.871001983061433,
+          "ci95": [
+            16.16625725196718,
+            16.353374900327253
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "active_ranks": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            1000.0
+          ],
+          "ci95_low_per_rank": [
+            1000.0
+          ],
+          "ci95_high_per_rank": [
+            1000.0
+          ],
+          "mean_total": 1000.0,
+          "mean_max_rank": 1000.0,
+          "mean_min_rank": 1000.0,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            2.951444149017334
+          ],
+          "ci95_low_per_rank": [
+            2.951444149017334
+          ],
+          "ci95_high_per_rank": [
+            2.951444149017334
+          ],
+          "mean_total": 2.951444149017334,
+          "mean_max_rank": 2.951444149017334,
+          "mean_min_rank": 2.951444149017334,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.51953125
+          ],
+          "ci95_low_per_rank": [
+            3.51953125
+          ],
+          "ci95_high_per_rank": [
+            3.51953125
+          ],
+          "mean_total": 3.51953125,
+          "mean_max_rank": 3.51953125,
+          "mean_min_rank": 3.51953125,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            1000.0
+          ],
+          "ci95_low_per_rank": [
+            1000.0
+          ],
+          "ci95_high_per_rank": [
+            1000.0
+          ],
+          "mean_total": 1000.0,
+          "mean_max_rank": 1000.0,
+          "mean_min_rank": 1000.0,
+          "mean_max_over_mean": 1.0
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          8.0
+        ]
+      },
+      "free180": {
+        "latency_seconds": {
+          "mean": 14.546799373070826,
+          "median": 14.503026467980817,
+          "std": 0.5949308123556439,
+          "min": 13.302414602134377,
+          "max": 15.888658822048455,
+          "ci95": [
+            14.346778288405403,
+            14.749432629997681
+          ]
+        },
+        "accepted_length": {
+          "mean": 4.649930513188524,
+          "median": 4.6257861635220126,
+          "std": 0.30049096857772534,
+          "min": 3.9545454545454546,
+          "max": 5.393103448275862,
+          "ci95": [
+            4.548739242509726,
+            4.752889168818027
+          ]
+        },
+        "target_forwards": {
+          "mean": 319.53125,
+          "median": 318.5,
+          "std": 13.331951373274464,
+          "min": 290.0,
+          "max": 353.0,
+          "ci95": [
+            315.03125,
+            324.0625
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 14.546799373070826,
+          "median": 14.503026467980817,
+          "std": 0.5949308123556439,
+          "min": 13.302414602134377,
+          "max": 15.888658822048455,
+          "ci95": [
+            14.346778288405403,
+            14.749432629997681
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 14.546799373070826,
+          "median": 14.503026467980817,
+          "std": 0.5949308123556439,
+          "min": 13.302414602134377,
+          "max": 15.888658822048455,
+          "ci95": [
+            14.346778288405403,
+            14.749432629997681
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.06328202738950495,
+          "median": 0.0630136642139405,
+          "std": 0.0040083946502832354,
+          "min": 0.05485502816736698,
+          "max": 0.06979143572971225,
+          "ci95": [
+            0.06191459326619224,
+            0.0646479111714143
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.004347944170818723,
+          "median": 0.004337037727476967,
+          "std": 0.00015619898566074782,
+          "min": 0.004074066435032773,
+          "max": 0.0046902916192661905,
+          "ci95": [
+            0.004295606973992232,
+            0.004402562239267458
+          ]
+        },
+        "active_ranks": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            1426.4375
+          ],
+          "ci95_low_per_rank": [
+            1406.90625
+          ],
+          "ci95_high_per_rank": [
+            1446.31328125
+          ],
+          "mean_total": 1426.4375,
+          "mean_max_rank": 1426.4375,
+          "mean_min_rank": 1426.4375,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            3.121701240539551
+          ],
+          "ci95_low_per_rank": [
+            3.121701240539551
+          ],
+          "ci95_high_per_rank": [
+            3.121701240539551
+          ],
+          "mean_total": 3.121701240539551,
+          "mean_max_rank": 3.121701240539551,
+          "mean_min_rank": 3.121701240539551,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.51953125
+          ],
+          "ci95_low_per_rank": [
+            3.51953125
+          ],
+          "ci95_high_per_rank": [
+            3.51953125
+          ],
+          "mean_total": 3.51953125,
+          "mean_max_rank": 3.51953125,
+          "mean_min_rank": 3.51953125,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            319.53125
+          ],
+          "ci95_low_per_rank": [
+            315.0625
+          ],
+          "ci95_high_per_rank": [
+            324.09375
+          ],
+          "mean_total": 319.53125,
+          "mean_max_rank": 319.53125,
+          "mean_min_rank": 319.53125,
+          "mean_max_over_mean": 1.0
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.06328202738950495
+          ],
+          "ci95_low_per_rank": [
+            0.06191834577039117
+          ],
+          "ci95_high_per_rank": [
+            0.0646533045983233
+          ],
+          "mean_total": 0.06328202738950495,
+          "mean_max_rank": 0.06328202738950495,
+          "mean_min_rank": 0.06328202738950495,
+          "mean_max_over_mean": 1.0
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.03395427585928701
+          ],
+          "ci95_low_per_rank": [
+            0.03329736300765944
+          ],
+          "ci95_high_per_rank": [
+            0.03461061894631712
+          ],
+          "mean_total": 0.03395427585928701,
+          "mean_max_rank": 0.03395427585928701,
+          "mean_min_rank": 0.03395427585928701,
+          "mean_max_over_mean": 1.0
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.029327751530217938
+          ],
+          "ci95_low_per_rank": [
+            0.02861589758322225
+          ],
+          "ci95_high_per_rank": [
+            0.030030064306993155
+          ],
+          "mean_total": 0.029327751530217938,
+          "mean_max_rank": 0.029327751530217938,
+          "mean_min_rank": 0.029327751530217938,
+          "mean_max_over_mean": 1.0
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          8.0
+        ]
+      },
+      "reload_role7000": {
+        "latency_seconds": {
+          "mean": 13.575185180132394,
+          "median": 13.549394883448258,
+          "std": 0.5587593977088897,
+          "min": 12.553276885766536,
+          "max": 14.65709334006533,
+          "ci95": [
+            13.383936457750314,
+            13.76472314762359
+          ]
+        },
+        "accepted_length": {
+          "mean": 4.831636948135435,
+          "median": 4.836062861869314,
+          "std": 0.29802043439958775,
+          "min": 4.252941176470588,
+          "max": 5.413793103448276,
+          "ci95": [
+            4.7316350150256525,
+            4.934358833238124
+          ]
+        },
+        "target_forwards": {
+          "mean": 312.46875,
+          "median": 311.5,
+          "std": 12.750672025300243,
+          "min": 290.0,
+          "max": 340.0,
+          "ci95": [
+            308.125,
+            316.8125
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 13.575185180132394,
+          "median": 13.549394883448258,
+          "std": 0.5587593977088897,
+          "min": 12.553276885766536,
+          "max": 14.65709334006533,
+          "ci95": [
+            13.383936457750314,
+            13.76472314762359
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 13.575185180132394,
+          "median": 13.549394883448258,
+          "std": 0.5587593977088897,
+          "min": 12.553276885766536,
+          "max": 14.65709334006533,
+          "ci95": [
+            13.383936457750314,
+            13.76472314762359
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.06055172489141114,
+          "median": 0.05981108848936856,
+          "std": 0.004430271907030911,
+          "min": 0.05328843602910638,
+          "max": 0.06882059248164296,
+          "ci95": [
+            0.05905320269703225,
+            0.062074093545015786
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.004459056821080465,
+          "median": 0.0044031660461659634,
+          "std": 0.00024395499015017287,
+          "min": 0.003830540066228369,
+          "max": 0.005019837351566435,
+          "ci95": [
+            0.004376680580840856,
+            0.004542849347157915
+          ]
+        },
+        "active_ranks": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            1393.15625
+          ],
+          "ci95_low_per_rank": [
+            1373.9375
+          ],
+          "ci95_high_per_rank": [
+            1412.65625
+          ],
+          "mean_total": 1393.15625,
+          "mean_max_rank": 1393.15625,
+          "mean_min_rank": 1393.15625,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            3.133297920227051
+          ],
+          "ci95_low_per_rank": [
+            3.133297920227051
+          ],
+          "ci95_high_per_rank": [
+            3.133297920227051
+          ],
+          "mean_total": 3.133297920227051,
+          "mean_max_rank": 3.133297920227051,
+          "mean_min_rank": 3.133297920227051,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.51953125
+          ],
+          "ci95_low_per_rank": [
+            3.51953125
+          ],
+          "ci95_high_per_rank": [
+            3.51953125
+          ],
+          "mean_total": 3.51953125,
+          "mean_max_rank": 3.51953125,
+          "mean_min_rank": 3.51953125,
+          "mean_max_over_mean": 1.0
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            312.46875
+          ],
+          "ci95_low_per_rank": [
+            308.1875
+          ],
+          "ci95_high_per_rank": [
+            316.84375
+          ],
+          "mean_total": 312.46875,
+          "mean_max_rank": 312.46875,
+          "mean_min_rank": 312.46875,
+          "mean_max_over_mean": 1.0
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.06055172489141114
+          ],
+          "ci95_low_per_rank": [
+            0.05905095036432613
+          ],
+          "ci95_high_per_rank": [
+            0.06207345996735967
+          ],
+          "mean_total": 0.06055172489141114,
+          "mean_max_rank": 0.06055172489141114,
+          "mean_min_rank": 0.06055172489141114,
+          "mean_max_over_mean": 1.0
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.03255285027262289
+          ],
+          "ci95_low_per_rank": [
+            0.031855580117189676
+          ],
+          "ci95_high_per_rank": [
+            0.033272065532582926
+          ],
+          "mean_total": 0.03255285027262289,
+          "mean_max_rank": 0.03255285027262289,
+          "mean_min_rank": 0.03255285027262289,
+          "mean_max_over_mean": 1.0
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.02799887461878825
+          ],
+          "ci95_low_per_rank": [
+            0.027184730217777543
+          ],
+          "ci95_high_per_rank": [
+            0.028817993319171363
+          ],
+          "mean_total": 0.02799887461878825,
+          "mean_max_rank": 0.02799887461878825,
+          "mean_min_rank": 0.02799887461878825,
+          "mean_max_over_mean": 1.0
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          8.0
+        ]
+      }
+    },
+    "g2": {
+      "target": {
+        "latency_seconds": {
+          "mean": 15.561079161649104,
+          "median": 15.515468379715458,
+          "std": 0.2238979106206112,
+          "min": 15.214195687323809,
+          "max": 16.03354202816263,
+          "ci95": [
+            15.485630579403004,
+            15.63815745899701
+          ]
+        },
+        "accepted_length": null,
+        "target_forwards": {
+          "mean": 1000.0,
+          "median": 1000.0,
+          "std": 0.0,
+          "min": 1000.0,
+          "max": 1000.0,
+          "ci95": [
+            1000.0,
+            1000.0
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 31.12215832329821,
+          "median": 31.030936759430915,
+          "std": 0.4477958212412224,
+          "min": 30.428391374647617,
+          "max": 32.06708405632526,
+          "ci95": [
+            30.97126115880601,
+            31.27631491799402
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 15.561079161649104,
+          "median": 15.515468379715458,
+          "std": 0.2238979106206112,
+          "min": 15.214195687323809,
+          "max": 16.03354202816263,
+          "ci95": [
+            15.485630579403004,
+            15.63815745899701
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "active_ranks": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            1000.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            1000.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            1000.0,
+            0.0
+          ],
+          "mean_total": 1000.0,
+          "mean_max_rank": 1000.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 2.0
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            2.951444149017334,
+            2.5505852699279785
+          ],
+          "ci95_low_per_rank": [
+            2.951444149017334,
+            2.5501294136047363
+          ],
+          "ci95_high_per_rank": [
+            2.951444149017334,
+            2.551105499267578
+          ],
+          "mean_total": 5.5020294189453125,
+          "mean_max_rank": 2.951444149017334,
+          "mean_min_rank": 2.5505852699279785,
+          "mean_max_over_mean": 1.072856618529777
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "mean_total": 6.28125,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.884765625,
+          "mean_max_over_mean": 1.0814676616915422
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            1000.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            1000.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            1000.0,
+            0.0
+          ],
+          "mean_total": 1000.0,
+          "mean_max_rank": 1000.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 2.0
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          4.0,
+          4.0
+        ]
+      },
+      "free180": {
+        "latency_seconds": {
+          "mean": 10.046253395586973,
+          "median": 10.03546600905247,
+          "std": 0.44972117820395746,
+          "min": 8.813590646721423,
+          "max": 11.132612774148583,
+          "ci95": [
+            9.891317431125572,
+            10.198094608915927
+          ]
+        },
+        "accepted_length": {
+          "mean": 4.617072028677824,
+          "median": 4.5875,
+          "std": 0.33761929221536485,
+          "min": 3.8820224719101124,
+          "max": 5.664285714285715,
+          "ci95": [
+            4.505741853686814,
+            4.736283422810595
+          ]
+        },
+        "target_forwards": {
+          "mean": 321.15625,
+          "median": 321.0,
+          "std": 14.765062019904045,
+          "min": 280.0,
+          "max": 356.0,
+          "ci95": [
+            316.0625,
+            326.125
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 20.092506791173946,
+          "median": 20.07093201810494,
+          "std": 0.8994423564079149,
+          "min": 17.627181293442845,
+          "max": 22.265225548297167,
+          "ci95": [
+            19.782634862251143,
+            20.396189217831854
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 20.092506791173946,
+          "median": 20.07093201810494,
+          "std": 0.8994423564079149,
+          "min": 17.627181293442845,
+          "max": 22.265225548297167,
+          "ci95": [
+            19.782634862251143,
+            20.396189217831854
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.07664780851337127,
+          "median": 0.07491339137777686,
+          "std": 0.006808799743101262,
+          "min": 0.0645557064563036,
+          "max": 0.09573092777282,
+          "ci95": [
+            0.07439920163888018,
+            0.07903521204716527
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.007628449155070872,
+          "median": 0.007412477119322734,
+          "std": 0.0005627014739789576,
+          "min": 0.006762944112768041,
+          "max": 0.008738974545948693,
+          "ci95": [
+            0.007440758908032023,
+            0.007825038020001653
+          ]
+        },
+        "active_ranks": {
+          "mean": 2.0,
+          "median": 2.0,
+          "std": 0.0,
+          "min": 2.0,
+          "max": 2.0,
+          "ci95": [
+            2.0,
+            2.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            797.6875,
+            635.03125
+          ],
+          "ci95_low_per_rank": [
+            785.09296875,
+            625.125
+          ],
+          "ci95_high_per_rank": [
+            809.96875,
+            644.6875
+          ],
+          "mean_total": 1432.71875,
+          "mean_max_rank": 797.6875,
+          "mean_min_rank": 635.03125,
+          "mean_max_over_mean": 1.1135181420186193
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            3.024590492248535,
+            2.6550774574279785
+          ],
+          "ci95_low_per_rank": [
+            3.024590492248535,
+            2.6550774574279785
+          ],
+          "ci95_high_per_rank": [
+            3.024590492248535,
+            2.6550774574279785
+          ],
+          "mean_total": 5.679667949676514,
+          "mean_max_rank": 3.024590492248535,
+          "mean_min_rank": 2.6550774574279785,
+          "mean_max_over_mean": 1.065058915079992
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "mean_total": 6.28125,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.884765625,
+          "mean_max_over_mean": 1.0814676616915422
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            321.15625,
+            159.90625
+          ],
+          "ci95_low_per_rank": [
+            316.0625,
+            157.40625
+          ],
+          "ci95_high_per_rank": [
+            326.125,
+            162.34375
+          ],
+          "mean_total": 481.0625,
+          "mean_max_rank": 321.15625,
+          "mean_min_rank": 159.90625,
+          "mean_max_over_mean": 1.3351809699163906
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.07611841034668032,
+            0.0652076949190814
+          ],
+          "ci95_low_per_rank": [
+            0.0741481889232091,
+            0.06187880382894946
+          ],
+          "ci95_high_per_rank": [
+            0.07817029270445346,
+            0.06907401937241957
+          ],
+          "mean_total": 0.14132610526576173,
+          "mean_max_rank": 0.07664780851337127,
+          "mean_min_rank": 0.06467829675239045,
+          "mean_max_over_mean": 1.0872034421570622
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.04507721890695393,
+            0.03575272577290889
+          ],
+          "ci95_low_per_rank": [
+            0.044089032783449514,
+            0.0337486333828565
+          ],
+          "ci95_high_per_rank": [
+            0.04611091182050586,
+            0.0380820523998409
+          ],
+          "mean_total": 0.08082994467986282,
+          "mean_max_rank": 0.045209204516140744,
+          "mean_min_rank": 0.035620740163722076,
+          "mean_max_over_mean": 1.1232251664158945
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.03104119143972639,
+            0.029454969146172516
+          ],
+          "ci95_low_per_rank": [
+            0.03002428469590086,
+            0.028106408956227825
+          ],
+          "ci95_high_per_rank": [
+            0.03208231765966048,
+            0.03098390285485948
+          ],
+          "mean_total": 0.060496160585898906,
+          "mean_max_rank": 0.03162928295205347,
+          "mean_min_rank": 0.028866877633845434,
+          "mean_max_over_mean": 1.0452463193566908
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          4.0,
+          4.0
+        ]
+      },
+      "reload_role7000": {
+        "latency_seconds": {
+          "mean": 9.197389304099488,
+          "median": 9.243140238337219,
+          "std": 0.41964163075347966,
+          "min": 8.53524642297998,
+          "max": 10.248571737669408,
+          "ci95": [
+            9.055772750706092,
+            9.34267845333925
+          ]
+        },
+        "accepted_length": {
+          "mean": 4.828966171676422,
+          "median": 4.838709677419355,
+          "std": 0.30648508063048646,
+          "min": 4.069364161849711,
+          "max": 5.413793103448276,
+          "ci95": [
+            4.723896271520958,
+            4.93320477206925
+          ]
+        },
+        "target_forwards": {
+          "mean": 312.5625,
+          "median": 310.5,
+          "std": 13.166275344668016,
+          "min": 290.0,
+          "max": 347.0,
+          "ci95": [
+            308.125,
+            317.125
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 18.394778608198976,
+          "median": 18.486280476674438,
+          "std": 0.8392832615069593,
+          "min": 17.07049284595996,
+          "max": 20.497143475338817,
+          "ci95": [
+            18.111545501412184,
+            18.6853569066785
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 18.394778608198976,
+          "median": 18.486280476674438,
+          "std": 0.8392832615069593,
+          "min": 17.07049284595996,
+          "max": 20.497143475338817,
+          "ci95": [
+            18.111545501412184,
+            18.6853569066785
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.07391234576061834,
+          "median": 0.07256836094893515,
+          "std": 0.007669762607801949,
+          "min": 0.06315203988924623,
+          "max": 0.09007965121418238,
+          "ci95": [
+            0.07138823122440954,
+            0.07658106629205577
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.008021433748663306,
+          "median": 0.007791785676966395,
+          "std": 0.0005482778518849328,
+          "min": 0.007375336594684544,
+          "max": 0.009278417419454996,
+          "ci95": [
+            0.00784265161825847,
+            0.008214048957305419
+          ]
+        },
+        "active_ranks": {
+          "mean": 2.0,
+          "median": 2.0,
+          "std": 0.0,
+          "min": 2.0,
+          "max": 2.0,
+          "ci95": [
+            2.0,
+            2.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            776.125,
+            617.96875
+          ],
+          "ci95_low_per_rank": [
+            765.53125,
+            609.59375
+          ],
+          "ci95_high_per_rank": [
+            787.25,
+            626.8125
+          ],
+          "mean_total": 1394.09375,
+          "mean_max_rank": 776.125,
+          "mean_min_rank": 617.96875,
+          "mean_max_over_mean": 1.1134400337974717
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            3.0500874519348145,
+            2.6550774574279785
+          ],
+          "ci95_low_per_rank": [
+            3.0500874519348145,
+            2.6550774574279785
+          ],
+          "ci95_high_per_rank": [
+            3.0500874519348145,
+            2.6550774574279785
+          ],
+          "mean_total": 5.705164909362793,
+          "mean_max_rank": 3.0500874519348145,
+          "mean_min_rank": 2.6550774574279785,
+          "mean_max_over_mean": 1.0692372614608532
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.884765625
+          ],
+          "mean_total": 6.28125,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.884765625,
+          "mean_max_over_mean": 1.0814676616915422
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            312.5625,
+            155.625
+          ],
+          "ci95_low_per_rank": [
+            308.125,
+            153.4375
+          ],
+          "ci95_high_per_rank": [
+            317.1875,
+            157.90625
+          ],
+          "mean_total": 468.1875,
+          "mean_max_rank": 312.5625,
+          "mean_min_rank": 155.625,
+          "mean_max_over_mean": 1.3351985087645661
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.07365463455789723,
+            0.06149785537854768
+          ],
+          "ci95_low_per_rank": [
+            0.07123864484346995,
+            0.058460950007429346
+          ],
+          "ci95_high_per_rank": [
+            0.07620524247577123,
+            0.06496455651868019
+          ],
+          "mean_total": 0.1351524899364449,
+          "mean_max_rank": 0.07391234576061834,
+          "mean_min_rank": 0.06124014417582657,
+          "mean_max_over_mean": 1.0958272177420567
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.043814656310132705,
+            0.03372317952744197
+          ],
+          "ci95_low_per_rank": [
+            0.04257670604856685,
+            0.03183987509582949
+          ],
+          "ci95_high_per_rank": [
+            0.0451271019912383,
+            0.03589638579614984
+          ],
+          "mean_total": 0.07753783583757468,
+          "mean_max_rank": 0.043869972476386465,
+          "mean_min_rank": 0.03366786336118821,
+          "mean_max_over_mean": 1.1357352609834561
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.02983997824776452,
+            0.027774675851105712
+          ],
+          "ci95_low_per_rank": [
+            0.02865064255420293,
+            0.026555549548356795
+          ],
+          "ci95_high_per_rank": [
+            0.031108953729926725,
+            0.02915277692009113
+          ],
+          "mean_total": 0.05761465409887023,
+          "mean_max_rank": 0.030137078269035555,
+          "mean_min_rank": 0.027477575829834677,
+          "mean_max_over_mean": 1.0456409613868112
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          4.0,
+          4.0
+        ]
+      }
+    },
+    "g4": {
+      "target": {
+        "latency_seconds": {
+          "mean": 16.14738194415986,
+          "median": 15.962758983951062,
+          "std": 0.6450199489064319,
+          "min": 15.480753304902464,
+          "max": 17.79999460792169,
+          "ci95": [
+            15.939334732434508,
+            16.380566585498308
+          ]
+        },
+        "accepted_length": null,
+        "target_forwards": {
+          "mean": 1000.0,
+          "median": 1000.0,
+          "std": 0.0,
+          "min": 1000.0,
+          "max": 1000.0,
+          "ci95": [
+            1000.0,
+            1000.0
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 64.58952777663944,
+          "median": 63.85103593580425,
+          "std": 2.5800797956257275,
+          "min": 61.92301321960986,
+          "max": 71.19997843168676,
+          "ci95": [
+            63.75733892973803,
+            65.52226634199323
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 16.14738194415986,
+          "median": 15.962758983951062,
+          "std": 0.6450199489064319,
+          "min": 15.480753304902464,
+          "max": 17.79999460792169,
+          "ci95": [
+            15.939334732434508,
+            16.380566585498308
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "active_ranks": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 1000.0,
+          "mean_max_rank": 1000.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 4.0
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            2.951444149017334,
+            2.5492758750915527,
+            2.549276039004326,
+            2.549032986164093
+          ],
+          "ci95_low_per_rank": [
+            2.951444149017334,
+            2.5490269660949707,
+            2.5490328073501587,
+            2.5490254014730453
+          ],
+          "ci95_high_per_rank": [
+            2.951444149017334,
+            2.549605369567871,
+            2.5495965033769608,
+            2.5490415692329407
+          ],
+          "mean_total": 10.599029049277306,
+          "mean_max_rank": 2.951444149017334,
+          "mean_min_rank": 2.549032688140869,
+          "mean_max_over_mean": 1.1138545525408916
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "mean_total": 11.787109375,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.796875,
+          "mean_max_over_mean": 1.1526097763048881
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 1000.0,
+          "mean_max_rank": 1000.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 4.0
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "free180": {
+        "latency_seconds": {
+          "mean": 8.247692961798748,
+          "median": 8.226018144283444,
+          "std": 0.33088794098434665,
+          "min": 7.5292264628224075,
+          "max": 8.82760586636141,
+          "ci95": [
+            8.133276664896403,
+            8.358479415126931
+          ]
+        },
+        "accepted_length": {
+          "mean": 4.6354338689413215,
+          "median": 4.578125,
+          "std": 0.2755476770365728,
+          "min": 4.104046242774566,
+          "max": 5.335616438356165,
+          "ci95": [
+            4.544279223420725,
+            4.732160873657626
+          ]
+        },
+        "target_forwards": {
+          "mean": 320.25,
+          "median": 321.0,
+          "std": 12.146949703393615,
+          "min": 292.0,
+          "max": 347.0,
+          "ci95": [
+            316.0625,
+            324.34375
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 32.99077184719499,
+          "median": 32.904072577133775,
+          "std": 1.3235517639373866,
+          "min": 30.11690585128963,
+          "max": 35.31042346544564,
+          "ci95": [
+            32.53310665958561,
+            33.433917660507724
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 32.99077184719499,
+          "median": 32.904072577133775,
+          "std": 1.3235517639373866,
+          "min": 30.11690585128963,
+          "max": 35.31042346544564,
+          "ci95": [
+            32.53310665958561,
+            33.433917660507724
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.08107498963363469,
+          "median": 0.08234326750971377,
+          "std": 0.008467933048237479,
+          "min": 0.06593133229762316,
+          "max": 0.09563620714470744,
+          "ci95": [
+            0.07817113559030986,
+            0.08395608915561752
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.00982883073346977,
+          "median": 0.00999718954724996,
+          "std": 0.0009365387018558934,
+          "min": 0.008346772445555846,
+          "max": 0.010985104006055152,
+          "ci95": [
+            0.009506500698369006,
+            0.010146359594083169
+          ]
+        },
+        "active_ranks": {
+          "mean": 4.0,
+          "median": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "ci95": [
+            4.0,
+            4.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            478.6875,
+            317.75,
+            316.78125,
+            316.09375
+          ],
+          "ci95_low_per_rank": [
+            472.53125,
+            313.71875,
+            312.78125,
+            312.125
+          ],
+          "ci95_high_per_rank": [
+            484.78125,
+            321.71875,
+            320.75,
+            320.0
+          ],
+          "mean_total": 1429.3125,
+          "mean_max_rank": 478.6875,
+          "mean_min_rank": 316.09375,
+          "mean_max_over_mean": 1.3396084317135375
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            2.9769506454467773,
+            2.6013035774230957,
+            2.6013035774230957,
+            2.6013035774230957
+          ],
+          "ci95_low_per_rank": [
+            2.9769506454467773,
+            2.6013035774230957,
+            2.6013035774230957,
+            2.6013035774230957
+          ],
+          "ci95_high_per_rank": [
+            2.9769506454467773,
+            2.6013035774230957,
+            2.6013035774230957,
+            2.6013035774230957
+          ],
+          "mean_total": 10.780861377716064,
+          "mean_max_rank": 2.9769506454467773,
+          "mean_min_rank": 2.6013035774230957,
+          "mean_max_over_mean": 1.1045316477587237
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "mean_total": 11.787109375,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.796875,
+          "mean_max_over_mean": 1.1526097763048881
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            320.25,
+            159.59375,
+            159.15625,
+            158.84375
+          ],
+          "ci95_low_per_rank": [
+            316.03125,
+            157.5,
+            157.0625,
+            156.8125
+          ],
+          "ci95_high_per_rank": [
+            324.40625,
+            161.65625,
+            161.21875,
+            160.84375
+          ],
+          "mean_total": 797.84375,
+          "mean_max_rank": 320.25,
+          "mean_min_rank": 158.84375,
+          "mean_max_over_mean": 1.6055656738614035
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.07967298683070112,
+            0.07098439875699114,
+            0.06140028730442282,
+            0.07305859409098048
+          ],
+          "ci95_low_per_rank": [
+            0.07711267999002303,
+            0.06634298286262492,
+            0.05971894076828903,
+            0.0688048617746972
+          ],
+          "ci95_high_per_rank": [
+            0.08222197657451034,
+            0.07571282034441539,
+            0.06312655736946908,
+            0.07725942027864222
+          ],
+          "mean_total": 0.28511626698309556,
+          "mean_max_rank": 0.08107498963363469,
+          "mean_min_rank": 0.06050511296780314,
+          "mean_max_over_mean": 1.141075629541282
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.047873469928163104,
+            0.03910660698602442,
+            0.03311965154716745,
+            0.04082538894726895
+          ],
+          "ci95_low_per_rank": [
+            0.04655653905756481,
+            0.03653895829265821,
+            0.03208380302203295,
+            0.038421719894176934
+          ],
+          "ci95_high_per_rank": [
+            0.04917722816680907,
+            0.04170340004384343,
+            0.034198396487045105,
+            0.04316856948826171
+          ],
+          "mean_total": 0.16092511740862392,
+          "mean_max_rank": 0.047950059990398586,
+          "mean_min_rank": 0.03279140194354113,
+          "mean_max_over_mean": 1.1993559487179368
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.031799516902538016,
+            0.031877791770966724,
+            0.028280635757255368,
+            0.03223320514371153
+          ],
+          "ci95_low_per_rank": [
+            0.030552221421021385,
+            0.029789174423058284,
+            0.027629581737346597,
+            0.030400387110785233
+          ],
+          "ci95_high_per_rank": [
+            0.0330517135487753,
+            0.034041628412887805,
+            0.028948939555266406,
+            0.03410870174338925
+          ],
+          "mean_total": 0.12419114957447164,
+          "mean_max_rank": 0.033639709596172906,
+          "mean_min_rank": 0.027614823367912322,
+          "mean_max_over_mean": 1.0812310664278186
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "reload_role7000": {
+        "latency_seconds": {
+          "mean": 7.414704248047201,
+          "median": 7.410216074436903,
+          "std": 0.3853357287219663,
+          "min": 6.712681072298437,
+          "max": 8.320953429676592,
+          "ci95": [
+            7.284234683289469,
+            7.547848844458349
+          ]
+        },
+        "accepted_length": {
+          "mean": 4.872619333684348,
+          "median": 4.902953498114789,
+          "std": 0.3217361944159517,
+          "min": 4.0344827586206895,
+          "max": 5.567375886524823,
+          "ci95": [
+            4.761436122469661,
+            4.9813842965051975
+          ]
+        },
+        "target_forwards": {
+          "mean": 310.71875,
+          "median": 309.0,
+          "std": 13.688314712827848,
+          "min": 282.0,
+          "max": 349.0,
+          "ci95": [
+            306.125,
+            315.53125
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 29.658816992188804,
+          "median": 29.640864297747612,
+          "std": 1.5413429148878652,
+          "min": 26.85072428919375,
+          "max": 33.28381371870637,
+          "ci95": [
+            29.136938733157876,
+            30.191395377833395
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 29.658816992188804,
+          "median": 29.640864297747612,
+          "std": 1.5413429148878652,
+          "min": 26.85072428919375,
+          "max": 33.28381371870637,
+          "ci95": [
+            29.136938733157876,
+            30.191395377833395
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.07910855709633324,
+          "median": 0.0796984953340143,
+          "std": 0.009179035738106144,
+          "min": 0.06251393491402268,
+          "max": 0.09741218248382211,
+          "ci95": [
+            0.07598696506611305,
+            0.0822450255342119
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.010658837575285393,
+          "median": 0.010589522177358117,
+          "std": 0.0010036160684776902,
+          "min": 0.009088444796412257,
+          "max": 0.012144607587843585,
+          "ci95": [
+            0.010315764837682097,
+            0.011000603282966093
+          ]
+        },
+        "active_ranks": {
+          "mean": 4.0,
+          "median": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "ci95": [
+            4.0,
+            4.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            464.28125,
+            307.90625,
+            307.25,
+            306.34375
+          ],
+          "ci95_low_per_rank": [
+            457.375,
+            303.375,
+            302.75,
+            301.84375
+          ],
+          "ci95_high_per_rank": [
+            471.4375,
+            312.625,
+            311.9375,
+            311.03125
+          ],
+          "mean_total": 1385.78125,
+          "mean_max_rank": 464.28125,
+          "mean_min_rank": 306.34375,
+          "mean_max_over_mean": 1.3401100135543345
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            3.0500874519348145,
+            2.6013035774230957,
+            2.6013035774230957,
+            2.6013035774230957
+          ],
+          "ci95_low_per_rank": [
+            3.0500874519348145,
+            2.6013035774230957,
+            2.6013035774230957,
+            2.6013035774230957
+          ],
+          "ci95_high_per_rank": [
+            3.0500874519348145,
+            2.6013035774230957,
+            2.6013035774230957,
+            2.6013035774230957
+          ],
+          "mean_total": 10.853998184204102,
+          "mean_max_rank": 3.0500874519348145,
+          "mean_min_rank": 2.6013035774230957,
+          "mean_max_over_mean": 1.124041998228313
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.796875,
+            2.796875,
+            2.796875
+          ],
+          "mean_total": 11.787109375,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.796875,
+          "mean_max_over_mean": 1.1526097763048881
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            310.71875,
+            154.625,
+            154.28125,
+            153.9375
+          ],
+          "ci95_low_per_rank": [
+            306.15625,
+            152.34375,
+            152.0,
+            151.6875
+          ],
+          "ci95_high_per_rank": [
+            315.46875,
+            157.0,
+            156.625,
+            156.25
+          ],
+          "mean_total": 773.5625,
+          "mean_max_rank": 310.71875,
+          "mean_min_rank": 153.9375,
+          "mean_max_over_mean": 1.606687531296342
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.07741169691144023,
+            0.06817815941758454,
+            0.059038670544396155,
+            0.06999066124262754
+          ],
+          "ci95_low_per_rank": [
+            0.07453056293597911,
+            0.0633554772939533,
+            0.057308380951872094,
+            0.06579021569668839
+          ],
+          "ci95_high_per_rank": [
+            0.08034134726585762,
+            0.07316132126652519,
+            0.060761662728327795,
+            0.07433834647781623
+          ],
+          "mean_total": 0.27461918811604846,
+          "mean_max_rank": 0.07910855709633324,
+          "mean_min_rank": 0.05789035807538312,
+          "mean_max_over_mean": 1.1558524715106766
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.04661395197035745,
+            0.03755258783348836,
+            0.0316175654734252,
+            0.03882109501864761
+          ],
+          "ci95_low_per_rank": [
+            0.04508122696170176,
+            0.034822918660211144,
+            0.030645408969940037,
+            0.03641139340434165
+          ],
+          "ci95_high_per_rank": [
+            0.04818069930370257,
+            0.04038173303124495,
+            0.03261419918453612,
+            0.04130267281398119
+          ],
+          "mean_total": 0.15460520029591862,
+          "mean_max_rank": 0.04683415986073669,
+          "mean_min_rank": 0.031122749292990193,
+          "mean_max_over_mean": 1.2189889198189203
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.030797744941082783,
+            0.03062557158409618,
+            0.027421105070970953,
+            0.031169566223979928
+          ],
+          "ci95_low_per_rank": [
+            0.029415015186168604,
+            0.02847723312333983,
+            0.026621427517966367,
+            0.029282445698117953
+          ],
+          "ci95_high_per_rank": [
+            0.03222879901040869,
+            0.032828958402024,
+            0.028233015873411205,
+            0.03312344561745704
+          ],
+          "mean_total": 0.12001398782012984,
+          "mean_max_rank": 0.03271606822090689,
+          "mean_min_rank": 0.02659734062035568,
+          "mean_max_over_mean": 1.0879978731645972
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      }
+    },
+    "g8": {
+      "target": {
+        "latency_seconds": {
+          "mean": 15.36403075416456,
+          "median": 15.238552171736956,
+          "std": 0.4558913846649655,
+          "min": 14.836221053265035,
+          "max": 16.58211043290794,
+          "ci95": [
+            15.219000456536742,
+            15.528552160733671
+          ]
+        },
+        "accepted_length": null,
+        "target_forwards": {
+          "mean": 1000.0,
+          "median": 1000.0,
+          "std": 0.0,
+          "min": 1000.0,
+          "max": 1000.0,
+          "ci95": [
+            1000.0,
+            1000.0
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 122.91224603331648,
+          "median": 121.90841737389565,
+          "std": 3.647131077319724,
+          "min": 118.68976842612028,
+          "max": 132.6568834632635,
+          "ci95": [
+            121.75200365229394,
+            124.22841728586937
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 15.36403075416456,
+          "median": 15.238552171736956,
+          "std": 0.4558913846649655,
+          "min": 14.836221053265035,
+          "max": 16.58211043290794,
+          "ci95": [
+            15.219000456536742,
+            15.528552160733671
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "active_ranks": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 1000.0,
+          "mean_max_rank": 1000.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 8.0
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            2.951444149017334,
+            2.549168586730957,
+            2.549206957221031,
+            2.54926435649395,
+            2.5491499304771423,
+            2.549159526824951,
+            2.549159526824951,
+            2.549149990081787
+          ],
+          "ci95_low_per_rank": [
+            2.951444149017334,
+            2.549116611480713,
+            2.5491558760404587,
+            2.549217611551285,
+            2.5490994304418564,
+            2.5491085052490234,
+            2.5491085052490234,
+            2.5490989685058594
+          ],
+          "ci95_high_per_rank": [
+            2.951444149017334,
+            2.549220085144043,
+            2.5492560267448425,
+            2.5493053197860718,
+            2.5492024272680283,
+            2.54921293258667,
+            2.5492119789123535,
+            2.5492043495178223
+          ],
+          "mean_total": 20.795703023672104,
+          "mean_max_rank": 2.951444149017334,
+          "mean_min_rank": 2.5490257292985916,
+          "mean_max_over_mean": 1.1354053850036134
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "mean_total": 22.755859375,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.765625,
+          "mean_max_over_mean": 1.1940605956570252
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            1000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 1000.0,
+          "mean_max_rank": 1000.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 8.0
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_low_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95_high_per_rank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_total": 0.0,
+          "mean_max_rank": 0.0,
+          "mean_min_rank": 0.0,
+          "mean_max_over_mean": 0.0
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "free180": {
+        "latency_seconds": {
+          "mean": 7.794352620563586,
+          "median": 7.749729579081759,
+          "std": 0.4467794055474416,
+          "min": 6.841448666062206,
+          "max": 8.875430358108133,
+          "ci95": [
+            7.646545789221273,
+            7.952182754563546
+          ]
+        },
+        "accepted_length": {
+          "mean": 4.624013741382037,
+          "median": 4.585714285714285,
+          "std": 0.29984289302839295,
+          "min": 4.074712643678161,
+          "max": 5.528169014084507,
+          "ci95": [
+            4.526415211768201,
+            4.730851007029608
+          ]
+        },
+        "target_forwards": {
+          "mean": 320.6875,
+          "median": 322.0,
+          "std": 13.04937892478338,
+          "min": 285.0,
+          "max": 348.0,
+          "ci95": [
+            316.125,
+            325.0
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 62.35482096450869,
+          "median": 61.99783663265407,
+          "std": 3.574235244379533,
+          "min": 54.73158932849765,
+          "max": 71.00344286486506,
+          "ci95": [
+            61.17236631377018,
+            63.61746203650837
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 62.35482096450869,
+          "median": 61.99783663265407,
+          "std": 3.574235244379533,
+          "min": 54.73158932849765,
+          "max": 71.00344286486506,
+          "ci95": [
+            61.17236631377018,
+            63.61746203650837
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.07000755380431656,
+          "median": 0.0693228633608669,
+          "std": 0.005098318681577272,
+          "min": 0.060857842676341534,
+          "max": 0.0857199034653604,
+          "ci95": [
+            0.06832472754504124,
+            0.0718143144458736
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.00898134493844201,
+          "median": 0.008829638589589985,
+          "std": 0.00038671085390548735,
+          "min": 0.008513970375778668,
+          "max": 0.009974678280156846,
+          "ci95": [
+            0.008855638911231974,
+            0.009120684266775161
+          ]
+        },
+        "active_ranks": {
+          "mean": 8.0,
+          "median": 8.0,
+          "std": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "ci95": [
+            8.0,
+            8.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            320.6875,
+            159.6875,
+            159.4375,
+            158.875,
+            158.625,
+            158.21875,
+            157.75,
+            157.4375
+          ],
+          "ci95_low_per_rank": [
+            316.21875,
+            157.5,
+            157.28125,
+            156.75,
+            156.53125,
+            156.125,
+            155.65625,
+            155.375
+          ],
+          "ci95_high_per_rank": [
+            325.0,
+            161.8125,
+            161.53125,
+            160.9375,
+            160.65625,
+            160.21875,
+            159.78125,
+            159.4375
+          ],
+          "mean_total": 1430.71875,
+          "mean_max_rank": 320.6875,
+          "mean_min_rank": 157.4375,
+          "mean_max_over_mean": 1.7930536983415686
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            2.9520626068115234,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043
+          ],
+          "ci95_low_per_rank": [
+            2.9520626068115234,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043
+          ],
+          "ci95_high_per_rank": [
+            2.9520626068115234,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043
+          ],
+          "mean_total": 20.970842838287354,
+          "mean_max_rank": 2.9520626068115234,
+          "mean_min_rank": 2.5741114616394043,
+          "mean_max_over_mean": 1.1261588786204884
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "mean_total": 22.755859375,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.765625,
+          "mean_max_over_mean": 1.1940605956570252
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            320.6875,
+            159.6875,
+            159.4375,
+            158.875,
+            158.625,
+            158.21875,
+            157.75,
+            157.4375
+          ],
+          "ci95_low_per_rank": [
+            316.09375,
+            157.4375,
+            157.21875,
+            156.6875,
+            156.46875,
+            156.0625,
+            155.59375,
+            155.3125
+          ],
+          "ci95_high_per_rank": [
+            325.0625,
+            161.8125,
+            161.5625,
+            160.96875,
+            160.6875,
+            160.25,
+            159.78125,
+            159.4375
+          ],
+          "mean_total": 1430.71875,
+          "mean_max_rank": 320.6875,
+          "mean_min_rank": 157.4375,
+          "mean_max_over_mean": 1.7930536983415686
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.06877870847529266,
+            0.06053920958947856,
+            0.06216390315967146,
+            0.061354908713838086,
+            0.061111722854548134,
+            0.06649639012175612,
+            0.06117915220966097,
+            0.06621572727453895
+          ],
+          "ci95_low_per_rank": [
+            0.06710656945651863,
+            0.05898327427530603,
+            0.06062720213885768,
+            0.05983304538931407,
+            0.05966534332146693,
+            0.0649748920564889,
+            0.05973791997021181,
+            0.06468810244550696
+          ],
+          "ci95_high_per_rank": [
+            0.0706242369589745,
+            0.06223928303043067,
+            0.06380556124204304,
+            0.06299845698922582,
+            0.06261049925305998,
+            0.06806957079279527,
+            0.06268910383296315,
+            0.06778359722848108
+          ],
+          "mean_total": 0.5078397223987849,
+          "mean_max_rank": 0.07000755380431656,
+          "mean_min_rank": 0.05866972284275107,
+          "mean_max_over_mean": 1.1023977252792043
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.03948440671956632,
+            0.0314150953781791,
+            0.03292376155150123,
+            0.03217719233362004,
+            0.03227750779478811,
+            0.03395883223856799,
+            0.03209850357961841,
+            0.03333475021645427
+          ],
+          "ci95_low_per_rank": [
+            0.03845652504678583,
+            0.030510515786590985,
+            0.03206951320680673,
+            0.03126099013534258,
+            0.03143694338177738,
+            0.033102926557694444,
+            0.03125946153413679,
+            0.032527199929245396
+          ],
+          "ci95_high_per_rank": [
+            0.04061572257196531,
+            0.03242169875811669,
+            0.03384393544220075,
+            0.033170825551860614,
+            0.03314525829227932,
+            0.03487348963135446,
+            0.032979641586643994,
+            0.03418472512712469
+          ],
+          "mean_total": 0.2676700498122955,
+          "mean_max_rank": 0.03952347909216769,
+          "mean_min_rank": 0.030215985389077105,
+          "mean_max_over_mean": 1.1805198050716226
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.029294301755726337,
+            0.029124114211299457,
+            0.029240141608170234,
+            0.029177716380218044,
+            0.028834215059760027,
+            0.03253755788318813,
+            0.02908064863004256,
+            0.03288097705808468
+          ],
+          "ci95_low_per_rank": [
+            0.02864306580995617,
+            0.028423154704432817,
+            0.028532275876204948,
+            0.028496720299881418,
+            0.02819392191595398,
+            0.03181236978380184,
+            0.02846093435655348,
+            0.03210468728502747
+          ],
+          "ci95_high_per_rank": [
+            0.030012147409070166,
+            0.029856408963678405,
+            0.029983798143439343,
+            0.02986907094127673,
+            0.02948415690516413,
+            0.03327187658687762,
+            0.029720224397897257,
+            0.03367274781558081
+          ],
+          "mean_total": 0.24016967258648947,
+          "mean_max_rank": 0.0331367474864237,
+          "mean_min_rank": 0.028291280832490884,
+          "mean_max_over_mean": 1.1043399286426108
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "reload_role7000": {
+        "latency_seconds": {
+          "mean": 6.984586407605093,
+          "median": 6.952464827336371,
+          "std": 0.4037635746582098,
+          "min": 6.26868601469323,
+          "max": 7.988018195144832,
+          "ci95": [
+            6.850866352160301,
+            7.125910973989448
+          ]
+        },
+        "accepted_length": {
+          "mean": 4.8141864452016065,
+          "median": 4.819913151364764,
+          "std": 0.2949332919543151,
+          "min": 4.176470588235294,
+          "max": 5.354166666666667,
+          "ci95": [
+            4.7127481086540595,
+            4.914108308456565
+          ]
+        },
+        "target_forwards": {
+          "mean": 313.15625,
+          "median": 312.5,
+          "std": 12.974191192393235,
+          "min": 289.0,
+          "max": 341.0,
+          "ci95": [
+            308.78125,
+            317.625
+          ]
+        },
+        "allocated_gpu_seconds": {
+          "mean": 55.876691260840744,
+          "median": 55.61971861869097,
+          "std": 3.2301085972656782,
+          "min": 50.14948811754584,
+          "max": 63.90414556115866,
+          "ci95": [
+            54.80693081728241,
+            57.00728779191559
+          ]
+        },
+        "active_gpu_seconds": {
+          "mean": 55.876691260840744,
+          "median": 55.61971861869097,
+          "std": 3.2301085972656782,
+          "min": 50.14948811754584,
+          "max": 63.90414556115866,
+          "ci95": [
+            54.80693081728241,
+            57.00728779191559
+          ]
+        },
+        "communication_seconds": {
+          "mean": 0.06879581234534271,
+          "median": 0.06792567088268697,
+          "std": 0.005026236032377726,
+          "min": 0.06089504063129425,
+          "max": 0.08445373317226768,
+          "ci95": [
+            0.0671691915664269,
+            0.07061761657168973
+          ]
+        },
+        "communication_fraction": {
+          "mean": 0.009849323812403249,
+          "median": 0.009709851405826508,
+          "std": 0.00042051467706586163,
+          "min": 0.009172126865575107,
+          "max": 0.011218693183525714,
+          "ci95": [
+            0.00971574081855641,
+            0.010001711341333876
+          ]
+        },
+        "active_ranks": {
+          "mean": 8.0,
+          "median": 8.0,
+          "std": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "ci95": [
+            8.0,
+            8.0
+          ]
+        },
+        "per_rank_sample_forwards": {
+          "mean_per_rank": [
+            313.15625,
+            155.90625,
+            155.4375,
+            155.0625,
+            154.71875,
+            154.15625,
+            153.875,
+            153.40625
+          ],
+          "ci95_low_per_rank": [
+            308.75,
+            153.71875,
+            153.28125,
+            152.90625,
+            152.5625,
+            152.0,
+            151.75,
+            151.3125
+          ],
+          "ci95_high_per_rank": [
+            317.625,
+            158.125,
+            157.65625,
+            157.25,
+            156.90625,
+            156.34375,
+            156.03125,
+            155.53125
+          ],
+          "mean_total": 1395.71875,
+          "mean_max_rank": 313.15625,
+          "mean_min_rank": 153.40625,
+          "mean_max_over_mean": 1.7949303596291963
+        },
+        "per_rank_peak_memory_gib": {
+          "mean_per_rank": [
+            3.0500874519348145,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043
+          ],
+          "ci95_low_per_rank": [
+            3.0500874519348145,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043
+          ],
+          "ci95_high_per_rank": [
+            3.0500874519348145,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043,
+            2.5741114616394043
+          ],
+          "mean_total": 21.068867683410645,
+          "mean_max_rank": 3.0500874519348145,
+          "mean_min_rank": 2.5741114616394043,
+          "mean_max_over_mean": 1.1581400567953308
+        },
+        "per_rank_peak_reserved_memory_gib": {
+          "mean_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "ci95_low_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "ci95_high_per_rank": [
+            3.396484375,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625,
+            2.765625
+          ],
+          "mean_total": 22.755859375,
+          "mean_max_rank": 3.396484375,
+          "mean_min_rank": 2.765625,
+          "mean_max_over_mean": 1.1940605956570252
+        },
+        "per_rank_target_model_invocations": {
+          "mean_per_rank": [
+            313.15625,
+            155.90625,
+            155.4375,
+            155.0625,
+            154.71875,
+            154.15625,
+            153.875,
+            153.40625
+          ],
+          "ci95_low_per_rank": [
+            308.75,
+            153.71796875,
+            153.28125,
+            152.90625,
+            152.5625,
+            152.0,
+            151.75,
+            151.3125
+          ],
+          "ci95_high_per_rank": [
+            317.6875,
+            158.15625,
+            157.6875,
+            157.28125,
+            156.9375,
+            156.375,
+            156.0625,
+            155.5625
+          ],
+          "mean_total": 1395.71875,
+          "mean_max_rank": 313.15625,
+          "mean_min_rank": 153.40625,
+          "mean_max_over_mean": 1.7949303596291963
+        },
+        "communication_seconds_per_rank": {
+          "mean_per_rank": [
+            0.06790922782965936,
+            0.05881635383411776,
+            0.060583665952435695,
+            0.05974723650433589,
+            0.05991487656137906,
+            0.06346511248557363,
+            0.05963544800761156,
+            0.0631346104783006
+          ],
+          "ci95_low_per_rank": [
+            0.06623846408983809,
+            0.05733692645917472,
+            0.05922680505864264,
+            0.05820268683310133,
+            0.05843991126203037,
+            0.06184804160911881,
+            0.058160744700944636,
+            0.061629136913325056
+          ],
+          "ci95_high_per_rank": [
+            0.06978589792015555,
+            0.06049061773301219,
+            0.06206523347100301,
+            0.06141443701126263,
+            0.06152255105735094,
+            0.0651528396861977,
+            0.06119791994715342,
+            0.06469495373057725
+          ],
+          "mean_total": 0.49320653165341355,
+          "mean_max_rank": 0.06879581234534271,
+          "mean_min_rank": 0.05674175116291735,
+          "mean_max_over_mean": 1.1153425563998938
+        },
+        "broadcast_seconds_per_rank": {
+          "mean_per_rank": [
+            0.03926786663942039,
+            0.030342713638674468,
+            0.031997427402529866,
+            0.03128413749800529,
+            0.031708038644865155,
+            0.03209665590838995,
+            0.03113536481396295,
+            0.03146505563927349
+          ],
+          "ci95_low_per_rank": [
+            0.03828455889743054,
+            0.029493744360661368,
+            0.03121631724097824,
+            0.030333875703945523,
+            0.030835837922495557,
+            0.03120463151281001,
+            0.030299437972644228,
+            0.030684329198265914
+          ],
+          "ci95_high_per_rank": [
+            0.04036635620796005,
+            0.03130524098523892,
+            0.03285191823342757,
+            0.03231858030558214,
+            0.03264131816213194,
+            0.033032552209624554,
+            0.032005764012865257,
+            0.03226872686900606
+          ],
+          "mean_total": 0.25929726018512156,
+          "mean_max_rank": 0.03926786663942039,
+          "mean_min_rank": 0.028971053834538907,
+          "mean_max_over_mean": 1.2108787692381795
+        },
+        "all_gather_seconds_per_rank": {
+          "mean_per_rank": [
+            0.028641361190238968,
+            0.028473640195443295,
+            0.02858623854990583,
+            0.028463099006330594,
+            0.028206837916513905,
+            0.03136845657718368,
+            0.028500083193648607,
+            0.031669554839027114
+          ],
+          "ci95_low_per_rank": [
+            0.027952945538345375,
+            0.027795565763517514,
+            0.027988389858364826,
+            0.02784224292736326,
+            0.027579371148749487,
+            0.030582818722177763,
+            0.027849488905849283,
+            0.03087999784584099
+          ],
+          "ci95_high_per_rank": [
+            0.02940459251840366,
+            0.029220538157460396,
+            0.029217072288520284,
+            0.02911194819098455,
+            0.02887834423854656,
+            0.03219099157322489,
+            0.029181212315597803,
+            0.032499852816545174
+          ],
+          "mean_total": 0.233909271468292,
+          "mean_max_rank": 0.03211960855696816,
+          "mean_min_rank": 0.02752281386347022,
+          "mean_max_over_mean": 1.0986268284928777
+        },
+        "allocated_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "active_gpu_seconds_sources": [
+          "explicit"
+        ],
+        "proposal_slots_per_rank": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "within_gpu_speedups": {
+    "g1": {
+      "target": {
+        "target_over_method": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "free_over_method": {
+          "point": 0.8947568277810505,
+          "ci95": [
+            0.8809858966928463,
+            0.9084749896659498
+          ]
+        }
+      },
+      "free180": {
+        "target_over_method": {
+          "point": 1.1176220945750668,
+          "ci95": [
+            1.100745767770343,
+            1.1350919506815882
+          ]
+        },
+        "free_over_method": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "reload_role7000": {
+        "target_over_method": {
+          "point": 1.1976134519688466,
+          "ci95": [
+            1.1801068466358149,
+            1.215709594296377
+          ]
+        },
+        "free_over_method": {
+          "point": 1.0715728131915587,
+          "ci95": [
+            1.0585574188956666,
+            1.0844463759062248
+          ]
+        }
+      }
+    },
+    "g2": {
+      "target": {
+        "target_over_method": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "free_over_method": {
+          "point": 0.6456013295238779,
+          "ci95": [
+            0.6363532328275536,
+            0.6545918500055152
+          ]
+        }
+      },
+      "free180": {
+        "target_over_method": {
+          "point": 1.5489435263980733,
+          "ci95": [
+            1.5276694935811543,
+            1.5714542622135235
+          ]
+        },
+        "free_over_method": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "reload_role7000": {
+        "target_over_method": {
+          "point": 1.6919017611566332,
+          "ci95": [
+            1.6648107309735494,
+            1.7193028197800353
+          ]
+        },
+        "free_over_method": {
+          "point": 1.0922940264265129,
+          "ci95": [
+            1.0776547732887298,
+            1.1067741183076727
+          ]
+        }
+      }
+    },
+    "g4": {
+      "target": {
+        "target_over_method": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "free_over_method": {
+          "point": 0.5107758638719604,
+          "ci95": [
+            0.5031264495643252,
+            0.51845932754784
+          ]
+        }
+      },
+      "free180": {
+        "target_over_method": {
+          "point": 1.9578059002621093,
+          "ci95": [
+            1.928791607890687,
+            1.9875719133174192
+          ]
+        },
+        "free_over_method": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "reload_role7000": {
+        "target_over_method": {
+          "point": 2.1777513173789194,
+          "ci95": [
+            2.1377017503354376,
+            2.218105575397347
+          ]
+        },
+        "free_over_method": {
+          "point": 1.1123428104325173,
+          "ci95": [
+            1.0954892050739276,
+            1.1287961450762556
+          ]
+        }
+      }
+    },
+    "g8": {
+      "target": {
+        "target_over_method": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "free_over_method": {
+          "point": 0.5073117038932544,
+          "ci95": [
+            0.4981414352988617,
+            0.5168418327376674
+          ]
+        }
+      },
+      "free180": {
+        "target_over_method": {
+          "point": 1.9711747084203168,
+          "ci95": [
+            1.9348279041251255,
+            2.0074619960104267
+          ]
+        },
+        "free_over_method": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "reload_role7000": {
+        "target_over_method": {
+          "point": 2.199705158982012,
+          "ci95": [
+            2.1615949744052845,
+            2.236948845886382
+          ]
+        },
+        "free_over_method": {
+          "point": 1.1159361722659467,
+          "ci95": [
+            1.0971158524998086,
+            1.1346537350923547
+          ]
+        }
+      }
+    }
+  },
+  "strong_scaling": {
+    "target": {
+      "g1": {
+        "speedup_over_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "g2": {
+        "speedup_over_g1": {
+          "point": 1.0447748652781574,
+          "ci95": [
+            1.0358004166297659,
+            1.0540306820684449
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.5223874326390787,
+          "ci95": [
+            0.5179002083148829,
+            0.5270153410342224
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 1.0447748652781574,
+          "ci95": [
+            1.0358004166297659,
+            1.0540306820684449
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 1.9142880121522894,
+          "ci95": [
+            1.8974779710161624,
+            1.930873909577583
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 0.9571440060761447,
+          "ci95": [
+            0.9487389855080812,
+            0.9654369547887915
+          ]
+        }
+      },
+      "g4": {
+        "speedup_over_g1": {
+          "point": 1.0068396499764949,
+          "ci95": [
+            0.991634440390268,
+            1.021059279954319
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.2517099124941237,
+          "ci95": [
+            0.247908610097567,
+            0.25526481998857975
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 1.0068396499764949,
+          "ci95": [
+            0.991634440390268,
+            1.021059279954319
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 3.9728272521780226,
+          "ci95": [
+            3.9175002651941644,
+            4.033744530328038
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 0.9932068130445056,
+          "ci95": [
+            0.9793750662985411,
+            1.0084361325820095
+          ]
+        }
+      },
+      "g8": {
+        "speedup_over_g1": {
+          "point": 1.0581744234199646,
+          "ci95": [
+            1.0473815873181669,
+            1.0683494097038204
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.13227180292749557,
+          "ci95": [
+            0.13092269841477086,
+            0.13354367621297755
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 1.0581744234199646,
+          "ci95": [
+            1.0473815873181669,
+            1.0683494097038204
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 7.560190288992638,
+          "ci95": [
+            7.48818684911197,
+            7.6380949377626015
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 0.9450237861240798,
+          "ci95": [
+            0.9360233561389962,
+            0.9547618672203252
+          ]
+        }
+      }
+    },
+    "free180": {
+      "g1": {
+        "speedup_over_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "g2": {
+        "speedup_over_g1": {
+          "point": 1.447982526447204,
+          "ci95": [
+            1.4353323550147397,
+            1.4605040661601132
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.723991263223602,
+          "ci95": [
+            0.7176661775073698,
+            0.7302520330800566
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 0.723991263223602,
+          "ci95": [
+            0.7176661775073698,
+            0.7302520330800566
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 1.3812321374535066,
+          "ci95": [
+            1.3693902306334416,
+            1.3934055015289524
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 1.3812321374535066,
+          "ci95": [
+            1.3693902306334416,
+            1.3934055015289524
+          ]
+        }
+      },
+      "g4": {
+        "speedup_over_g1": {
+          "point": 1.7637416233179344,
+          "ci95": [
+            1.7455104160091819,
+            1.7815928590951466
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.4409354058294836,
+          "ci95": [
+            0.43637760400229547,
+            0.44539821477378666
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 0.4409354058294836,
+          "ci95": [
+            0.43637760400229547,
+            0.44539821477378666
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 2.2679058809505426,
+          "ci95": [
+            2.2451818773184544,
+            2.2915933146633973
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 2.2679058809505426,
+          "ci95": [
+            2.2451818773184544,
+            2.2915933146633973
+          ]
+        }
+      },
+      "g8": {
+        "speedup_over_g1": {
+          "point": 1.866325541224871,
+          "ci95": [
+            1.833239122381905,
+            1.8976767423663583
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.23329069265310887,
+          "ci95": [
+            0.2291548902977381,
+            0.2372095927957948
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 0.23329069265310887,
+          "ci95": [
+            0.2291548902977381,
+            0.2372095927957948
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 4.286497625033623,
+          "ci95": [
+            4.21568111227757,
+            4.3638606127985975
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 4.286497625033623,
+          "ci95": [
+            4.21568111227757,
+            4.3638606127985975
+          ]
+        }
+      }
+    },
+    "reload_role7000": {
+      "g1": {
+        "speedup_over_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "g2": {
+        "speedup_over_g1": {
+          "point": 1.4759824479846277,
+          "ci95": [
+            1.4622881419998401,
+            1.488502834279258
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.7379912239923139,
+          "ci95": [
+            0.7311440709999201,
+            0.744251417139629
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 0.7379912239923139,
+          "ci95": [
+            0.7311440709999201,
+            0.744251417139629
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 1.3550296636188928,
+          "ci95": [
+            1.343631972974558,
+            1.367719495602028
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 1.3550296636188928,
+          "ci95": [
+            1.343631972974558,
+            1.367719495602028
+          ]
+        }
+      },
+      "g4": {
+        "speedup_over_g1": {
+          "point": 1.8308464809918303,
+          "ci95": [
+            1.8046239407758788,
+            1.8568501678366982
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.4577116202479576,
+          "ci95": [
+            0.4511559851939697,
+            0.46421254195917455
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 0.4577116202479576,
+          "ci95": [
+            0.4511559851939697,
+            0.46421254195917455
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 2.184781761621579,
+          "ci95": [
+            2.1541856576721825,
+            2.216528280280693
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 2.184781761621579,
+          "ci95": [
+            2.1541856576721825,
+            2.216528280280693
+          ]
+        }
+      },
+      "g8": {
+        "speedup_over_g1": {
+          "point": 1.943591844658289,
+          "ci95": [
+            1.9067199715213439,
+            1.9792243643765752
+          ]
+        },
+        "allocated_parallel_efficiency": {
+          "point": 0.24294898058228612,
+          "ci95": [
+            0.23833999644016798,
+            0.2474030455470719
+          ]
+        },
+        "active_rank_parallel_efficiency": {
+          "point": 0.24294898058228612,
+          "ci95": [
+            0.23833999644016798,
+            0.2474030455470719
+          ]
+        },
+        "allocated_gpu_seconds_ratio_to_g1": {
+          "point": 4.116090537211795,
+          "ci95": [
+            4.041987429010899,
+            4.195686896601244
+          ]
+        },
+        "active_gpu_seconds_ratio_to_g1": {
+          "point": 4.116090537211795,
+          "ci95": [
+            4.041987429010899,
+            4.195686896601244
+          ]
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "method": "paired trajectory-level percentile bootstrap",
+    "resamples": 50000,
+    "seed": 20260827,
+    "ci": 0.95,
+    "speedup_estimator": "ratio of paired bootstrap condition means"
+  },
+  "metric_definitions": {
+    "allocated_gpu_seconds": "E2E latency times allocated GPU count G",
+    "active_gpu_seconds": "E2E latency times explicitly active ranks",
+    "communication_seconds": "critical-path wall time, not rank-summed time",
+    "allocated_parallel_efficiency": "T_G1 / (G * T_G)",
+    "active_rank_parallel_efficiency": "T_G1 / (active_ranks * T_G)",
+    "per_rank_sample_forwards": "runner-supplied sample-forward count for every allocated rank"
+  }
+}

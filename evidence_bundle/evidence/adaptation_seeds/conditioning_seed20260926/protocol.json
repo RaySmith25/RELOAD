@@ -1,0 +1,20 @@
+{
+  "method": "conditioning",
+  "seed": 20260926,
+  "gpu": 3,
+  "training_steps": 8000,
+  "learning_rate": 0.0001,
+  "selection_steps": [
+    200,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    7000,
+    8000
+  ],
+  "selection_bank": "project/configs/horizon_selection64_sep06.json",
+  "final_bank": "project/configs/u5_horizon_locked256_bank_aug26.json",
+  "scope": "two added matched seeds, fixed LR; no LR search; training seed also determines data subset; single-GPU timings on different physical devices not a paired speed claim"
+}

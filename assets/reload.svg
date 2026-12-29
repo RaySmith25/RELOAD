@@ -1,0 +1,338 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 412" width="1600" height="412" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">[ICLR 2027] RELOAD — Packed Future-State Re-Encoding for Low-Latency Exact Speculative Diffusion</title>
+  <desc id="description">Four gold outlines appear together. RELOAD re-encodes four source states from one trajectory in a single batch. Verification accepts the first two proposals, corrects the third by reflection and discards the fourth.</desc>
+  <style>
+    svg {
+      --left: #fcf8ff; --right: #efe8fb; --bloom: #d8bfee; --border: #e7dbef;
+      --ink: #251435; --second: #493858; --lavender: #7445a4; --gold: #975217;
+      --orbit: #a77ec8; --edge: #754695; --wire: #ae94c1; --dim: #695675;
+      --sun: #af6716; --mote: #8854b7; --active: #572382; --ring: #fff8ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --left: #191222; --right: #2d1c3c; --bloom: #633c77; --border: #44304f;
+        --ink: #fffaf0; --second: #f2e9fb; --lavender: #d5b0ff; --gold: #ffdc88;
+        --orbit: #bb8bdc; --edge: #e7caff; --wire: #a987c3; --dim: #d5c2e4;
+        --sun: #ffdc88; --mote: #ebc9ff; --active: #ffdc88; --ring: #21132c;
+      }
+    }
+    text {font-family: Arial,Helvetica,sans-serif}
+    .category {font: 700 25px Arial, sans-serif; letter-spacing: 4px; fill: var(--gold)}
+    .line1 {font-size: 36px; font-weight: 700; fill: var(--lavender)}
+    .line2 {font-size: 31px; font-weight: 400; fill: var(--second)}
+    .stage {color: var(--dim); font-size: 29px; font-weight: 600}
+    .gold {fill: var(--gold)}
+    .rail {stroke: var(--wire); fill: none; stroke-width: 2.75; stroke-linecap: round; stroke-linejoin: round}
+    .card {stroke: var(--edge); stroke-opacity: .52; stroke-width: 2; fill: none}
+    .trace {fill: none; stroke: var(--gold); stroke-width: 3.5}
+    .seal {fill: #ffdf91; stroke: var(--right); stroke-width: 5}
+    .stamp {fill: none; stroke: #301a41; stroke-width: 4.6; stroke-linecap: round; stroke-linejoin: round}
+    .sweep, .trace {opacity: 0}
+    .discard {opacity: .42}
+    /* Without motion, the verified example stays visible. */
+    @media (prefers-reduced-motion: no-preference) {
+      .wipe, .sweep, .trace, .mark, .discard, .stage, .refined, .veil {
+        animation-duration: 7.2s; animation-timing-function: ease-in-out; animation-iteration-count: infinite;
+      }
+      .wipe {animation-name: refine}
+      .refined {animation-name: reset}
+      .sweep {animation-name: scan}
+      .discard {animation-name: discard}
+      .first {animation-name: first}
+      .second {animation-name: second}
+      .third {animation-name: third}
+      @keyframes first {0%,25%,100% {color: var(--active)} 32%,94% {color: var(--dim)}}
+      @keyframes second {0%,25%,64%,100% {color: var(--dim)} 32%,57% {color: var(--active)}}
+      @keyframes third {0%,57%,99%,100% {color: var(--dim)} 64%,92% {color: var(--active)}}
+      @keyframes refine {
+        0%,33%,100% {transform: translateY(-181px)}
+        54%,98% {transform: translateY(0)}
+      }
+      @keyframes reset {0%,30%,98%,100% {opacity: 0} 33%,92% {opacity: 1}}
+      @keyframes scan {
+        0%,33% {transform: translateY(-1px); opacity: 0}
+        34% {opacity: 1}
+        51% {opacity: 1}
+        54%,100% {transform: translateY(179px); opacity: 0}
+      }
+      .trace {animation-name: outline}
+      .veil {animation-name: brighten}
+      @keyframes brighten {
+        0%,3%,100% {opacity: .42}
+        20%,92% {opacity: 0}
+      }
+      @keyframes outline {
+        0%,3% {opacity: 0; stroke-dashoffset: 1}
+        5% {opacity: 1}
+        21%,54% {opacity: 1; stroke-dashoffset: 0}
+        60%,100% {opacity: 0; stroke-dashoffset: 0}
+      }
+      @keyframes discard {0%,72%,100% {opacity: 1} 79%,92% {opacity: .35}}
+      .mark0 {animation-name: mark0}
+      @keyframes mark0 {
+        0%,61%,100% {opacity: 0; transform: scale(.45)}
+        65% {opacity: 1; transform: scale(1.1)}
+        67%,92% {opacity: 1; transform: scale(1)}
+      }
+      .mark1 {animation-name: mark1}
+      @keyframes mark1 {
+        0%,65%,100% {opacity: 0; transform: scale(.45)}
+        69% {opacity: 1; transform: scale(1.1)}
+        71%,92% {opacity: 1; transform: scale(1)}
+      }
+      .mark2 {animation-name: mark2}
+      @keyframes mark2 {
+        0%,69%,100% {opacity: 0; transform: scale(.45)}
+        73% {opacity: 1; transform: scale(1.1)}
+        75%,92% {opacity: 1; transform: scale(1)}
+      }
+      .mark3 {animation-name: mark3}
+      @keyframes mark3 {
+        0%,73%,100% {opacity: 0; transform: scale(.45)}
+        77% {opacity: 1; transform: scale(1.1)}
+        79%,92% {opacity: 1; transform: scale(1)}
+      }
+    }
+    svg:target * {animation: none !important}
+  </style>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".4">
+      <stop stop-color="var(--left)"/><stop offset="1" stop-color="var(--right)"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="var(--bloom)" stop-opacity=".7"/><stop offset="1" stop-color="var(--bloom)" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop offset=".65" stop-color="#fff"/><stop offset=".75" stop-color="#fff" stop-opacity=".05"/>
+      <stop offset=".83" stop-color="#fff" stop-opacity=".05"/><stop offset=".94" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="skyline"><rect width="1600" height="412" fill="url(#fade)"/></mask>
+    <linearGradient id="sky" x2=".21" y2="1">
+      <stop stop-color="#372059"/><stop offset=".48" stop-color="#9154ba"/>
+      <stop offset=".7" stop-color="#e090be"/><stop offset=".85" stop-color="#ffd58e"/>
+    </linearGradient>
+    <linearGradient id="planet" x1=".26" y1="0" x2=".64" y2="1">
+      <stop stop-color="#ffefad"/><stop offset=".5" stop-color="#ffc579"/><stop offset="1" stop-color="#f5869a"/>
+    </linearGradient>
+    <linearGradient id="hills" x2=".3" y2="1">
+      <stop stop-color="#9956a6"/><stop offset="1" stop-color="#583187"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#fff5be" stop-opacity="0"/><stop offset="1" stop-color="#ffe5a5" stop-opacity=".7"/>
+    </linearGradient>
+    <clipPath id="canvas"><rect width="1600" height="412" rx="33"/></clipPath>
+    <clipPath id="window"><rect width="153" height="178" rx="22"/></clipPath>
+    <clipPath id="reveal"><rect class="wipe" x="-2" y="-1" width="157" height="182"/></clipPath>
+    <clipPath id="sphere"><circle r="39"/></clipPath>
+    <path id="spark" d="M0-12C1-3 3-1 10 0C3 1 1 3 0 12C-1 3-3 1-10 0C-3-1-1-3 0-12"/>
+    <path id="dot" d="M0-2a2 2 0 1 0 .01 0"/>
+    <filter id="soft" color-interpolation-filters="sRGB" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <pattern id="grain" patternUnits="userSpaceOnUse" width="91" height="89">
+      <path fill="#ffeec9" opacity=".95" d="M75 17h5v5h-5ZM48 58h3v3h-3ZM42 1h3v3h-3ZM2 14h1v1h-1ZM32 68h3v3h-3ZM58 83h3v3h-3ZM33 23h5v5h-5ZM28 60h3v3h-3ZM60 13h4v4h-4ZM42 3h2v2h-2ZM68 58h2v2h-2ZM67 59h5v5h-5ZM41 84h2v2h-2ZM5 68h4v4h-4ZM4 56h5v5h-5ZM64 31h5v5h-5ZM64 11h4v4h-4ZM69 53h2v2h-2ZM48 60h2v2h-2ZM17 7h3v3h-3ZM55 22h2v2h-2ZM87 52h2v2h-2ZM35 83h3v3h-3ZM3 35h5v5h-5ZM4 69h5v5h-5ZM83 77h2v2h-2ZM4 77h3v3h-3ZM57 18h2v2h-2ZM47 30h2v2h-2ZM40 84h2v2h-2ZM65 30h4v4h-4ZM35 56h2v2h-2ZM7 46h3v3h-3ZM24 24h5v5h-5ZM53 40h4v4h-4ZM27 3h4v4h-4ZM21 50h3v3h-3ZM12 2h2v2h-2ZM1 59h2v2h-2ZM43 18h3v3h-3ZM86 2h4v4h-4ZM78 37h2v2h-2ZM81 26h2v2h-2ZM52 35h1v1h-1ZM20 68h1v1h-1ZM79 13h4v4h-4ZM33 56h5v5h-5ZM73 36h3v3h-3ZM8 42h3v3h-3Z"/>
+      <path fill="#cf85fa" opacity=".96" d="M56 54h2v2h-2ZM70 60h3v3h-3ZM86 62h1v1h-1ZM11 34h3v3h-3ZM55 49h1v1h-1ZM77 48h1v1h-1ZM28 9h3v3h-3ZM84 15h1v1h-1ZM10 84h2v2h-2ZM64 81h2v2h-2ZM58 47h3v3h-3ZM70 20h2v2h-2ZM53 71h2v2h-2ZM29 49h2v2h-2ZM60 30h1v1h-1ZM12 82h1v1h-1ZM73 45h1v1h-1ZM70 20h2v2h-2ZM6 15h5v5h-5ZM22 34h1v1h-1ZM50 79h3v3h-3ZM76 49h1v1h-1ZM80 45h5v5h-5ZM19 20h3v3h-3ZM70 18h5v5h-5ZM9 72h2v2h-2ZM23 9h4v4h-4ZM18 64h4v4h-4ZM68 73h3v3h-3ZM26 24h2v2h-2ZM63 9h1v1h-1ZM78 37h3v3h-3ZM28 37h2v2h-2ZM48 15h3v3h-3ZM21 32h2v2h-2ZM13 63h1v1h-1ZM55 78h5v5h-5ZM74 40h2v2h-2ZM54 28h3v3h-3ZM63 73h5v5h-5ZM28 82h5v5h-5ZM68 34h3v3h-3ZM35 80h2v2h-2ZM8 1h3v3h-3ZM69 18h4v4h-4ZM39 5h2v2h-2ZM32 4h3v3h-3ZM23 44h3v3h-3ZM52 40h1v1h-1Z"/>
+      <path fill="#3f135b" opacity="1" d="M25 10h2v2h-2ZM58 45h2v2h-2ZM83 20h1v1h-1ZM86 40h1v1h-1ZM77 34h1v1h-1ZM71 0h5v5h-5ZM9 14h5v5h-5ZM23 34h5v5h-5ZM42 44h3v3h-3ZM20 86h2v2h-2ZM74 40h3v3h-3ZM76 69h3v3h-3ZM13 50h2v2h-2ZM4 55h1v1h-1ZM77 60h3v3h-3ZM43 71h3v3h-3ZM82 24h4v4h-4ZM87 31h2v2h-2ZM23 66h4v4h-4ZM22 33h5v5h-5ZM6 73h5v5h-5ZM31 65h2v2h-2ZM0 55h3v3h-3ZM10 73h2v2h-2ZM37 76h2v2h-2ZM36 83h1v1h-1ZM81 86h2v2h-2ZM21 3h2v2h-2ZM1 6h5v5h-5ZM21 59h2v2h-2ZM38 40h4v4h-4ZM16 32h2v2h-2ZM19 25h4v4h-4ZM9 34h5v5h-5ZM10 52h2v2h-2ZM59 77h3v3h-3ZM13 60h1v1h-1ZM62 28h2v2h-2ZM34 63h2v2h-2ZM60 79h1v1h-1ZM59 85h5v5h-5ZM47 18h2v2h-2ZM10 46h3v3h-3ZM78 44h1v1h-1ZM54 27h3v3h-3ZM64 78h3v3h-3ZM69 13h1v1h-1ZM72 8h3v3h-3ZM5 19h2v2h-2Z"/>
+      <path fill="#201032" opacity="1" d="M84 23h2v2h-2ZM25 64h2v2h-2ZM45 84h2v2h-2ZM15 85h4v4h-4ZM84 58h4v4h-4ZM73 43h1v1h-1ZM33 32h2v2h-2ZM47 28h3v3h-3ZM31 16h4v4h-4ZM33 34h2v2h-2ZM16 60h2v2h-2ZM42 49h1v1h-1ZM54 21h3v3h-3ZM29 53h2v2h-2ZM16 30h2v2h-2ZM44 44h2v2h-2ZM44 12h4v4h-4ZM70 46h2v2h-2ZM80 49h5v5h-5ZM73 64h2v2h-2ZM3 48h3v3h-3ZM82 72h2v2h-2ZM66 52h4v4h-4ZM13 55h2v2h-2ZM58 44h2v2h-2ZM32 48h2v2h-2ZM23 26h3v3h-3ZM23 73h5v5h-5ZM0 77h3v3h-3ZM31 13h2v2h-2ZM0 12h5v5h-5ZM51 17h5v5h-5ZM16 68h3v3h-3ZM47 6h3v3h-3ZM3 51h2v2h-2ZM19 68h5v5h-5ZM63 14h5v5h-5ZM40 18h5v5h-5ZM44 53h4v4h-4ZM62 57h2v2h-2ZM24 46h5v5h-5ZM79 55h4v4h-4ZM40 57h2v2h-2ZM23 36h2v2h-2ZM67 62h2v2h-2ZM37 72h2v2h-2ZM28 67h5v5h-5ZM71 56h5v5h-5ZM61 24h2v2h-2Z"/>
+      <path fill="#faf3ff" opacity=".85" d="M83 1h3v3h-3ZM45 9h3v3h-3ZM53 27h4v4h-4ZM85 45h5v5h-5ZM80 78h2v2h-2ZM45 38h2v2h-2ZM62 22h1v1h-1ZM60 14h5v5h-5ZM46 84h3v3h-3ZM42 2h3v3h-3ZM18 77h2v2h-2ZM9 44h1v1h-1ZM69 49h2v2h-2ZM33 83h2v2h-2ZM61 57h4v4h-4ZM66 38h2v2h-2ZM17 66h5v5h-5ZM82 65h2v2h-2ZM73 15h2v2h-2ZM63 25h2v2h-2ZM72 18h3v3h-3ZM48 72h3v3h-3ZM83 71h3v3h-3ZM23 52h5v5h-5ZM52 0h5v5h-5ZM18 44h1v1h-1ZM36 42h4v4h-4ZM15 42h3v3h-3ZM43 46h3v3h-3ZM84 45h1v1h-1ZM73 65h2v2h-2ZM83 21h5v5h-5ZM26 59h2v2h-2ZM60 14h3v3h-3ZM83 56h2v2h-2ZM84 40h1v1h-1ZM30 41h4v4h-4ZM26 65h4v4h-4ZM6 77h3v3h-3ZM42 4h2v2h-2ZM32 85h4v4h-4ZM39 22h2v2h-2ZM0 20h2v2h-2ZM79 67h2v2h-2ZM62 65h1v1h-1ZM7 47h2v2h-2ZM10 86h3v3h-3ZM28 40h3v3h-3ZM23 86h2v2h-2Z"/>
+    </pattern>
+    <!-- A hand-drawn latent-state motif, shared by the four positions. -->
+    <g id="world">
+      <path fill="url(#sky)" d="M-10-10h173v198h-173z"/>
+      <g fill="#fff1cd">
+        <use xlink:href="#spark" transform="translate(27 36) scale(.67)"/>
+        <use xlink:href="#spark" transform="translate(128 83) scale(.57)"/>
+        <use xlink:href="#spark" transform="translate(105 16) scale(.37)"/>
+        <path d="M15 66h3v3h-3zm24-50h2v2h-2zm22 6h2v2h-2zm73 2h2v2h-2zM42 104h2v2h-2zm72-10h3v3h-3zm25-38h2v2h-2z"/>
+      </g>
+      <g transform="translate(78 66) rotate(-23)">
+        <ellipse rx="64" ry="12.6" stroke="#f3afb1" stroke-width="4" fill="none"/>
+        <circle r="39" fill="url(#planet)"/>
+        <g clip-path="url(#sphere)">
+          <path d="M-45-26Q0-11 45-26V-18Q0-3-45-18Z" fill="#fff9c5" opacity=".52"/>
+          <path d="M-42-11Q0 1 42-11V-8Q0 4-42-8Z" fill="#ffeda7"/>
+          <path d="M-43 11Q0 29 43 11V36H-43Z" fill="#d962a6" opacity=".45"/>
+          <path d="M-40 19Q0 35 40 19" stroke="#ffc586" stroke-width="4" opacity=".6" fill="none"/>
+        </g>
+        <path d="M-64 0a64 12.6 0 0 0 128 0" stroke="#a64c85" stroke-width="8" opacity=".6" fill="none"/>
+        <path d="M-64-1a64 12.6 0 0 0 128 0" stroke="#fff2bd" stroke-width="5" fill="none"/>
+      </g>
+      <path d="M-8 116Q19 92 52 113T119 111Q146 100 166 103V190H-8" fill="#ffcf91"/>
+      <path d="M-8 110L16 101L32 108L53 122L76 126L103 116L122 123L162 98V183H-8" fill="url(#hills)"/>
+      <path d="M-8 117Q21 109 52 129Q79 145 105 127Q134 109 162 117V189H-8" fill="#47235f"/>
+      <path d="M-8 136Q31 127 55 143Q81 160 114 141Q139 126 164 131V190H-8" fill="#241438"/>
+      <path d="M77 129C36 137 117 141 78 149S39 165 74 185H119C84 165 40 166 87 153S51 138 84 129Z" fill="#f3aaad"/>
+      <path d="M78 129C37 137 118 141 79 149S50 162 54 166C49 157 77 155 89 151C124 139 51 137 84 129Z" fill="#ffe28c"/>
+    </g>
+
+    <g id="softened"><use xlink:href="#world" filter="url(#soft)"/></g>
+    <g id="yes">
+      <circle class="seal" r="22"/>
+      <path class="stamp" d="M-9 0l6 6L10-7"/>
+    </g>
+    <g id="reflect">
+      <circle r="22" fill="#f2b9eb" stroke="var(--right)" stroke-width="5"/>
+      <path class="stamp" d="M11 8V3Q11-6 3-6H-10m6-6-6 6 6 6"/>
+    </g>
+    <g id="skip">
+      <circle r="22" fill="#665276" stroke="var(--right)" stroke-width="5"/>
+      <path d="M-8 0H8" stroke="#f5eefe" stroke-width="4.6" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="1600" height="412" fill="url(#background)"/>
+    <ellipse rx="545" ry="390" cx="1240" cy="190" fill="url(#aura)"/>
+    <g fill="none" stroke="var(--orbit)" stroke-width="1.5" mask="url(#skyline)">
+      <ellipse rx="570" ry="150" transform="rotate(-22 1278 219) translate(1278 219)" opacity=".24"/>
+      <ellipse rx="593" ry="168" transform="rotate(-22 1278 219) translate(1278 219)" stroke-dasharray="3 12" opacity=".42"/>
+    </g>
+    <g fill="var(--mote)">
+      <use xlink:href="#spark" transform="translate(794 107) scale(.72)"/>
+      <use xlink:href="#spark" transform="translate(1473 367) scale(.58)"/>
+      <use xlink:href="#spark" transform="translate(1103 32) scale(.52)"/>
+      <use xlink:href="#dot" x="745" y="180"/><use xlink:href="#dot" x="1555" y="293"/>
+      <use xlink:href="#dot" x="918" y="368"/><use xlink:href="#dot" x="642" y="66"/>
+      <use xlink:href="#dot" x="1340" y="32"/><use xlink:href="#dot" x="827" y="297"/>
+    </g>
+    <g transform="translate(72 0)">
+      <g transform="translate(15 73)" class="gold">
+        <path d="M0-17L3-4L13-10L5-1L17 2L4 4L8 14L0 6L-8 14L-4 4L-17 2L-5-1L-13-10L-3-4Z"/>
+      </g>
+      <text class="category" x="49" y="82">ICLR 2027</text>
+      <!-- The orbit around the O echoes the scene on the right. -->
+      <g transform="translate(0 121) scale(1.045)" fill="var(--ink)" fill-rule="evenodd">
+        <path d="M0 104V0H48C75 0 90 13 90 35C90 50 83 61 69 67L95 104H62L41 72H28V104ZM28 49H47C57 49 62 44 62 36C62 28 56 24 47 24H28Z"/>
+        <path d="M105 0H187V24H133V40H182V63H133V80H188V104H105Z"/>
+        <path d="M202 0H230V79H265V104H202Z"/>
+        <g transform="translate(338 52) rotate(-25)">
+          <ellipse rx="71" ry="15" fill="none" stroke="var(--sun)" stroke-width="4.5"/>
+          <path d="M56 0A56 54 0 1 1-56 0A56 54 0 1 1 56 0M27.5 0A27.5 29 0 1 1-27.5 0A27.5 29 0 1 1 27.5 0" fill="var(--ink)"/>
+          <path d="M-71 0A71 15 0 0 0 71 0" stroke="var(--ring)" stroke-width="10" fill="none"/>
+          <path d="M-71 0A71 15 0 0 0 71 0" stroke="var(--sun)" stroke-width="5" fill="none"/>
+          <circle cx="59" cy="8.4" r="6" fill="var(--sun)"/>
+        </g>
+        <path d="M397 104L441-1H469L513 104H483L475 85H434L426 104ZM442 63H467L454.5 31Z"/>
+        <path d="M524 0H565C602 0 623 20 623 52C623 84 602 104 565 104H524ZM552 79H565C583 79 594 69 594 52C594 35 583 25 565 25H552Z"/>
+      </g>
+      <text class="line1" x="0" y="298">Packed Future-State Re-Encoding</text>
+      <text class="line2" x="0" y="347">for Low-Latency Exact Speculative Diffusion</text>
+    </g>
+    <!-- Four source positions, one synchronized second pass, one verified prefix. -->
+    <g transform="translate(842 68)">
+      <rect width="153" height="178" rx="22" fill="#271338" opacity=".15" y="7"/>
+      <g class="retain">
+        <g clip-path="url(#window)">
+          <use xlink:href="#softened"/>
+          <use xlink:href="#world" opacity="0.08"/>
+          <rect x="-0" width="218" height="178" fill="url(#grain)" opacity="0.96"/>
+          <g class="refined" clip-path="url(#reveal)">
+            <use xlink:href="#world"/>
+            <rect width="153" height="178" fill="url(#grain)" opacity="0.39"/>
+          </g>
+          <rect class="veil" width="153" height="178" fill="#281134" opacity="0"/>
+          <g class="sweep">
+            <rect y="-43" width="153" height="43" fill="url(#beam)"/>
+            <path d="M0 0H153" stroke="#fff4cf" stroke-width="4"/>
+          </g>
+        </g>
+        <rect class="card" width="153" height="178" rx="22"/>
+        <rect class="trace" width="153" height="178" rx="22" pathLength="1" stroke-dasharray="1 1"/>
+      </g>
+      <g transform="translate(76.5 178)">
+        <g class="mark mark0"><use xlink:href="#yes"/></g>
+      </g>
+    </g>
+    <g transform="translate(1020 68)">
+      <rect width="153" height="178" rx="22" fill="#271338" opacity=".15" y="7"/>
+      <g class="retain">
+        <g clip-path="url(#window)">
+          <use xlink:href="#softened"/>
+          <use xlink:href="#world" opacity="0.24"/>
+          <rect x="-19" width="218" height="178" fill="url(#grain)" opacity="0.76"/>
+          <g class="refined" clip-path="url(#reveal)">
+            <use xlink:href="#world"/>
+            <rect width="153" height="178" fill="url(#grain)" opacity="0.21"/>
+          </g>
+          <rect class="veil" width="153" height="178" fill="#281134" opacity="0"/>
+          <g class="sweep">
+            <rect y="-43" width="153" height="43" fill="url(#beam)"/>
+            <path d="M0 0H153" stroke="#fff4cf" stroke-width="4"/>
+          </g>
+        </g>
+        <rect class="card" width="153" height="178" rx="22"/>
+        <rect class="trace" width="153" height="178" rx="22" pathLength="1" stroke-dasharray="1 1"/>
+      </g>
+      <g transform="translate(76.5 178)">
+        <g class="mark mark1"><use xlink:href="#yes"/></g>
+      </g>
+    </g>
+    <g transform="translate(1198 68)">
+      <rect width="153" height="178" rx="22" fill="#271338" opacity=".15" y="7"/>
+      <g class="retain">
+        <g clip-path="url(#window)">
+          <use xlink:href="#softened"/>
+          <use xlink:href="#world" opacity="0.53"/>
+          <rect x="-38" width="218" height="178" fill="url(#grain)" opacity="0.58"/>
+          <g class="refined" clip-path="url(#reveal)">
+            <use xlink:href="#world"/>
+            <rect width="153" height="178" fill="url(#grain)" opacity="0.08"/>
+          </g>
+          <rect class="veil" width="153" height="178" fill="#281134" opacity="0"/>
+          <g class="sweep">
+            <rect y="-43" width="153" height="43" fill="url(#beam)"/>
+            <path d="M0 0H153" stroke="#fff4cf" stroke-width="4"/>
+          </g>
+        </g>
+        <rect class="card" width="153" height="178" rx="22"/>
+        <rect class="trace" width="153" height="178" rx="22" pathLength="1" stroke-dasharray="1 1"/>
+      </g>
+      <g transform="translate(76.5 178)">
+        <g class="mark mark2"><use xlink:href="#reflect"/></g>
+      </g>
+    </g>
+    <g transform="translate(1376 68)">
+      <rect width="153" height="178" rx="22" fill="#271338" opacity=".15" y="7"/>
+      <g class="discard">
+        <g clip-path="url(#window)">
+          <use xlink:href="#softened"/>
+          <use xlink:href="#world" opacity="0.76"/>
+          <rect x="-57" width="218" height="178" fill="url(#grain)" opacity="0.4"/>
+          <g class="refined" clip-path="url(#reveal)">
+            <use xlink:href="#world"/>
+            <rect width="153" height="178" fill="url(#grain)" opacity="0"/>
+          </g>
+          <rect class="veil" width="153" height="178" fill="#281134" opacity="0"/>
+          <g class="sweep">
+            <rect y="-43" width="153" height="43" fill="url(#beam)"/>
+            <path d="M0 0H153" stroke="#fff4cf" stroke-width="4"/>
+          </g>
+        </g>
+        <rect class="card" width="153" height="178" rx="22"/>
+        <rect class="trace" width="153" height="178" rx="22" pathLength="1" stroke-dasharray="1 1"/>
+      </g>
+      <g transform="translate(76.5 178)">
+        <g class="mark mark3"><use xlink:href="#skip"/></g>
+      </g>
+    </g>
+    <g transform="translate(0 325)">
+      <g class="stage first" transform="translate(848 0)" fill="currentColor">
+        <path d="M0-6L17-15L34-6L17 3Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+        <path d="M0 2L17 11L34 2M0 10L17 19L34 10" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="50" y="11">Draft</text>
+      </g>
+      <path class="rail" d="M990 0H1043m-8-8 8 8-8 8"/>
+      <g class="stage second" transform="translate(1065 0)" fill="currentColor">
+        <rect x="0" y="-15" width="13" height="13" rx="3"/><rect x="18" y="-15" width="13" height="13" rx="3"/>
+        <rect x="0" y="3" width="13" height="13" rx="3"/><rect x="18" y="3" width="13" height="13" rx="3"/>
+        <text x="45" y="11">Re-encode</text>
+      </g>
+      <path class="rail" d="M1285 0H1364m-8-8 8 8-8 8"/>
+      <g class="stage third" transform="translate(1392 0)" fill="currentColor">
+        <circle cx="15" cy="1" r="15" stroke="currentColor" stroke-width="3" fill="none"/>
+        <path d="M8 1L13 6L22-4" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="11">Verify</text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1598" height="410" rx="32" fill="none" stroke="var(--border)" stroke-width="2"/>
+</svg>

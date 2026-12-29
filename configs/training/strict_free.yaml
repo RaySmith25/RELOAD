@@ -1,0 +1,59 @@
+method: free_strict
+
+target:
+  dit_root: upstream/DiT-main
+  model: DiT-XL/2
+  checkpoint: checkpoints/DiT-XL-2-256x256.pt
+  image_size: 256
+  num_classes: 1000
+  class_dropout_probability: 0.1
+  dtype: fp32
+
+schedule:
+  type: ddpm_fixed_posterior
+  num_train_timesteps: 1000
+  beta_start: 0.0001
+  beta_end: 0.02
+
+free:
+  draft_length: 8
+  feature_layer: -1
+  feature_location: final_transformer_block_output_after_full_residual
+  feature_normalized: false
+  drafter_checkpoint: checkpoints/free_drafter_256_fullblock_tf32.pt
+  strict_verification: true
+  relax_verification: false
+
+sampling:
+  seed: 0
+  batch_size: 1
+  class_labels: [207]
+  guidance_scale: 1.5
+  output: outputs/free_strict_fullblock_tf32_latent.pt
+
+benchmark:
+  warmup_runs: 3
+  measured_runs: 20
+
+training:
+  data_root: data/imagenet/train
+  subset_fraction: 0.3
+  global_batch_size: 256
+  num_workers: 8
+  epochs: 120
+  max_steps: 0
+  learning_rate: 0.0001
+  weight_decay: 0.0
+  feature_weight: 0.5
+  smooth_weight: 0.005
+  smooth_l1_beta: 1.0
+  label_dropout_probability: 0.1
+  ema_decay: 0.9999
+  log_interval: 50
+  save_every_epochs: 1
+  expected_trainable_parameters: 29235472
+  float32_matmul_precision: high
+  allow_tf32: true
+  autocast_dtype: none
+  vae: models/sd-vae-ft-mse
+  output_checkpoint: outputs/training/strict_free_final.pt
